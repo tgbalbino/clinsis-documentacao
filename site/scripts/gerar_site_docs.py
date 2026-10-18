@@ -23,6 +23,7 @@ ROTINAS = [
     ("WhatsApp", "Agenda e Atendimento", "agenda", "WhatsApp - lembretes e confirmações"),
     ("Efetividade-WhatsApp", "Agenda e Atendimento", "agenda", "Efetividade do Aviso por WhatsApp"),
     ("Dashboard-de-Agenda", "Agenda e Atendimento", "agenda", "Dashboard de Agenda"),
+    ("Divergencias-e-Fechamento-do-Mes", "Agenda e Atendimento", "agenda", "Divergências de Sessão e Fechar Mês"),
 
     ("Layout-de-Contrato", "Contrato", "contrato", "Layout de Contrato"),
     ("Contrato", "Contrato", "contrato", "Contrato (sem assinatura digital)"),

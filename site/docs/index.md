@@ -21,6 +21,7 @@ Central de manuais (PDF) e vídeos narrados de cada rotina do sistema, organizad
 - [WhatsApp - lembretes e confirmações](agenda/whatsapp.md)
 - [Efetividade do Aviso por WhatsApp](agenda/efetividade-whatsapp.md)
 - [Dashboard de Agenda](agenda/dashboard-de-agenda.md)
+- [Divergências de Sessão e Fechar Mês](agenda/divergencias-e-fechamento-do-mes.md)
 
 ## Contrato
 

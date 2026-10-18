@@ -2,7 +2,7 @@
 
 _O que significa cada informação e como conferir cada uma no sistema_
 
-Versão 3.3 — 18/10/2026
+Versão 3.4 — 18/10/2026
 
 O Dashboard de Agenda reúne, num só lugar, números sobre os atendimentos de um período: sessões, pacientes, presença/falta, ocupação da agenda e faturamento por convênio. Este manual explica o que cada card, gráfico e tabela representa, como o número é calculado e, principalmente, como conferir cada valor dentro do sistema — com um exemplo real passo a passo (Setembro/2026).
 
@@ -85,11 +85,12 @@ Como conferir: a data de inclusão do agendamento não aparece em outra tela da 
 
 _Ver sessões (Setembro/2026): as 7 sessões registradas, com Inclusão e Antecedência (dias). A média da coluna é o card "Dias de Antecedência (média)"._
 
-## Os 8 cards do topo — o que são e como conferir
+## Os cards do topo — o que são e como conferir
 
 | Card | O que é / como é calculado | Como conferir no sistema |
 |---|---|---|
 | Sessões Registradas (antes "Total de Sessões") | Quantidade de sessões registradas (com data) no período: Presente, Ausente, Ausente-Justificativa e Remarcação. | Agenda → Acessar → Filtros → somar as colunas Sessão 1 a 5 por status (exemplo acima). |
+| Sessões Passadas do Mês (com e sem marcação) | Total das sessões do mês da agenda que já aconteceram: as marcadas (Presente, Ausente, Ausência justificada) mais as que ficaram em branco. É a base dos quatro cards de distribuição ("Presença, ausência e sem marcação"). Sessões futuras, desmarcações e remarcações ficam de fora. | Soma dos quatro cards de distribuição (veja a seção "Quanto já foi marcado"). |
 | Pacientes com Sessão Registrada (antes "Pacientes Atendidos") | Pacientes distintos com ao menos uma sessão registrada no período (inclui quem faltou). | Na Agenda filtrada (Sessão = PRESENTE/AUSENTE), contar os nomes diferentes da coluna Paciente. |
 | Taxa de Presença (das marcadas) | Presentes ÷ (Presentes + Ausentes + Ausências justificadas) × 100. Só sessões marcadas; sessões em branco não contam como presença nem como ausência. Passe o mouse no card para ver a dica. | Contagens de PRESENTE, AUSENTE e AUSENTE - JUSTIFICATIVA na Agenda (exemplo acima). |
 | Taxa de Absenteísmo (só faltas, das marcadas) | Ausentes ÷ (Presentes + Ausentes + Ausências justificadas) × 100. Justificadas entram na base, mas não no percentual de faltas. | Idem — ver seção anterior. |
@@ -155,11 +156,11 @@ Logo abaixo do aviso, uma faixa de quatro cards mostra o previsto no mês da age
 
 _Exemplo (Setembro/2026): 76 sessões previstas, 69 em branco, 0 desmarcadas pelo paciente e 0 pelo profissional. A imagem é do layout anterior, em que o segundo card se chamava "Sessões Pendentes (sem marcação)"; hoje ele se chama "Sessões passadas sem marcação" e mostra também o percentual._
 
-> ⚠️ Cuidados: (1) esses quatro cards são sempre por mês da agenda; se o período informado não for de meses fechados (por exemplo, 10 a 20 de setembro), eles mostram o mês inteiro, e a tela avisa isso. (2) Como conferir: Sessões Previstas = coluna "Qtde. Sessões" do relatório Agenda - Qtd Marcação (76 em Setembro). (3) Sessões Previstas e Sessões Registradas nem sempre fecham exatamente com as sem marcação, porque remarcações e lançamentos fora do dia previsto entram de forma diferente (em Setembro fecha: 69 em branco + 7 registradas = 76 previstas). Use como referência, não como igualdade contábil. (4) Só contam como "sem marcação" as sessões cuja data já passou; sessões futuras em branco não entram. No sistema, a situação em branco ("Selecione") e a antiga opção "****" são a mesma coisa: sem marcação.
+> ⚠️ Cuidados: (1) esses quatro cards são sempre por mês da agenda; se o período informado não for de meses fechados (por exemplo, 10 a 20 de setembro), eles mostram o mês inteiro, e a tela avisa isso. (2) Como conferir: Sessões Previstas = coluna "Qtde. Sessões" do relatório Agenda - Qtd Marcação (76 em Setembro). (3) Sessões Previstas e Sessões Registradas nem sempre fecham exatamente com as sem marcação, porque remarcações e lançamentos fora do dia previsto entram de forma diferente (em Setembro fecha: 69 em branco + 7 registradas = 76 previstas). Use como referência, não como igualdade contábil. (4) Só contam como "sem marcação" as sessões cuja data já passou; sessões futuras em branco não entram. No sistema, a situação em branco ("Selecione") e a antiga opção "****" são a mesma coisa: sem marcação; a opção "****" deixou de existir na tela da sessão e as sessões antigas passaram a aparecer em branco.
 
-## Quanto já foi marcado: sessões passadas do mês
+## Quanto já foi marcado: presença, ausência e sem marcação (somam 100%)
 
-As taxas de presença e de absenteísmo olham só as sessões que já foram marcadas. Para você saber quanto da agenda passada ainda está sem marcação, o Dashboard mostra o quadro Sessões passadas do mês, com uma barra dividida em quatro partes que soma 100%: Presentes, Ausentes, Justificadas e Sem marcação. A base é o conjunto das sessões do mês da agenda que já foram marcadas ou cuja data já passou (sessões futuras ficam de fora; desmarcações e remarcações também).
+As taxas de presença e de absenteísmo olham só as sessões que já foram marcadas. Para você saber quanto da agenda passada ainda está sem marcação, logo abaixo das taxas o Dashboard mostra o bloco Presença, ausência e sem marcação, com quatro cards que somam 100%: Presentes, Ausentes, Ausências justificadas e Sem marcação, cada um com o percentual e a quantidade (por exemplo, "6 de 57"). A base é o card Sessões Passadas do Mês: as sessões do mês da agenda que já foram marcadas ou cuja data já passou (sessões futuras ficam de fora; desmarcações e remarcações também). Clicar em Presentes ou Ausentes abre a lista das sessões.
 
 | Exemplo (uma clínica em Outubro/2026) | Sessões | % das passadas |
 |---|---|---|
@@ -171,7 +172,13 @@ As taxas de presença e de absenteísmo olham só as sessões que já foram marc
 
 Neste exemplo, a Taxa de Presença do topo mostra 85,7% (6 de 7 sessões marcadas), mas só 12,3% das sessões passadas estão marcadas. Por isso, quando menos de 50% das sessões passadas do mês estão marcadas, aparece um aviso amarelo logo abaixo das taxas: "Só X% das sessões passadas do mês da agenda estão marcadas (N de M). As taxas de presença e de absenteísmo acima valem só para essas sessões e podem não representar a clínica."
 
-> ⚠️ Como usar: antes de tirar conclusões da Taxa de Presença, confira o quadro Sessões passadas do mês. Se a maior parte está em Sem marcação, peça à recepção ou aos profissionais para registrar Presente/Ausente na Agenda. Se, ao contrário, quase tudo está como Presente e quase nada como Ausente, vale conferir se as marcações estão sendo feitas uma a uma, e não em lote no fim do mês.
+> ⚠️ Como usar: antes de tirar conclusões da Taxa de Presença, confira o bloco Presença, ausência e sem marcação. Se a maior parte está em Sem marcação, peça à recepção ou aos profissionais para registrar Presente/Ausente na Agenda. Se, ao contrário, quase tudo está como Presente e quase nada como Ausente, vale conferir se as marcações estão sendo feitas uma a uma, e não em lote no fim do mês.
+
+## Card "Agendamentos com sessões diferentes do esperado"
+
+Abaixo dos cards do previsto no mês aparece um card que mostra quantos agendamentos semanais têm uma quantidade de sessões diferente da esperada para o mês, no formato "X de Y agendamentos semanais (Z%)". A quantidade esperada é o número de vezes que o dia da semana do agendamento ocorre no mês, descontando os feriados cadastrados pela clínica. Abaixo do número o card separa os que têm sessões a menos (informando quantos têm só 1 sessão e quantos têm 2 ou mais) e os que têm sessões a mais.
+
+> ⚠️ Por que há tantos? A agenda de um mês é criada copiando a do mês anterior, com a mesma quantidade de sessões. Como um mês tem 4 e outro 5 ocorrências do mesmo dia da semana (por exemplo, 5 segundas), a diferença aparece sem ser um erro de cadastro. Os agendamentos de 1 sessão costumam ser marcações pontuais, e não erro. Quando o período é de um único mês, o card traz o atalho Ver e ajustar, que abre a tela Divergência Sessões desse mês (veja o manual Divergências de Sessão e Fechar mês da Agenda).
 
 ## Como ver quais sessões compõem cada número (novo)
 
