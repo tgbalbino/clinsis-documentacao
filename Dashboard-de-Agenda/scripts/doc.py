@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "3.2"
-DATA = "16/10/2026"
+VERSAO = "3.4"
+DATA = "18/10/2026"
 TITULO = "Dashboard de Agenda"
 SUBTITULO = "O que significa cada informação e como conferir cada uma no sistema"
 VIDEO_NOME = "https://youtu.be/UqmqBCSoWXo"
@@ -36,8 +36,8 @@ blocks = [
     ('h2', 'Atenção: o que o Dashboard conta como "sessão"'),
     ('aviso', '<b>O Dashboard só enxerga sessões que já têm uma data registrada.</b> O sistema só grava '
               'essa data quando a sessão é marcada como <b>PRESENTE, AUSENTE, AUSENTE - JUSTIFICATIVA ou '
-              'REMARCAÇÃO</b>. Por isso: (1) sessões ainda pendentes ("****", sem marcação) '
-              '<b>não aparecem</b>; (2) <b>PAC. DESMARCOU</b> e <b>PRO. DESMARCOU</b> <b>não aparecem</b> '
+              'REMARCAÇÃO</b>. Por isso: (1) sessões ainda em branco (sem marcação) '
+              '<b>não aparecem</b> nas taxas e nos cards do topo (elas são mostradas à parte, em "Sessões passadas sem marcação" e no quadro "Sessões passadas do mês"); (2) <b>PAC. DESMARCOU</b> e <b>PRO. DESMARCOU</b> <b>não aparecem</b> '
               '(por isso o gráfico não tem fatias de desmarcação). Em outras palavras, o '
               'Dashboard mostra <b>sessões registradas</b>, e não todas as sessões agendadas — a própria tela traz esse aviso e os cards foram renomeados para deixar isso claro.'),
     ('p', '<b>Exemplo real (Agenda de Setembro/2026):</b> a agenda tem 76 sessões previstas — 69 ainda '
@@ -65,17 +65,19 @@ blocks = [
 
     ('h2', 'Taxa de Absenteísmo: o que é e como conferir'),
     ('p', '<b>Absenteísmo</b> é o nome técnico das <b>faltas</b>: de cada 100 sessões em que o paciente deveria comparecer, '
-          'quantas ele faltou. No ClinSis a conta é <b>Ausentes ÷ (Presentes + Ausentes) × 100</b>. É o '
-          'complemento exato da Taxa de Presença (as duas somam 100%). Só entram na conta as sessões '
-          'marcadas <b>PRESENTE</b> e <b>AUSENTE</b>; <b>AUSENTE - JUSTIFICATIVA</b>, remarcações e '
-          'desmarcações <b>ficam fora</b> da fórmula.'),
+          'quantas ele faltou. No ClinSis a conta é <b>Ausentes ÷ (Presentes + Ausentes + Ausências justificadas) × 100</b>, a mesma base da Taxa de Presença '
+          '(Presença + Absenteísmo + Justificadas somam 100%). Só entram na conta as sessões já <b>marcadas</b> como '
+          '<b>PRESENTE</b>, <b>AUSENTE</b> ou <b>AUSENTE - JUSTIFICATIVA</b>; a justificada conta na base mas não no percentual de faltas. '
+          'Remarcações, desmarcações e sessões em branco <b>ficam fora</b> da fórmula. '
+          '<b>Atenção:</b> por isso as duas taxas valem só para as sessões marcadas (os cards trazem a dica "das marcadas"); '
+          'veja a seção "Quanto já foi marcado" mais abaixo.'),
     ('p', '<b>Exemplo de Setembro/2026:</b> 3 presentes e 4 ausentes. Absenteísmo = 4 ÷ (3 + 4) × 100 = <b>57,1%</b> '
           '(e a Presença é 3 ÷ 7 = 42,9%). O card é vermelho e, ao clicar nele, abre a lista das sessões que faltaram.'),
     ('tabelagen', ['Onde conferir', 'Como'],
      [
          ['No próprio Dashboard', 'Clique no card <b>Taxa de Absenteísmo</b>: abre a lista <b>Ausentes (4)</b>, com data, sessão, paciente, profissional, especialidade, operadora, status, inclusão e antecedência. O total da lista é o numerador da taxa.'],
          ['Agenda (grade do mês)', 'Agenda → Acessar → Filtros → Sessão 1 a 5 = <b>AUSENTE</b> e depois <b>PRESENTE</b>, somando as cinco colunas (passo a passo acima).'],
-         ['Relatório Agenda - Qtd Marcação', 'Relatórios → Agenda - Qtd Marcação (escolha a agenda do mês): a linha <b>TOTAL</b> traz Presentes e Ausentes do mês (Setembro: 3 e 4). Divida Ausentes ÷ (Presentes + Ausentes).'],
+         ['Relatório Agenda - Qtd Marcação', 'Relatórios → Agenda - Qtd Marcação (escolha a agenda do mês): a linha <b>TOTAL</b> traz Presentes e Ausentes do mês (Setembro: 3 e 4). Divida Ausentes ÷ (Presentes + Ausentes + Ausências justificadas).'],
          ['Relatório da Agenda', 'Na lista de agendas, Mais ações → Relatório: resumo do mês com presentes, ausentes e desmarcações.'],
      ], [4.5, 13]),
     ('img', '49-drilldown-ausentes.png', 'Ao clicar em Taxa de Absenteísmo (Setembro/2026): as 4 sessões ausentes, com a data de inclusão do agendamento e a antecedência em dias.'),
@@ -104,13 +106,14 @@ blocks = [
           '892 ÷ 7 = <b>127,4</b>, igual ao card. O botão Exportar CSV leva a mesma lista (com a coluna Dias de antecedência) para o Excel.'),
     ('img', '50-ver-sessoes-todas.png', 'Ver sessões (Setembro/2026): as 7 sessões registradas, com Inclusão e Antecedência (dias). A média da coluna é o card "Dias de Antecedência (média)".'),
 
-    ('h2', 'Os 8 cards do topo — o que são e como conferir'),
+    ('h2', 'Os cards do topo — o que são e como conferir'),
     ('tabelagen', ['Card', 'O que é / como é calculado', 'Como conferir no sistema'],
      [
          ['Sessões Registradas (antes "Total de Sessões")', 'Quantidade de sessões <b>registradas</b> (com data) no período: Presente, Ausente, Ausente-Justificativa e Remarcação.', 'Agenda → Acessar → Filtros → somar as colunas Sessão 1 a 5 por status (exemplo acima).'],
+         ['Sessões Passadas do Mês (com e sem marcação)', 'Total das sessões do <b>mês da agenda</b> que já aconteceram: as marcadas (Presente, Ausente, Ausência justificada) mais as que ficaram <b>em branco</b>. É a base dos quatro cards de distribuição ("Presença, ausência e sem marcação"). Sessões futuras, desmarcações e remarcações ficam de fora.', 'Soma dos quatro cards de distribuição (veja a seção "Quanto já foi marcado").'],
          ['Pacientes com Sessão Registrada (antes "Pacientes Atendidos")', 'Pacientes <b>distintos</b> com ao menos uma sessão registrada no período (inclui quem faltou).', 'Na Agenda filtrada (Sessão = PRESENTE/AUSENTE), contar os nomes diferentes da coluna Paciente.'],
-         ['Taxa de Presença', 'Presentes ÷ (Presentes + Ausentes) × 100.', 'Contagens de PRESENTE e AUSENTE na Agenda (exemplo acima).'],
-         ['Taxa de Absenteísmo', 'Ausentes ÷ (Presentes + Ausentes) × 100.', 'Idem — ver seção anterior.'],
+         ['Taxa de Presença (das marcadas)', 'Presentes ÷ (Presentes + Ausentes + Ausências justificadas) × 100. Só sessões marcadas; sessões em branco não contam como presença nem como ausência. Passe o mouse no card para ver a dica.', 'Contagens de PRESENTE, AUSENTE e AUSENTE - JUSTIFICATIVA na Agenda (exemplo acima).'],
+         ['Taxa de Absenteísmo (só faltas, das marcadas)', 'Ausentes ÷ (Presentes + Ausentes + Ausências justificadas) × 100. Justificadas entram na base, mas não no percentual de faltas.', 'Idem — ver seção anterior.'],
          ['Pacientes Novos', 'Pacientes cuja <b>primeira sessão registrada de toda a história</b> cai dentro do período.', 'Relatórios → Histórico do Paciente (aba Agenda). A lista vem do mais recente para o mais antigo: vá até a <b>última página</b> para ver a primeira sessão.'],
          ['Pacientes Recorrentes', 'Pacientes do período que já tinham sessão registrada <b>antes</b> do início do período.', 'Mesma consulta acima (primeira sessão anterior ao início do período).'],
          ['Dias de Antecedência (média)', 'Média de dias entre a data de inclusão do agendamento e a data da sessão (veja a seção própria acima).', 'O card não abre lista, mas as listas dos cards de sessões e do botão <b>Ver sessões</b> trazem as colunas <b>Inclusão</b> e <b>Antecedência (dias)</b>: some a coluna e divida pelo número de linhas.'],
@@ -166,17 +169,49 @@ blocks = [
               'o relatório <b>Financeiro - Recebimentos</b> agora tem a coluna e o filtro <b>Operadora</b> '
               '(pela guia faturada), e o <b>Relatório Guia Faturamento</b> tem a opção <b>Agrupar por Operadora</b>.'),
 
-    ('h2', 'Previsto no mês da agenda: sessões previstas, pendentes e desmarcadas'),
+    ('h2', 'Previsto no mês da agenda: sessões previstas, passadas sem marcação e desmarcadas'),
     ('p', 'Logo abaixo do aviso, uma faixa de quatro cards mostra o <b>previsto no mês da agenda</b>: <b>Sessões Previstas</b> '
-          '(soma das sessões de todos os agendamentos do mês), <b>Sessões Pendentes</b> (ainda sem marcação), '
+          '(soma das sessões de todos os agendamentos do mês), <b>Sessões passadas sem marcação</b> (sessões cuja data já passou e que '
+          'continuam em branco, com o percentual entre parênteses), '
           '<b>Desmarcadas pelo Paciente</b> e <b>Desmarcadas pelo Profissional</b>. Esses números vêm do status de cada sessão '
           'do agendamento, e por isso não dependem de haver uma data gravada.'),
-    ('img', '48-dashboard-previstas.png', 'Setembro/2026: 76 sessões previstas, 69 pendentes, 0 desmarcadas pelo paciente e 0 pelo profissional.'),
+    ('img', '48-dashboard-previstas.png', 'Exemplo (Setembro/2026): 76 sessões previstas, 69 em branco, 0 desmarcadas pelo paciente e 0 pelo profissional. A imagem é do layout anterior, em que o segundo card se chamava "Sessões Pendentes (sem marcação)"; hoje ele se chama "Sessões passadas sem marcação" e mostra também o percentual.'),
     ('aviso', 'Cuidados: (1) esses quatro cards são sempre por <b>mês da agenda</b>; se o período informado não for de meses '
               'fechados (por exemplo, 10 a 20 de setembro), eles mostram o mês inteiro, e a tela avisa isso. '
               '(2) Como conferir: Sessões Previstas = coluna "Qtde. Sessões" do relatório Agenda - Qtd Marcação (76 em Setembro). (3) Sessões Previstas e Sessões Registradas nem sempre fecham exatamente com as '
-              'Pendentes, porque remarcações e lançamentos fora do dia previsto entram de forma diferente (em Setembro fecha: 69 pendentes + '
-              '7 registradas = 76 previstas). Use como referência, não como igualdade contábil.'),
+              'sem marcação, porque remarcações e lançamentos fora do dia previsto entram de forma diferente (em Setembro fecha: 69 em branco + '
+              '7 registradas = 76 previstas). Use como referência, não como igualdade contábil. '
+              '(4) Só contam como "sem marcação" as sessões cuja data <b>já passou</b>; sessões futuras em branco não entram. '
+              'No sistema, a situação em branco ("Selecione") e a antiga opção "****" são a mesma coisa: sem marcação; a opção "****" deixou de existir na tela da sessão e as sessões antigas passaram a aparecer em branco.'),
+
+    ('h2', 'Quanto já foi marcado: presença, ausência e sem marcação (somam 100%)'),
+    ('p', 'As taxas de presença e de absenteísmo olham só as sessões que já foram marcadas. Para você saber <b>quanto da agenda passada ainda '
+          'está sem marcação</b>, logo abaixo das taxas o Dashboard mostra o bloco <b>Presença, ausência e sem marcação</b>, com quatro cards que '
+          '<b>somam 100%</b>: <b>Presentes</b>, <b>Ausentes</b>, <b>Ausências justificadas</b> e <b>Sem marcação</b>, cada um com o percentual e a quantidade '
+          '(por exemplo, "6 de 57"). A base é o card <b>Sessões Passadas do Mês</b>: as sessões do mês da agenda que já foram marcadas ou cuja data já passou '
+          '(sessões futuras ficam de fora; desmarcações e remarcações também). Clicar em Presentes ou Ausentes abre a lista das sessões.'),
+    ('tabelagen', ['Exemplo (uma clínica em Outubro/2026)', 'Sessões', '% das passadas'],
+     [
+         ['Presentes', '6', '10,5%'],
+         ['Ausentes', '1', '1,8%'],
+         ['Ausências justificadas', '0', '0%'],
+         ['Sem marcação', '50', '87,7%'],
+         ['Total de sessões passadas', '57', '100%'],
+     ], [8.0, 4.0, 5.5]),
+    ('p', 'Neste exemplo, a Taxa de Presença do topo mostra <b>85,7%</b> (6 de 7 sessões marcadas), mas só <b>12,3%</b> das sessões passadas '
+          'estão marcadas. Por isso, quando <b>menos de 50%</b> das sessões passadas do mês estão marcadas, aparece um <b>aviso amarelo</b> logo abaixo das taxas: '
+          '"Só X% das sessões passadas do mês da agenda estão marcadas (N de M). As taxas de presença e de absenteísmo acima valem só para essas sessões e podem não representar a clínica."'),
+    ('aviso', 'Como usar: antes de tirar conclusões da Taxa de Presença, confira o bloco <b>Presença, ausência e sem marcação</b>. Se a maior parte está em '
+              '<b>Sem marcação</b>, peça à recepção ou aos profissionais para registrar Presente/Ausente na Agenda. Se, ao contrário, quase tudo está como '
+              '<b>Presente</b> e quase nada como Ausente, vale conferir se as marcações estão sendo feitas uma a uma, e não em lote no fim do mês.'),
+    ('h2', 'Card "Agendamentos com sessões diferentes do esperado"'),
+    ('p', 'Abaixo dos cards do previsto no mês aparece um card que mostra <b>quantos agendamentos semanais têm uma quantidade de sessões diferente da esperada para o mês</b>, '
+          'no formato "X de Y agendamentos semanais (Z%)". A quantidade esperada é o número de vezes que o dia da semana do agendamento ocorre no mês, '
+          '<b>descontando os feriados cadastrados</b> pela clínica. Abaixo do número o card separa os que têm <b>sessões a menos</b> '
+          '(informando quantos têm só 1 sessão e quantos têm 2 ou mais) e os que têm <b>sessões a mais</b>.'),
+    ('aviso', '<b>Por que há tantos?</b> A agenda de um mês é criada copiando a do mês anterior, com a mesma quantidade de sessões. Como um mês tem 4 e outro 5 ocorrências do mesmo '
+              'dia da semana (por exemplo, 5 segundas), a diferença aparece sem ser um erro de cadastro. Os agendamentos de <b>1 sessão</b> costumam ser marcações pontuais, e não erro. '
+              'Quando o período é de um único mês, o card traz o atalho <b>Ver e ajustar</b>, que abre a tela Divergência Sessões desse mês (veja o manual Divergências de Sessão e Fechar mês da Agenda).'),
     ('h2', 'Como ver quais sessões compõem cada número (novo)'),
     ('p', 'Cada número do Dashboard pode ser aberto para mostrar <b>as sessões que o formam</b>. Clique em um dos cards '
           '(Sessões Registradas, Pacientes, Taxa de Presença, Taxa de Absenteísmo), em uma linha das tabelas Por '
