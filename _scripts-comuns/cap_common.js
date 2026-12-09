@@ -3,14 +3,19 @@ const path = require('path');
 const { chromium } = require('C:/Projetos/W_Clinica/FrontClinica/node_modules/playwright');
 const API = process.env.E2E_API_URL || 'http://localhost:49041/api';
 const APP = process.env.E2E_APP_URL || 'http://localhost:4222';
-const LOGIN = process.env.E2E_LOGIN || '43660781045';
-const SENHA = process.env.E2E_SENHA || 'Cli43660';
+const LOGIN = process.env.E2E_LOGIN || '55555555555';
+const SENHA = process.env.E2E_SENHA || 'Cli55555';
 
 async function loginApi(login = LOGIN, senha = SENHA, idClinica = 1) {
   const r1 = await fetch(`${API}/usuario/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ Login: login, Senha: senha }) });
   const j1 = await r1.json();
   const r2 = await fetch(`${API}/clinicausuario/SelecionarClinica`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${j1.data.token}` }, body: JSON.stringify({ IdUsuario: j1.data.id, IdClinica: idClinica, IdPerfilEscolha: 0 }) });
-  const j2 = await r2.json();
+  let j2 = await r2.json();
+  // perfil secundário (ex.: E2E_PERFIL=50 para administrador): a troca é feita com o token da clínica já selecionada
+  if (process.env.E2E_PERFIL) {
+    const r3 = await fetch(`${API}/clinicausuario/SelecionarClinica`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${j2.data.token}` }, body: JSON.stringify({ IdUsuario: j1.data.id, IdClinica: idClinica, IdPerfilEscolha: Number(process.env.E2E_PERFIL) }) });
+    j2 = await r3.json();
+  }
   return { token: j2.data.token, nome: j2.data.nome, id: j2.data.id, papel: j2.data.papel, clinicaConfig: j2.data.clinicaConfig || [], permissoes: j2.data.permissoes || j2.data.Permissoes || [] };
 }
 

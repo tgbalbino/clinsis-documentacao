@@ -1,0 +1,44 @@
+{
+  "listaBotoes": [
+    "Filtros"
+  ],
+  "abaWhatsApp": 0,
+  "consent": "Não autorizo receber lembretes e confirmações por WhatsApp",
+  "agendaBotoes": [
+    "Voltar",
+    "Filtros F4",
+    "Limpar filtros",
+    "Relatórios",
+    "Exportar",
+    "Pesquisa rápida F2",
+    "Enviar lembretes",
+    "Somente vagos F3",
+    "Mais opções",
+    "Hoje 09/12",
+    "Amanhã 10/12",
+    "Detalhes",
+    "Form.",
+    "Data",
+    "Dia",
+    "Hora",
+    "Profissional",
+    "Atend.",
+    "Espec.",
+    "Paciente",
+    "Plano",
+    "Ses",
+    "Sessão 1",
+    "Sessão 2",
+    "Sessão 3",
+    "Sessão 4",
+    "Sessão 5",
+    "Método",
+    "Particular",
+    "Coop"
+  ],
+  "respostas": {
+    "Ontem": "(09/12) Amanhã (10/12) Atualizar 0 Agendamentos 0 Enviadas 0 Falhas 0 Confirmados 0 Não vão 0 Sem resposta Todos Confirmados Não vão Sem resposta Falha no envio Hora Paciente Profissional Mensagem Resposta (link) Nenhum registro para o dia. Fechar",
+    "Amanhã": "(09/12) Amanhã (10/12) Atualizar 0 Agendamentos 0 Enviadas 0 Falhas 0 Confirmados 0 Não vão 0 Sem resposta Todos Confirmados Não vão Sem resposta Falha no envio Hora Paciente Profissional Mensagem Resposta (link) Nenhum registro para o dia. Fechar",
+    "Hoje": "(09/12) Amanhã (10/12) Atualizar 3 Agendamentos 3 Enviadas 0 Falhas 1 Confirmados 1 Não vão 1 Sem resposta Todos Confirmados Não vão Sem resposta Falha no envio Hora Paciente Profissional Mensagem Resposta (link) 08:40 ** ACOLHIMENTO ** Profissional 01 Lida 04/12 08:33 "
+  }
+}

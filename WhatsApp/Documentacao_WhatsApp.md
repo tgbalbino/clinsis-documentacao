@@ -1,8 +1,8 @@
 # WhatsApp - lembretes e confirmações
 
-_Envio manual e envio automático pela API oficial da Meta: requisitos, configuração, templates, consentimento e acompanhamento_
+_Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento_
 
-Versão 1.3 — 16/10/2026
+Versão 2.0 — 09/12/2026
 
 O ClinSis avisa os pacientes de seus agendamentos por WhatsApp de duas formas: o envio manual, em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o envio automático pela API oficial da Meta (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte e o paciente confirma ou avisa que não poderá ir por um link. Este documento explica as duas formas, o que a clínica precisa ter na Meta, como configurar, como acompanhar e os erros mais comuns.
 
@@ -25,9 +25,9 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/2lvKkYApZFE](https://y
 |---|---|---|
 | Tabelas Aux. → WhatsApp | Painel com o resumo de mensagens, a definição da mensagem, o envio manual de lembretes e o telefone/chave da integração antiga (WhatsGW). | Administrador |
 | Agenda → Enviar lembretes | Atalho para a tela de envio manual dos lembretes de hoje e de amanhã. | Recepção / Administrador |
-| Tabelas Aux. → WhatsApp Meta | Configuração do envio automático: conta da Meta, lembrete, filtros, templates, disparos e mensagens. | Administrador |
-| Cadastros → Paciente → Dados principais | Campo Celular para WhatsApp e a autorização de recebimento, logo abaixo dos telefones. | Recepção / Administrador |
-| Agenda → Respostas WhatsApp (no celular: Mais → Respostas WhatsApp) | Respostas dos pacientes de ontem, hoje e amanhã, com o botão Reenviar para as mensagens que falharam. | Recepção / Administrador |
+| Tabelas Aux. → WhatsApp Meta | Seis abas: Configuração (conta da Meta, lembrete e filtros), Templates, Disparos, Mensagens, Marketing e Ausentes. | Administrador |
+| Cadastros → Paciente → Dados principais | A opção Não autorizo receber lembretes e confirmações por WhatsApp, logo abaixo dos telefones. O envio usa o Celular 1. | Recepção / Administrador |
+| Agenda → faixa Respostas (e Mais opções → Respostas WhatsApp) | Resumo do dia na própria Agenda e, ao abrir, as respostas dos pacientes de ontem, hoje e amanhã, com o botão Reenviar para as mensagens que falharam. | Recepção / Administrador |
 
 ![Painel WhatsApp: cartões de resumo, mensagem de aviso, lembretes do dia (envio manual) e integração antiga.](00-painel-whatsapp.png)
 
@@ -52,6 +52,8 @@ Em Definir mensagem escreva o texto que será usado nos avisos manuais. Os campo
 _Definir mensagem: texto padrão do aviso de agendamento._
 
 ## 2. Envio automático pela Meta: o que a clínica precisa ter
+
+> ⚠️ Dois caminhos para ligar a conta. Na aba Configuração, o campo App da Meta define como a clínica se conecta: App próprio da clínica (padrão), em que a clínica cria o aplicativo na Meta e informa o App Secret; ou App do Clinsis, em que a clínica não precisa criar conta de desenvolvedor: basta atribuir a conta do WhatsApp ao Clinsis como parceiro. O segundo caminho está explicado logo após o passo a passo resumido.
 
 O envio automático usa a WhatsApp Business Platform (Cloud API), o serviço oficial da Meta para empresas. A clínica precisa criar e manter esta estrutura na Meta; o ClinSis apenas usa os dados dela. Você precisa de:
 
@@ -91,6 +93,18 @@ O envio automático usa a WhatsApp Business Platform (Cloud API), o serviço ofi
 | 6 | Nas Configurações do negócio, crie um Usuário do sistema administrador, atribua a ele o aplicativo e a conta do WhatsApp e gere o token sem expiração com as permissões whatsapp_business_messaging, whatsapp_business_management e business_management. Guarde o token em local seguro; ele é mostrado uma única vez. |
 | 7 | Informe à equipe do ClinSis o endereço de retorno (webhook) e a chave de verificação que ela fornecer, e cadastre-os no aplicativo em WhatsApp → Configuração → Webhook, assinando o campo messages. É por ele que o sistema recebe entregas, leituras e falhas. |
 
+## Alternativa sem conta de desenvolvedor: App do Clinsis
+
+Escolhendo App do Clinsis em App da Meta, a tela mostra o passo a passo e dispensa a criação do aplicativo na Meta (passos 2 e 7 acima). O sistema usa o App Secret e o token de verificação do Clinsis, e o token de acesso passa a ser o do Clinsis.
+
+| Passo | O que fazer |
+|---|---|
+| 1 | No WhatsApp Manager (business.facebook.com), tenha a conta do WhatsApp Business e o número da clínica. |
+| 2 | Em Configurações do negócio → Contas → Contas do WhatsApp, abra a conta e use Atribuir parceiro, dando controle total ao Clinsis. O ID do negócio do Clinsis aparece na própria tela (com botão para copiar); se não aparecer, peça ao suporte. |
+| 3 | Cadastre a forma de pagamento na conta do WhatsApp: a cobrança das conversas é da clínica. |
+| 4 | No ClinSis, informe o WABA ID e o Phone Number ID (WhatsApp Manager → Telefones) e salve. Deixe o access token em branco para usar o do Clinsis. |
+| 5 | Avise o suporte do Clinsis para liberar a conta. Depois clique em Verificar conexão e em Inscrever webhook. |
+
 ## 3. Configuração no ClinSis
 
 Em Tabelas Aux. → WhatsApp Meta, aba Configuração. No alto, um quadro de ativação mostra o que ainda falta: WABA ID e Phone Number ID, token salvo, link público de confirmação, template aprovado vinculado ao lembrete, integração ativa e lembrete de agendamento ativo. As etiquetas API e Envio automático indicam se o servidor está pronto e se o envio está ligado.
@@ -102,13 +116,14 @@ _Configuração: lista de verificação da ativação, dados da conta da Meta e 
 | Campo | O que informar |
 |---|---|
 | Integração ativa | Liga ou desliga a integração para a clínica. |
+| App da Meta | App próprio da clínica (padrão) ou App do Clinsis (veja a alternativa sem conta de desenvolvedor). |
 | WABA ID / Phone Number ID / Número de exibição | Dados anotados na Meta (passo 4). O número de exibição é o telefone que o paciente vê. |
 | Access token | Token do usuário do sistema (passo 6). Depois de salvo, o campo fica em branco e aparece "Token salvo"; deixe em branco para mantê-lo. Se o ClinSis já fornece um token próprio para a clínica, o campo é opcional e a tela mostra "Usando o token do Clinsis"; para usar o token da própria clínica, cole-o e salve. |
 | Lembrete de agendamento (chave) | Liga o lembrete automático. Sem ela nada é enviado. |
 | Gerar lembretes às | Horário em que o sistema prepara os lembretes dos agendamentos do dia seguinte (por exemplo, 08:00). |
 | Template do lembrete | Template aprovado que será usado. Pelo botão Ver texto vê-se como o paciente o recebe. |
 
-Depois de preencher, clique em Testar conexão para conferir se a Meta aceita os dados e em Salvar configuração.
+Depois de preencher, clique em Testar conexão para conferir se a Meta aceita os dados e em Salvar configuração. Os botões Verificar conexão, Verificar webhook e Inscrever webhook conferem e ligam o retorno de entrega e leitura. Se o WABA ID informado já estiver em uso por outra empresa no ClinSis, o sistema avisa ao salvar e pergunta se você quer continuar ou cancelar.
 
 > ⚠️ O endereço público da página de confirmação, a chave do webhook e o segredo do aplicativo ficam no servidor e são configurados pela equipe técnica do ClinSis. Se o quadro de ativação indicar "API: pendente", solicite essa configuração.
 
@@ -118,15 +133,11 @@ _Ver texto: o corpo do template, as variáveis e como a mensagem aparece para o 
 
 ## Filtros: quando não enviar o lembrete
 
-Em Não enviar lembrete quando marque os valores do agendamento que devem ser ignorados: atendimento particular, forma de atendimento, plano, cooparticipativo, especialidades, tipos de marcação, método e programa. Um agendamento que combine com qualquer valor marcado não gera lembrete.
-
-![Filtros do lembrete: cada quadro abre a lista de valores que devem ser ignorados.](05-meta-filtros.png)
-
-_Filtros do lembrete: cada quadro abre a lista de valores que devem ser ignorados._
+Em Não enviar lembrete quando marque os valores do agendamento que devem ser ignorados: atendimento particular, forma de atendimento, plano, cooparticipativo, especialidades, tipos de marcação, método e programa (os quadros na própria tela de Configuração). Um agendamento que combine com qualquer valor marcado não gera lembrete.
 
 ## Quem recebe o lembrete
 
-O lembrete automático é gerado uma vez por dia para os agendamentos do dia seguinte, por paciente: uma única mensagem reúne todos os horários do paciente. Só entram pacientes com WhatsApp autorizado e que não sejam barrados pelos filtros acima. Para o agendamento fixo (semanal), o lembrete só é gerado se existir a agenda do mês da consulta; sem a agenda daquele mês, o horário não gera lembrete. No link de confirmação, cada agendamento aparece como um item próprio.
+O lembrete automático é gerado uma vez por dia para os agendamentos do dia seguinte, por paciente: uma única mensagem reúne todos os horários do paciente. Só entram pacientes autorizados, com Celular 1 válido, e que não sejam barrados pelos filtros acima. Quando há pacientes com celular inválido, o sistema avisa os administradores pelo sino e por e-mail. Para o agendamento fixo (semanal), o lembrete só é gerado se existir a agenda do mês da consulta; sem a agenda daquele mês, o horário não gera lembrete. No link de confirmação, cada agendamento aparece como um item próprio.
 
 ## Simular próximos envios
 
@@ -153,13 +164,36 @@ _Templates: status de cada modelo e vínculo com a rotina de lembrete._
 | Texto fixo | O texto aprovado não pode ser alterado. Para mudar, crie um novo template e vincule-o. |
 | Testar | Envia o template escolhido para um número de teste informado. Use com cuidado: é um envio real e pode ser cobrado. |
 
+## Criar um template pelo sistema
+
+O botão Novo template abre a janela de criação. No alto há modelos prontos: lembrete com confirmação, contato após ausência, link de assinatura de documento e marketing simples; clique em Usar modelo e o formulário é preenchido, podendo ser ajustado. Também dá para carregar um rascunho salvo antes.
+
+![Novo template: modelos prontos, nome, idioma, categoria e rotina do sistema.](07b-novo-template.png)
+
+_Novo template: modelos prontos, nome, idioma, categoria e rotina do sistema._
+
+| Campo | Como preencher |
+|---|---|
+| Nome | Letras minúsculas, números e sublinhado (por exemplo, lembrete_consulta). |
+| Idioma e Categoria | Português (BR), Inglês (EUA) ou Espanhol; Utilidade ou Marketing. |
+| Rotina do sistema | Liga o template a uma rotina: Lembrete de agendamento, Mensagem após ausência, Link de assinatura de documento ou Marketing. Em Nenhuma, o template não tem automação. |
+| Tipo de cabeçalho | Sem mídia ou com imagem; no marketing, a mídia é enviada junto com cada campanha. |
+| Texto, rodapé, botões e variáveis | O texto aceita variáveis numeradas ({{1}}, {{2}}...), com exemplos; é possível incluir rodapé e botões. A rotina define quantas variáveis o template precisa ter. |
+| Salvar rascunho / Enviar para aprovação | Salvar rascunho guarda para terminar depois; Enviar para aprovação manda o modelo para a análise da Meta. Depois, use Sincronizar para atualizar o status. |
+
+O botão Excluir de cada linha remove o template na Meta e no sistema. Antes, a janela analisa o que será afetado: se uma rotina usa o template, ela é desvinculada e deixa de enviar até você vincular outro aprovado; e, depois de excluído, a Meta pode impedir criar outro com o mesmo nome e idioma por um período. Como a ação não pode ser desfeita, é preciso marcar Entendo que não poderei desfazer a exclusão para liberar o botão Excluir definitivamente.
+
+![Excluir template: aviso das rotinas afetadas e confirmação obrigatória.](07c-excluir-template.png)
+
+_Excluir template: aviso das rotinas afetadas e confirmação obrigatória._
+
 ## 5. Consentimento do paciente
 
-O sistema só envia a quem autorizou. No cadastro do paciente, em Dados principais, no campo Celular para WhatsApp, informe o celular e marque "Autorizo receber lembretes e confirmações por WhatsApp". Sem a marca, o selo fica Autorização pendente e nenhuma mensagem é enviada.
+O consentimento funciona por exclusão (opt-out): o paciente é considerado autorizado até pedir para não receber. No cadastro do paciente, em Dados principais, logo abaixo dos telefones, marque Não autorizo receber lembretes e confirmações por WhatsApp quando ele recusar; um selo ao lado mostra a situação (Autorizado ou não). O envio usa o Celular 1 do cadastro, que precisa ser um número válido: o antigo campo "Celular para WhatsApp" deixou de existir.
 
-![Cadastro do paciente, Dados principais: Celular para WhatsApp, autorização e situação (Autorização pendente).](11-paciente-aba-whatsapp.png)
+![Cadastro do paciente: a opção "Não autorizo receber lembretes e confirmações por WhatsApp" e o selo de situação, abaixo do Celular 1.](11b-paciente-consentimento.png)
 
-_Cadastro do paciente, Dados principais: Celular para WhatsApp, autorização e situação (Autorização pendente)._
+_Cadastro do paciente: a opção "Não autorizo receber lembretes e confirmações por WhatsApp" e o selo de situação, abaixo do Celular 1._
 
 Na lista de pacientes, a coluna com o ícone do WhatsApp mostra com um visto verde quem já autorizou e com um X vermelho quem não autorizou. O filtro da lista permite ver só os que autorizaram ou só os que não autorizaram.
 
@@ -167,7 +201,7 @@ Na lista de pacientes, a coluna com o ícone do WhatsApp mostra com um visto ver
 
 _Lista de pacientes: coluna WhatsApp indica quem autorizou o recebimento._
 
-> ⚠️ Registre a autorização somente quando o paciente ou responsável consentir de fato (por exemplo, no termo de atendimento). É uma exigência da LGPD e das regras do WhatsApp.
+> ⚠️ Respeite sempre o pedido do paciente: quem não quiser receber deve ficar com a opção Não autorizo marcada. No marketing, o contato que responde sair é tratado como sem autorização e deixa de receber as campanhas. Registre os termos de consentimento da clínica conforme a LGPD e as regras do WhatsApp.
 
 ## 6. Confirmação feita pelo paciente
 
@@ -179,11 +213,11 @@ A mensagem enviada traz o botão Confirmar meus horários. Ele abre uma página 
 
 ## Disparos
 
-Mostra um disparo por dia com início, término, total de pacientes, enviadas, falhas, respostas e a situação. Use o filtro de período (por exemplo, últimos 30 dias) e o botão de atualizar.
+A aba traz Disparos e planejamentos: um disparo por dia de lembrete, e também as campanhas de marketing e os envios agendados para o futuro, com início, término, total de pacientes, enviadas, falhas, respostas e a situação. O filtro de período vai de Últimos 7 dias a Todos, e há Próximos 30 dias para ver o que está agendado. Ao abrir uma linha aparece o detalhe (pacientes autorizados, sem autorização, mensagens na fila, presenças confirmadas, ausências informadas, sem resposta) e o registro de informações, avisos e erros. Em um disparo agendado, Alterar data e hora fica disponível até 10 minutos antes do envio e Excluir agendamento até 5 minutos antes; a nova data precisa ter pelo menos 25 minutos de antecedência.
 
-![Disparos: resumo diário do envio automático.](08-meta-disparos.png)
+![Disparos e planejamentos: resumo de cada envio, com filtro de período.](08-meta-disparos.png)
 
-_Disparos: resumo diário do envio automático._
+_Disparos e planejamentos: resumo de cada envio, com filtro de período._
 
 ## Mensagens
 
@@ -203,11 +237,15 @@ _Mensagens: status de cada envio e, em caso de falha, o código e o motivo do er
 
 ## Respostas dos pacientes na Agenda
 
-Na Agenda, o botão Respostas WhatsApp (no celular, em Mais; também na tela de Pacientes do dia do profissional) abre a janela Respostas dos pacientes - WhatsApp Meta, com as abas Ontem, Hoje e Amanhã. Ela traz os contadores de agendamentos, enviadas, falhas, confirmados, não vão e sem resposta, e um filtro para listar só um desses grupos, inclusive Falha no envio. A recepção usa para ligar aos que não responderam e liberar horários dos que avisaram que não vêm.
+Na Agenda, uma faixa Respostas logo acima da lista mostra o resumo de hoje e de amanhã (ou "Nenhum lembrete enviado para este dia"), com o botão Detalhes. Também aparece nas telas de agenda do profissional. O botão Respostas WhatsApp (em Mais opções, no celular em Mais) abre a janela Respostas dos pacientes - WhatsApp Meta, com as abas Ontem, Hoje e Amanhã. Ela traz os contadores de agendamentos, enviadas, falhas, confirmados, não vão e sem resposta, e um filtro para listar só um desses grupos, inclusive Falha no envio. A recepção usa para ligar aos que não responderam e liberar horários dos que avisaram que não vêm.
 
-![Respostas dos pacientes: abas Ontem, Hoje e Amanhã, contadores e lista por horário (aqui sem mensagens no dia).](12-agenda-respostas-whatsapp.png)
+![Agenda: a faixa Respostas, acima da lista, resume os lembretes do dia.](12a-agenda-botoes.png)
 
-_Respostas dos pacientes: abas Ontem, Hoje e Amanhã, contadores e lista por horário (aqui sem mensagens no dia)._
+_Agenda: a faixa Respostas, acima da lista, resume os lembretes do dia._
+
+![Respostas dos pacientes: abas Ontem, Hoje e Amanhã, contadores e lista por horário, com a resposta de cada paciente.](12-agenda-respostas-whatsapp.png)
+
+_Respostas dos pacientes: abas Ontem, Hoje e Amanhã, contadores e lista por horário, com a resposta de cada paciente._
 
 ## Reenviar mensagens com falha
 
@@ -223,11 +261,55 @@ Quando uma mensagem falha, a linha mostra o motivo em português (por exemplo, n
 
 > ⚠️ Se a falha continuar, o motivo indica o que corrigir: celular do paciente, pagamento da conta na Meta, template aprovado ou limite de envios. Corrija e use Reenviar novamente.
 
+## 8. Marketing pelo WhatsApp
+
+A aba Marketing envia uma campanha, agendada para uma data e hora, a contatos que autorizaram receber marketing. O fluxo tem três etapas: 1. Público, 2. Template e horário e 3. Resumo.
+
+Etapa 1: importar contatos. Clique em Baixar modelo CSV, preencha as colunas nome, whatsapp e opt_in_marketing (sim ou não) e selecione o arquivo. O sistema confere cada linha e mostra os totais (Total, Elegíveis, Duplicados, Sem autorização e Bloqueados) e o motivo de cada contato que ficou de fora. Só é elegível quem tem opt-in "sim" no arquivo e autorização ativa no sistema.
+
+![Importação do CSV: dois contatos elegíveis e três bloqueados (sem opt-in registrado, sem autorização e celular inválido).](13c-marketing-importado.png)
+
+_Importação do CSV: dois contatos elegíveis e três bloqueados (sem opt-in registrado, sem autorização e celular inválido)._
+
+| Situação do contato | Significado |
+|---|---|
+| Elegível | Pode receber a campanha. |
+| SEM_OPT_IN | O opt-in de marketing não foi informado ou não há autorização ativa para esse número no sistema. |
+| OPT_OUT | O contato não autorizou marketing (ou respondeu sair). |
+| FORMATO_INVALIDO | Celular inválido. |
+| DUPLICADO | O mesmo número já aparece no arquivo. |
+
+Etapa 2: template e horário. Informe o nome da campanha e escolha um template de marketing aprovado. A tela mostra as variáveis do template (por exemplo, o nome do contato, preenchido automaticamente). Se o template tem cabeçalho de imagem, vídeo ou PDF, o campo Mídia desta campanha é obrigatório, com pré-visualização; se tem botão com link, informe a URL HTTPS do botão. Escolha a data e hora (o fuso é America/Sao_Paulo e o envio precisa ser agendado com pelo menos 25 minutos de antecedência).
+
+![Template e horário: nome da campanha, template aprovado, mídia obrigatória e data e hora do envio.](13d-marketing-template.png)
+
+_Template e horário: nome da campanha, template aprovado, mídia obrigatória e data e hora do envio._
+
+Etapa 3: resumo. Mostra as mensagens previstas, os bloqueados, a data e hora, o template e o fuso. Ao clicar em Agendar, somente os contatos elegíveis entram na fila. A Meta pode rejeitar, limitar ou não entregar algumas mensagens; o resultado é acompanhado em Disparos e Mensagens. Se houver falhas que não sejam de número ou telefone, o disparo oferece o reenvio das falhas, com nova data e hora.
+
+> ⚠️ Marketing só é enviado com template da categoria Marketing aprovado pela Meta, e o custo por mensagem de marketing costuma ser maior que o de utilidade. Consulte a tabela de preços atual da Meta.
+
+## 9. Mensagem para ausentes
+
+A aba Ausentes envia uma mensagem de contato aos pacientes que faltaram. Entram somente pacientes com a sessão marcada como AUSENTE na data escolhida: ausência justificada e sessão sem marcação não entram. Antes, cadastre e vincule um template de ausência (rotina Mensagem após ausência, na aba Templates; há um modelo pronto).
+
+Envio manual. Escolha a data da ausência, filtre por Particular, Plano e Método (sem marcação: todos) e clique em Buscar ausentes. A tela mostra os totais (ausentes na data, dentro do filtro, elegíveis e não elegíveis) e a lista, com os horários, o plano, o método, o telefone mascarado e a situação. Marque os pacientes elegíveis (ou use Selecionar todos os elegíveis deste filtro) e clique em Enviar selecionados. O envio é enfileirado e acompanhado em Mensagens.
+
+![Envio manual para ausentes: busca por data e filtros, com a lista de pacientes elegíveis.](14-ausentes-manual.png)
+
+_Envio manual para ausentes: busca por data e filtros, com a lista de pacientes elegíveis._
+
+Envio automático. Em Programação automática, ative a rotina, escolha o horário, se envia no mesmo dia ou no dia seguinte, o template aprovado e os filtros. No mesmo dia, entram somente as ausências registradas até o horário escolhido; as posteriores podem ser enviadas manualmente. A rotina envia uma mensagem por paciente e data de ausência. O botão Simular com a data selecionada mostra o resultado antes, e Salvar programação grava. A programação pode ficar desativada para usar só o envio manual.
+
+![Programação automática do envio para ausentes: horário, momento do envio, template e filtros.](14b-ausentes-automatico.png)
+
+_Programação automática do envio para ausentes: horário, momento do envio, template e filtros._
+
 ## Efetividade do aviso e dia sem expediente
 
 Para saber se o lembrete vale a pena, existe a tela Relatórios → WhatsApp Meta → Efetividade do aviso (só administrador). Ela cruza o que aconteceu com a mensagem (enviada, entregue, lida, link aberto, resposta) com o que foi lançado na agenda (presente, faltou, desmarcou) e mostra a taxa de falta de quem recebeu o aviso e de quem não recebeu, as faltas evitadas (estimativa), o tempo mediano até responder e o custo por falta evitada. Veja o manual Efetividade do Aviso por WhatsApp.
 
-Quando a data da consulta cai em feriado ou recesso cadastrado na Inatividade da clínica, a simulação dos próximos envios e o link do paciente mostram o aviso de dia sem expediente, para o paciente não confirmar uma consulta que não vai acontecer.
+Quando a data da consulta cai em feriado ou dia sem expediente da clínica, a simulação dos próximos envios e o link do paciente mostram o aviso de dia sem expediente, para o paciente não confirmar uma consulta que não vai acontecer.
 
 ## Erros comuns
 
@@ -240,7 +322,10 @@ Quando a data da consulta cai em feriado ou recesso cadastrado na Inatividade da
 | Falha só em alguns pacientes | Número inválido ou sem WhatsApp. | Corrija o celular no cadastro do paciente e use Reenviar na janela de respostas da Agenda. |
 | O botão Enviar está desabilitado no envio manual | A data escolhida não é hoje nem amanhã, ou o paciente está sem celular válido. | Escolha hoje ou amanhã; corrija o celular no cadastro. |
 | Paciente com horário fixo não recebeu o lembrete | Não existe a agenda do mês da consulta para esse horário fixo. | Crie a agenda do mês e confira novamente em Simular próximos envios. |
-| Entrega e leitura não atualizam | Webhook não configurado na Meta. | Refaça o passo 7 e confirme a chave de verificação. |
+| Entrega e leitura não atualizam | Webhook não configurado na Meta. | Refaça o passo 7 (ou use Verificar webhook e Inscrever webhook) e confirme a chave de verificação. |
+| Contato do marketing aparece como SEM_OPT_IN | O opt-in não foi informado no arquivo ou não há autorização ativa para esse número. | Confira a coluna opt_in_marketing e o cadastro do paciente; só contatos autorizados recebem. |
+| Não consigo avançar na etapa 2 do marketing | O template exige mídia ou link e eles não foram informados, ou a data é muito próxima. | Anexe a mídia, informe a URL HTTPS e escolha uma data com mais de 25 minutos de antecedência. |
+| Ausente elegível não aparece na busca | A sessão não está marcada como AUSENTE (justificada e sem marcação ficam de fora) ou o celular é inválido. | Confira a marcação da sessão na Agenda e o Celular 1 do paciente. |
 
 ## Boas práticas
 
@@ -250,7 +335,8 @@ Quando a data da consulta cai em feriado ou recesso cadastrado na Inatividade da
 | Guarde o token com segurança | Quem tem o token envia mensagens em nome da clínica. Se vazar, gere um novo e atualize no sistema. |
 | Monitore Disparos e Mensagens | Falhas de pagamento ou de template interrompem os envios. |
 | Mantenha o texto sem dados sensíveis | O lembrete traz só nome, data e horários; não inclua diagnóstico ou valores. |
-| Respeite a autorização do paciente | Quem pedir para não receber deve ter a marca removida do cadastro. |
+| Respeite a autorização do paciente | Quem pedir para não receber deve ficar com a opção "Não autorizo" marcada no cadastro. |
+| Use marketing com parcimônia | Só contatos com opt-in e template de marketing aprovado; envie em horário comercial e evite repetir campanhas em curto prazo. |
 | Confira os custos na Meta | A cobrança é por mensagem; mensagens de utilidade dentro de uma conversa aberta podem não ser cobradas. Consulte a tabela de preços atual da Meta. |
 
 > ⚠️ O envio manual continua disponível a qualquer momento e não depende da Meta, o que o torna uma alternativa caso o envio automático esteja indisponível.
