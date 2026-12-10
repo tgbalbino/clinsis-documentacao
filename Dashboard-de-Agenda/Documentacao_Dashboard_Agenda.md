@@ -2,7 +2,7 @@
 
 _O que significa cada informação e como conferir cada uma no sistema_
 
-Versão 3.4 — 18/10/2026
+Versão 4.0 — 10/12/2026
 
 O Dashboard de Agenda reúne, num só lugar, números sobre os atendimentos de um período: sessões, pacientes, presença/falta, ocupação da agenda e faturamento por convênio. Este manual explica o que cada card, gráfico e tabela representa, como o número é calculado e, principalmente, como conferir cada valor dentro do sistema — com um exemplo real passo a passo (Setembro/2026).
 
@@ -10,13 +10,31 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/UqmqBCSoWXo](https://y
 
 ---
 
-## Onde encontrar e o filtro de período
+## Onde encontrar e os filtros: competência e método
 
-Acesso em Agenda → Dashboard Agenda (perfil administrador). Os filtros são Período - Início e Período - Fim; ao abrir, vêm com o mês corrente, e o botão de borracha volta a esse padrão. O filtro de Profissional existe no sistema, mas não aparece na tela: o Dashboard sempre mostra todos os profissionais juntos.
+Acesso em Agenda → Dashboard Agenda (perfil administrador). O Dashboard trabalha por competência mensal: escolha o Mês e o Ano e, se quiser, o Método (todos os métodos ou um específico, como JEDI ou Padrão), e clique em Buscar. O mês inteiro é sempre considerado, o que evita números de um intervalo incompleto. O botão de borracha volta ao mês corrente. O filtro de Profissional existe no sistema, mas não aparece na tela: o Dashboard mostra todos os profissionais juntos.
 
-![Dashboard filtrado para Setembro/2026 (01/09 a 30/09) — os números deste exemplo serão conferidos abaixo.](40-dashboard-setembro-cards.png)
+| Botão ou opção | Para que serve |
+|---|---|
+| Buscar | Calcula o Dashboard para a competência e o método escolhidos. |
+| Ver sessões | Abre a lista das sessões registradas da competência (com Inclusão e Antecedência), com o botão Exportar. |
+| Relatório | Abre o relatório de Agenda da competência, já com o método escolhido. Só fica disponível para um mês completo com uma única agenda. |
+| Borracha | Volta ao mês corrente e a todos os métodos. |
+| Exibir indicadores resumidos | Liga ou desliga os cartões do topo (entradas, saídas e taxas). A escolha fica guardada para o usuário. |
 
-_Dashboard filtrado para Setembro/2026 (01/09 a 30/09) — os números deste exemplo serão conferidos abaixo._
+![Dashboard filtrado para a competência Setembro/2026: filtros, entradas e saídas de pacientes e cards de sessões e taxas.](N01-topo.png)
+
+_Dashboard filtrado para a competência Setembro/2026: filtros, entradas e saídas de pacientes e cards de sessões e taxas._
+
+> ⚠️ Os números dos prints desta versão vêm do banco de demonstração em dezembro/2026 (competência Setembro/2026, em que o fechamento do mês marcou muitas sessões em branco como Ausente). Os exemplos passo a passo mais abaixo foram conferidos em 30/09/2026 e podem trazer números diferentes dos prints novos; o raciocínio de conferência é o mesmo.
+
+## Entradas e saídas de pacientes
+
+No alto, dois cartões comparam o mês com o anterior: Entradas de pacientes (registros de entrada de pacientes, pela data da entrada no mês) e Saídas de pacientes (registros de saída, pela data da saída), com a variação em relação ao mês anterior. Clique no cartão para ver a evolução dos últimos 6 meses, com gráfico e tabela (registros, pacientes e variação).
+
+![Evolução das entradas de pacientes nos últimos 6 meses: gráfico e tabela com a variação mês a mês.](N13-entradas-pacientes.png)
+
+_Evolução das entradas de pacientes nos últimos 6 meses: gráfico e tabela com a variação mês a mês._
 
 ## Atenção: o que o Dashboard conta como "sessão"
 
@@ -97,7 +115,7 @@ _Ver sessões (Setembro/2026): as 7 sessões registradas, com Inclusão e Antece
 | Pacientes Novos | Pacientes cuja primeira sessão registrada de toda a história cai dentro do período. | Relatórios → Histórico do Paciente (aba Agenda). A lista vem do mais recente para o mais antigo: vá até a última página para ver a primeira sessão. |
 | Pacientes Recorrentes | Pacientes do período que já tinham sessão registrada antes do início do período. | Mesma consulta acima (primeira sessão anterior ao início do período). |
 | Dias de Antecedência (média) | Média de dias entre a data de inclusão do agendamento e a data da sessão (veja a seção própria acima). | O card não abre lista, mas as listas dos cards de sessões e do botão Ver sessões trazem as colunas Inclusão e Antecedência (dias): some a coluna e divida pelo número de linhas. |
-| Taxa de Ocupação | Total de Sessões ÷ Capacidade Total × 100 (o card mostra "7 de 99"). Capacidade = horários configurados para os profissionais no período, descontados os feriados. | Agenda → Horários (escolha o profissional) lista os horários semanais/avulsos configurados. A capacidade é a soma desses horários ao longo dos dias do período. Não há tela que já traga o total. |
+| Ocupação de Horários (antes "Taxa de Ocupação") | Horários com paciente ÷ horários disponíveis × 100 (o card mostra, por exemplo, "81 de 108"). Quando há mais de um paciente no mesmo horário e profissional (terapia de grupo), o horário conta uma vez. Capacidade = horários configurados para os profissionais, descontados os feriados. Clique no card para ver a evolução da ocupação dos últimos 6 meses. | Agenda → Horários (escolha o profissional) lista os horários semanais/avulsos configurados. A capacidade é a soma desses horários ao longo dos dias do período. Não há tela que já traga o total. |
 
 ![Agenda → Horários (Profissional 01, Setembro/2026): em Horários cadastrados, cada dia da semana mostra os horários do profissional; a capacidade do card soma esses horários pelos dias do período.](42-prof-horarios.png)
 
@@ -230,6 +248,22 @@ _Mesma evolução agrupada por Especialidade: uma linha por grupo._
 _Periodicidade Semanal: uma coluna por semana, útil para acompanhar a rotina de perto._
 
 > ⚠️ Períodos sem sessões com desfecho aparecem com um traço (-). Isso não significa 0% de presença: significa que não houve dado para calcular.
+
+## Evolução da ocupação de horários
+
+Ao clicar no card Ocupação de Horários, abre a janela Evolução da ocupação de horários — últimos 6 meses, com o gráfico da ocupação e uma tabela por mês: horários ocupados, disponíveis, ocupação e a variação em pontos percentuais (e, entre parênteses, a variação relativa) em relação ao mês anterior e ao primeiro mês da série. Serve para ver se a agenda está enchendo ou esvaziando. Meses sem agenda aparecem com 0 horários.
+
+![Evolução da ocupação de horários: gráfico e tabela com a variação em pontos percentuais.](N05b-ocupacao-historico.png)
+
+_Evolução da ocupação de horários: gráfico e tabela com a variação em pontos percentuais._
+
+## Apurar operadoras (faturamento por convênio)
+
+No quadro Faturamento por Convênio (por data de recebimento, não por data da sessão), o botão Apurar operadoras abre a apuração do faturamento por operadora da competência. O quadro mostra, por operadora, o valor faturado e o valor recebido das guias recebidas no período; sem recebimento de guia, aparece "Nenhum recebimento de guia no período".
+
+![Tabelas do final da tela e o quadro Faturamento por Convênio, com o botão Apurar operadoras.](N10-faturamento.png)
+
+_Tabelas do final da tela e o quadro Faturamento por Convênio, com o botão Apurar operadoras._
 
 ## Quadro resumo: onde conferir cada informação
 

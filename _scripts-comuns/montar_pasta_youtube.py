@@ -17,7 +17,7 @@ DATA = sys.argv[1] if len(sys.argv) > 1 else "lote"
 
 # (pasta da rotina, prefixo do arquivo de vídeo, título curto da miniatura, categoria)
 LOTE = [
-    ("WhatsApp", "video-whatsapp", "WhatsApp: lembretes, ausentes e marketing (atualizado)", "AGENDA E ATENDIMENTO"),
+    ("Dashboard-de-Agenda", "video-dashboard-agenda", "Dashboard de Agenda (atualizado)", "PAINÉIS"),
 ]
 
 # 1) guarda o que já estava na pasta
