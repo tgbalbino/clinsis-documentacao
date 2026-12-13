@@ -11,11 +11,13 @@ ClinSis | Contrato com Assinatura Digital (D4Sign) (com legendas)
 DESCRIÇÃO:
 Envio para assinatura eletrônica, acompanhamento e fechamento automático.
 
-Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada. > ⚠️ Para o contrato poder ser fechado/enviado para...
+Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada. Assista ao vídeo narrado desta rotina...
 
 Neste vídeo:
 • Configuração prévia (feita uma vez pela equipe técnica)
 • Enviando o contrato para assinatura eletrônica
+• Depois do envio: contrato aguardando assinaturas
+• Compartilhar o link de assinatura
 • Acompanhando a assinatura
 • Fechamento automático após a assinatura
 • Cancelando uma solicitação de assinatura
@@ -35,11 +37,13 @@ ClinSis | Contrato com Assinatura Digital (D4Sign) (sem legendas)
 DESCRIÇÃO:
 Envio para assinatura eletrônica, acompanhamento e fechamento automático.
 
-Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada. > ⚠️ Para o contrato poder ser fechado/enviado para...
+Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada. Assista ao vídeo narrado desta rotina...
 
 Neste vídeo:
 • Configuração prévia (feita uma vez pela equipe técnica)
 • Enviando o contrato para assinatura eletrônica
+• Depois do envio: contrato aguardando assinaturas
+• Compartilhar o link de assinatura
 • Acompanhando a assinatura
 • Fechamento automático após a assinatura
 • Cancelando uma solicitação de assinatura

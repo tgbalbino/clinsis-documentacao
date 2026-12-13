@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-config-d4sign.png",
-  "texto": "Este manual complementa o de Contrato sem assinatura digital, cobrindo o que muda quando a clínica usa a D4Sign pra colher a assinatura eletronicamente. Antes de tudo, a integração precisa estar configurada em Tabelas Auxiliares, D4Sign: token, cofre, ambiente e a URL do webhook."
+  "texto": "Este manual complementa o de Contrato sem assinatura digital, cobrindo o que muda quando a clínica usa a D4Sign para colher a assinatura eletronicamente. Antes de tudo, a integração precisa estar configurada em Tabelas Auxiliares, D4Sign: token, cofre, ambiente e a URL do webhook. A aba Status mostra a conexão, a prontidão para ativação e o monitoramento automático, e a aba Auditoria lista as chamadas do webhook recebidas."
  },
  {
   "audio": "02.wav",
@@ -17,20 +17,25 @@
  {
   "audio": "04.wav",
   "imagem": "02-confirmar-enviar-assinatura.png",
-  "texto": "Depois do envio, o contrato fica bloqueado, com o badge Aguardando assinaturas, e todos os campos somente leitura. A assinatura em si acontece fora do ClinSis, na página da D4Sign."
+  "texto": "Depois do envio, o contrato fica bloqueado, com o selo Aguardando assinaturas. Um aviso mostra a próxima consulta automática: o sistema pergunta à D4Sign a cada dez minutos se alguém assinou. No rodapé ficam o botão de sincronizar, que consulta na hora, o de cancelar a solicitação e o de compartilhar a assinatura. O botão Fechar Contrato só libera depois da assinatura."
  },
  {
   "audio": "05.wav",
+  "imagem": "08-aguardando-assinaturas.png",
+  "texto": "O link de assinatura também pode ir por WhatsApp. Quando a clínica usa o WhatsApp Meta com um template de link de assinatura de documento, o sistema enfileira uma mensagem para o signatário logo depois do e-mail da D4Sign. Além disso, o botão Compartilhar assinatura abre a escolha entre enviar pelo WhatsApp ou copiar o link."
+ },
+ {
+  "audio": "06.wav",
   "imagem": "05-historico-assinatura.png",
   "texto": "A aba Histórico da assinatura registra cada evento recebido. Normalmente o ClinSis fica sabendo automaticamente, via webhook; se esse aviso não chegar, existe o botão Sincronizar com a D4Sign pra consultar o status manualmente."
  },
  {
-  "audio": "06.wav",
+  "audio": "07.wav",
   "imagem": "04-contrato-fechado-automaticamente.png",
   "texto": "Assim que a assinatura é confirmada, o ClinSis marca o contrato como assinado e fecha ele automaticamente, sem nenhum clique da equipe: gera as parcelas em Contas a Receber e trava o contrato definitivamente."
  },
  {
-  "audio": "07.wav",
+  "audio": "08.wav",
   "imagem": "06-conta-a-receber-gerada.png",
   "texto": "A parcela gerada pelo fechamento automático aparece normalmente em Contas a Receber, com situação Aberto, igual na versão sem D4Sign. Se o fechamento automático falhar, um alerta aparece na tela do próprio contrato explicando o motivo."
  }
