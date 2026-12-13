@@ -1,0 +1,19 @@
+{
+  "tipos": [
+    "Selecionar Tipo",
+    "...",
+    "Anamnese",
+    "Declaração",
+    "Evolução diária",
+    "Rel. Acompanhamento Mensal",
+    "Relatorio de Evolução Grafica",
+    "Relatório técnico",
+    "Relatorio total"
+  ],
+  "rascunhos_Anamnese": 0,
+  "rascunhos_Declaração": 0,
+  "rascunhos_Evolução diária": 5,
+  "tipoRascunho": "Evolução diária",
+  "visualizar": "Prontuário Prontuários Imprimir / Download Nº PRONTUÁRIO 0000060 PACIENTE Daniel Silva da Conceicao Pessanha Anamnese Finalizado MÃE Mãe 0001 PROFISSIONAL TESTE 1 #crp 05/55132 DATA DE EMISSÃO 03/10/2026 FINALIZADO EM 03/10/2026 18:29 TESTE ANAM -",
+  "preencher": "Evolução diária Prontuários PRONTUÁRIO Nº 0000075 TIPO Evolução diária PACIENTE Daniel Silva da Conceicao Pessanha MÃE Mãe 0001 Data de emissão Salvar Tags Selecione Padrão JEDI Salvar Padrão JEDI Estagiário assistente Como o paciente se portou? Descrever(0 Caracteres) Groq Whisper OpenAI Whisper A revisão usa o provedor configurado e não altera o texto automaticamente. A verificação ortográfica do navegador está ativa. Revise as marcações antes de salvar. Anterior 1/1 Próxima Salvar"
+}
