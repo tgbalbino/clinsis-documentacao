@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.5'
-DATA = '16/10/2026'
+VERSAO = '2.0'
+DATA = '12/12/2026'
 TITULO = "Área do Profissional"
 SUBTITULO = "O que o profissional de saúde vê e pode fazer no ClinSis"
 VIDEO_NOME = "https://youtu.be/TAq1nN4P4DM"
@@ -39,6 +39,22 @@ blocos = [
     ('aviso', 'Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. '
               'O profissional <b>não vê</b> os menus de Cadastros, Tabelas Auxiliares, Financeiro, Relatórios, Caixa e Doc. Faturamento.'),
     ('img', 'p01-home.png', 'Home do profissional: cartões de atalho (Agenda, Prontuário, Protocolo, Atendimentos), resumo do dia e pendências gerais.'),
+    ('h2', 'Acesso rápido: evolução por áudio'),
+    ('p', 'No alto da Home, o cartão <b>Acesso rápido — Evolução por áudio</b> permite ditar uma evolução em vez de digitar. Toque no <b>microfone</b> e confirme a gravação antes de falar. '
+          'A janela tem três etapas: <b>1. Gravar</b>, <b>2. Conferir dados</b> e <b>3. Salvar rascunho</b>. A evolução é salva como <b>rascunho</b>: você a revisa e finaliza depois, no prontuário. '
+          'O link <b>Áudios salvos</b> mostra as gravações já feitas.'),
+    ('img', 'p01c-audios-salvos.png', 'Evolução por áudio: etapas Gravar, Conferir dados e Salvar rascunho, com o exemplo de como ditar.'),
+    ('tabelagen', ['Dica', 'Como funciona'], [
+        ['Como ditar', 'Diga o paciente, a data e a evolução, por exemplo: "Paciente Maria Silva. Data 23 de outubro de 2026. Evolução: paciente relata melhora...".'],
+        ['Nome do paciente', 'Pode falar nome e sobrenome, sem os nomes do meio.'],
+        ['Limite', 'Uma evolução por gravação, de até 2 minutos.'],
+        ['Data', 'Se não disser a data, o sistema sugere hoje, para você conferir antes de salvar.'],
+        ['Chave de IA', 'A transcrição usa a sua chave pessoal do provedor, cadastrada em Perfil (veja o capítulo 7), e só funciona quando a clínica libera o recurso.'],
+    ], [4, 13.5]),
+    ('aviso', 'Revise sempre o texto transcrito antes de finalizar: o rascunho é uma sugestão a partir da fala e pode conter erros de nomes ou de termos técnicos.'),
+    ('p', 'Ao abrir a Home no dia do aniversário de algum paciente da sua agenda, aparece o aviso <b>Pacientes aniversariantes</b> ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. '
+          'Na agenda resumida, um pequeno bolo marca o paciente aniversariante.'),
+
     ('h2', 'Cartões de atalho'),
     ('tabelagen', ['Cartão', 'O que faz'], [
         ['Agenda', 'Lista os dois últimos meses de agenda, cada um com o botão <b>Agenda resumida</b>. O link <b>Agenda detalhada</b> abre a lista de pacientes do dia.'],
@@ -62,7 +78,7 @@ blocos = [
     ('tabelagen', ['Recurso', 'Como usar'], [
         ['Ver Pacientes / Ver Planilha', 'Alterna entre a visão por paciente e a visão em tabela.'],
         ['Pacientes do dia', 'Marque a caixa, informe a data e clique em Carregar.'],
-        ['Confirmação WhatsApp', 'Só aparece se o módulo WhatsApp estiver ativo.'],
+        ['Confirmação WhatsApp', 'Coluna que mostra a resposta de cada paciente ao lembrete (confirmou, não vai ou sem resposta). Só aparece se o módulo WhatsApp Meta estiver ativo; o resumo de hoje e de amanhã também aparece nas telas de agenda do profissional.'],
         ['Filtros da tabela', 'Filtre por Dia, Data, Hora e Paciente.'],
         ['Ícone verde ao lado do paciente', 'Indica que o prontuário de evolução diária de hoje já foi finalizado.'],
     ], [5.6, 11.9]),
@@ -167,6 +183,13 @@ blocos = [
         ['Alterar Dados', 'Altere Nome, E-mail e Data de nascimento. Digite sua senha para confirmar. Nome e data de nascimento também atualizam o seu cadastro de profissional.'],
         ['Alterar Senha', 'Informe a senha atual, a nova senha e repita a nova senha.'],
     ], [4, 13.5]),
+
+    ('p', '<b>Autenticação em duas etapas.</b> Em Perfil, o cartão <b>Autenticação em duas etapas</b> protege o acesso com um <b>aplicativo autenticador</b> no celular: depois da senha, o sistema pede o código de seis dígitos do aplicativo. '
+          'É possível marcar o aparelho como de confiança para não pedir o código a cada entrada.'),
+    ('p', '<b>IA para evolução diária.</b> Ainda em Perfil, o quadro <b>IA para evolução diária</b> guarda a sua <b>chave pessoal</b> do provedor de transcrição (Groq Whisper ou OpenAI Whisper). '
+          'Ela só é usada para transcrever e revisar a evolução ditada, quando a clínica libera o recurso. Por segurança, a chave <b>nunca é exibida de novo</b>: depois de salvar, o campo fica vazio e o selo mostra <b>Configurada</b>; '
+          'deixe vazio para manter a chave atual, ou cole outra para substituí-la.'),
+    ('img', 'p10-perfil.png', 'Perfil: dados da conta, autenticação em duas etapas, chave de IA para a evolução diária e últimos acessos.'),
 
     ('h1', '8. Resumo: o que o profissional não faz'),
     ('tabelagen', ['Não faz', 'Quem faz'], [

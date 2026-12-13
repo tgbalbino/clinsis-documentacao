@@ -11,9 +11,10 @@ ClinSis | Área do Profissional (com legendas)
 DESCRIÇÃO:
 O que o profissional de saúde vê e pode fazer no ClinSis.
 
-Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Assista ao vídeo narrado desta rotina: [https://youtu.be/gicBZ5W9boo](https://youtu.be/gicBZ5W9boo) # 1. Menu e Home do profissional O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo...
+Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Assista ao vídeo narrado desta rotina: [https://youtu.be/TAq1nN4P4DM](https://youtu.be/TAq1nN4P4DM) # 1. Menu e Home do profissional O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo...
 
 Neste vídeo:
+• Acesso rápido: evolução por áudio
 • Cartões de atalho
 • Resumo do dia e pendências
 • Agenda resumida
@@ -21,6 +22,7 @@ Neste vídeo:
 • Lista de prontuários
 • Preencher o prontuário
 • Visualizar e imprimir
+• Chamado do painel e novidades do prontuário
 • Textos padrões
 
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
@@ -38,9 +40,10 @@ ClinSis | Área do Profissional (sem legendas)
 DESCRIÇÃO:
 O que o profissional de saúde vê e pode fazer no ClinSis.
 
-Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Assista ao vídeo narrado desta rotina: [https://youtu.be/gicBZ5W9boo](https://youtu.be/gicBZ5W9boo) # 1. Menu e Home do profissional O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo...
+Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Assista ao vídeo narrado desta rotina: [https://youtu.be/TAq1nN4P4DM](https://youtu.be/TAq1nN4P4DM) # 1. Menu e Home do profissional O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo...
 
 Neste vídeo:
+• Acesso rápido: evolução por áudio
 • Cartões de atalho
 • Resumo do dia e pendências
 • Agenda resumida
@@ -48,6 +51,7 @@ Neste vídeo:
 • Lista de prontuários
 • Preencher o prontuário
 • Visualizar e imprimir
+• Chamado do painel e novidades do prontuário
 • Textos padrões
 
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
