@@ -11,305 +11,373 @@ Reúne cadastros, agenda, atendimento, prontuário e financeiro em um só lugar,
 e cada usuário vê apenas o que o seu perfil permite.
 
 4
-00:00:14,916 --> 00:00:19,607
-O fluxo segue uma ordem natural: primeiro os cadastros, depois a agenda,
+00:00:14,916 --> 00:00:19,949
+Ao abrir a Home, o administrador pode ver o aviso Profissionais sem agenda,
 
 5
-00:00:19,607 --> 00:00:23,776
-em seguida o atendimento e o prontuário, e por fim o financeiro,
+00:00:19,949 --> 00:00:24,110
+que lista profissionais ativos sem agenda nas últimas agendas.
 
 6
-00:00:23,776 --> 00:00:26,252
-com Contas a Receber e Contas a Pagar.
+00:00:24,110 --> 00:00:24,378
+Sim,
 
 7
-00:00:27,352 --> 00:00:31,153
-O atendimento gera cobranças, que viram Contas a Receber.
+00:00:24,378 --> 00:00:30,686
+visualizar abre a tela de inativação; Não fecha o aviso; e Adiar aviso o esconde por um tempo.
 
 8
-00:00:31,153 --> 00:00:35,687
-Já as despesas e o pagamento dos profissionais viram Contas a Pagar.
+00:00:31,786 --> 00:00:36,477
+O fluxo segue uma ordem natural: primeiro os cadastros, depois a agenda,
 
 9
-00:00:36,787 --> 00:00:42,678
-Antes de agendar, cadastre a clínica, os setores, as especialidades, as operadoras,
+00:00:36,477 --> 00:00:40,647
+em seguida o atendimento e o prontuário, e por fim o financeiro,
 
 10
-00:00:42,678 --> 00:00:45,872
-os profissionais e os pacientes, nesta ordem.
+00:00:40,647 --> 00:00:43,122
+com Contas a Receber e Contas a Pagar.
 
 11
-00:00:46,972 --> 00:00:52,033
-Em Cadastros, Profissional, Listar, você vê todos os profissionais.
+00:00:44,222 --> 00:00:48,023
+O atendimento gera cobranças, que viram Contas a Receber.
 
 12
-00:00:52,033 --> 00:00:57,396
-Os inativos aparecem em vermelho, e o filtro Ativo pode mostrar ativos,
+00:00:48,023 --> 00:00:52,558
+Já as despesas e o pagamento dos profissionais viram Contas a Pagar.
 
 13
-00:00:57,396 --> 00:00:58,756
-inativos ou ambos.
+00:00:53,658 --> 00:00:59,549
+Antes de agendar, cadastre a clínica, os setores, as especialidades, as operadoras,
 
 14
-00:00:58,756 --> 00:01:02,457
-O botão Novo abre o cadastro, que pede CPF, nome,
+00:00:59,549 --> 00:01:02,742
+os profissionais e os pacientes, nesta ordem.
 
 15
-00:01:02,457 --> 00:01:05,554
-locação e o nome que aparecerá na agenda.
+00:01:03,842 --> 00:01:08,903
+Em Cadastros, Profissional, Listar, você vê todos os profissionais.
 
 16
-00:01:05,554 --> 00:01:08,651
-Os campos com asterisco são obrigatórios.
+00:01:08,903 --> 00:01:14,267
+Os inativos aparecem em vermelho, e o filtro Ativo pode mostrar ativos,
 
 17
-00:01:08,651 --> 00:01:14,392
-Na coluna Acesso, o ícone azul libera o login do profissional com um clique.
+00:01:14,267 --> 00:01:15,626
+inativos ou ambos.
 
 18
-00:01:15,492 --> 00:01:18,548
-O acesso é o login de quem usa o sistema.
+00:01:15,626 --> 00:01:19,328
+O botão Novo abre o cadastro, que pede CPF, nome,
 
 19
-00:01:18,548 --> 00:01:23,541
-Fica em Cadastros, Acessos, e só o administrador enxerga essa tela.
+00:01:19,328 --> 00:01:22,425
+locação e o nome que aparecerá na agenda.
 
 20
-00:01:24,641 --> 00:01:27,665
-Para criar um acesso, informe o CPF.
+00:01:22,425 --> 00:01:25,522
+Os campos com asterisco são obrigatórios.
 
 21
-00:01:27,665 --> 00:01:32,872
-Se a pessoa já tem usuário, basta escolher o perfil e o setor.
+00:01:25,522 --> 00:01:31,263
+Na coluna Acesso, o ícone azul libera o login do profissional com um clique.
 
 22
-00:01:32,872 --> 00:01:38,163
-Se não tem, o sistema pede login, e-mail, nome, perfil e setor.
+00:01:32,363 --> 00:01:35,418
+O acesso é o login de quem usa o sistema.
 
 23
-00:01:39,263 --> 00:01:44,577
-Na lista de acessos, o botão Filtros localiza usuários por status, nome, perfil,
+00:01:35,418 --> 00:01:40,412
+Fica em Cadastros, Acessos, e só o administrador enxerga essa tela.
 
 24
-00:01:44,577 --> 00:01:46,303
-perfil secundário e setor.
+00:01:41,512 --> 00:01:44,221
+Para criar um acesso, clique em Novo.
 
 25
-00:01:46,303 --> 00:01:47,565
-No primeiro acesso,
+00:01:44,221 --> 00:01:48,101
+O formulário é único: informe o CPF e clique na lupa,
 
 26
-00:01:47,565 --> 00:01:52,945
-o usuário vê uma mensagem de boas-vindas e uma apresentação do menu Documentação,
+00:01:48,101 --> 00:01:51,909
+e o sistema carrega ou completa os dados do usuário.
 
 27
-00:01:52,945 --> 00:01:57,860
-e quem não tem data de nascimento recebe um aviso opcional para preencher.
+00:01:51,909 --> 00:01:57,400
+Preencha e-mail, nome, data de nascimento, o perfil, que pode ser recepção,
 
 28
-00:01:58,960 --> 00:02:04,838
-No menu de cada usuário você edita o perfil e o setor, desativa, define permissões,
+00:01:57,400 --> 00:02:03,404
+profissional ou administrador, um perfil secundário se a pessoa tiver dois papéis,
 
 29
-00:02:04,838 --> 00:02:08,803
-bloqueia dias da semana ou reseta a senha para o padrão.
+00:02:03,404 --> 00:02:04,136
+e o setor.
 
 30
-00:02:09,903 --> 00:02:11,259
-A agenda é mensal.
+00:02:04,136 --> 00:02:08,603
+A chave Controla Caixa exige caixa aberto para lançar baixas.
 
 31
-00:02:11,259 --> 00:02:15,477
-Em Agenda, clique em Novo para criar a agenda de um mês.
+00:02:09,703 --> 00:02:15,016
+Na lista de acessos, o botão Filtros localiza usuários por status, nome, perfil,
 
 32
-00:02:15,477 --> 00:02:20,899
-Em cada mês, o botão Acessar abre a grade, e Mais ações reúne Relatório,
+00:02:15,016 --> 00:02:16,743
+perfil secundário e setor.
 
 33
-00:02:20,899 --> 00:02:23,234
-Horários e Divergência Sessões.
+00:02:16,743 --> 00:02:18,005
+No primeiro acesso,
 
 34
-00:02:23,234 --> 00:02:25,117
-O mês atual fica marcado.
+00:02:18,005 --> 00:02:23,384
+o usuário vê uma mensagem de boas-vindas e uma apresentação do menu Documentação,
 
 35
-00:02:26,217 --> 00:02:27,645
-Escolha o mês e o ano.
+00:02:23,384 --> 00:02:28,299
+e quem não tem data de nascimento recebe um aviso opcional para preencher.
 
 36
-00:02:27,645 --> 00:02:29,722
-Marcando copiar agenda anterior,
+00:02:29,399 --> 00:02:35,705
+No menu de cada usuário você edita o perfil e o setor, desativa, define permissões,
 
 37
-00:02:29,722 --> 00:02:34,655
-os horários dos profissionais e os pacientes vinculados vêm para o novo mês,
+00:02:35,705 --> 00:02:39,959
+bloqueia dias da semana ou reseta a senha para o padrão.
 
 38
-00:02:34,655 --> 00:02:36,147
-com as sessões zeradas.
+00:02:39,959 --> 00:02:41,783
+O CPF aparece mascarado.
 
 39
-00:02:37,247 --> 00:02:41,838
-Em Tabelas Auxiliares, Horários, cadastre os horários da clínica.
+00:02:42,883 --> 00:02:44,238
+A agenda é mensal.
 
 40
-00:02:41,838 --> 00:02:47,630
-Use Gerar Horários para criar tudo de uma vez, informando início, fim e intervalo.
+00:02:44,238 --> 00:02:48,456
+Em Agenda, clique em Novo para criar a agenda de um mês.
 
 41
-00:02:48,730 --> 00:02:53,736
-Depois, em Horários, escolha o profissional, marque um ou mais dias da semana,
+00:02:48,456 --> 00:02:53,879
+Em cada mês, o botão Acessar abre a grade, e Mais ações reúne Relatório,
 
 42
-00:02:53,736 --> 00:02:58,422
-marque os horários, que ficam separados por período, e clique em Incluir.
+00:02:53,879 --> 00:02:56,214
+Horários e Divergência Sessões.
 
 43
-00:02:58,422 --> 00:03:03,942
-Em Mais ações também é possível transferir ou clonar horários para outro profissional.
+00:02:56,214 --> 00:02:58,096
+O mês atual fica marcado.
 
 44
-00:03:05,042 --> 00:03:08,931
-Em Acessar, cada linha é um horário de um profissional.
+00:02:59,196 --> 00:03:00,624
+Escolha o mês e o ano.
 
 45
-00:03:08,931 --> 00:03:11,547
-Linhas com o botão verde estão vagas.
+00:03:00,624 --> 00:03:02,701
+Marcando copiar agenda anterior,
 
 46
-00:03:11,547 --> 00:03:14,093
-Para agendar, clique no botão verde.
+00:03:02,701 --> 00:03:07,634
+os horários dos profissionais e os pacientes vinculados vêm para o novo mês,
 
 47
-00:03:15,193 --> 00:03:20,014
-Escolha o paciente e preencha o atendimento: particular ou convênio,
+00:03:07,634 --> 00:03:09,127
+com as sessões zeradas.
 
 48
-00:03:20,014 --> 00:03:25,190
-número de sessões, forma de atendimento, especialidade, tipo de marcação,
+00:03:10,227 --> 00:03:14,818
+Em Tabelas Auxiliares, Horários, cadastre os horários da clínica.
 
 49
-00:03:25,190 --> 00:03:26,466
-método e programa.
+00:03:14,818 --> 00:03:20,609
+Use Gerar Horários para criar tudo de uma vez, informando início, fim e intervalo.
 
 50
-00:03:27,566 --> 00:03:32,994
-A engrenagem da linha permite editar, marcar a sessão, adicionar outro paciente,
+00:03:21,709 --> 00:03:26,716
+Depois, em Horários, escolha o profissional, marque um ou mais dias da semana,
 
 51
-00:03:32,994 --> 00:03:35,504
-desmarcar, registrar entrada e saída,
+00:03:26,716 --> 00:03:31,401
+marque os horários, que ficam separados por período, e clique em Incluir.
 
 52
-00:03:35,504 --> 00:03:39,168
-trocar o profissional e gerar os horários do paciente.
+00:03:31,401 --> 00:03:36,921
+Em Mais ações também é possível transferir ou clonar horários para outro profissional.
 
 53
-00:03:40,268 --> 00:03:41,759
-Na tela de agendamento,
+00:03:38,021 --> 00:03:41,910
+Em Acessar, cada linha é um horário de um profissional.
 
 54
-00:03:41,759 --> 00:03:47,204
-o botão Exportar abre uma janela com duas opções: exportar com os filtros aplicados,
+00:03:41,910 --> 00:03:44,527
+Linhas com o botão verde estão vagas.
 
 55
-00:03:47,204 --> 00:03:50,510
-considerando todas as páginas, ou a agenda inteira,
+00:03:44,527 --> 00:03:47,073
+Para agendar, clique no botão verde.
 
 56
-00:03:50,510 --> 00:03:53,556
-e mostra a quantidade de registros de cada uma.
+00:03:48,173 --> 00:03:52,994
+Escolha o paciente e preencha o atendimento: particular ou convênio,
 
 57
-00:03:53,556 --> 00:03:56,733
-Em Colunas, além de escolher as colunas visíveis,
+00:03:52,994 --> 00:03:58,169
+número de sessões, forma de atendimento, especialidade, tipo de marcação,
 
 58
-00:03:56,733 --> 00:04:00,816
-dá para mostrar os nomes longos completos em mais de uma linha.
+00:03:58,169 --> 00:03:59,445
+método e programa.
 
 59
-00:04:00,816 --> 00:04:05,872
-Por padrão, o nome termina em reticências e aparece inteiro ao passar o mouse.
+00:04:00,545 --> 00:04:05,973
+A engrenagem da linha permite editar, marcar a sessão, adicionar outro paciente,
 
 60
-00:04:06,972 --> 00:04:12,448
-O botão Enviar lembretes abre a lista do dia: uma linha por paciente, com celular,
+00:04:05,973 --> 00:04:08,484
+desmarcar, registrar entrada e saída,
 
 61
-00:04:12,448 --> 00:04:15,319
-horários e profissionais, e o botão Enviar,
+00:04:08,484 --> 00:04:12,148
+trocar o profissional e gerar os horários do paciente.
 
 62
-00:04:15,319 --> 00:04:18,991
-que abre o WhatsApp no navegador com a mensagem pronta.
+00:04:13,248 --> 00:04:14,739
+Na tela de agendamento,
 
 63
-00:04:18,991 --> 00:04:23,331
-O envio é feito por você e só é liberado para hoje e para amanhã.
+00:04:14,739 --> 00:04:20,183
+o botão Exportar abre uma janela com duas opções: exportar com os filtros aplicados,
 
 64
-00:04:23,331 --> 00:04:24,667
-Em Definir mensagem,
+00:04:20,183 --> 00:04:23,489
+considerando todas as páginas, ou a agenda inteira,
 
 65
-00:04:24,667 --> 00:04:29,674
-você personaliza o texto usando as variáveis e confere na pré-visualização.
+00:04:23,489 --> 00:04:26,536
+e mostra a quantidade de registros de cada uma.
 
 66
-00:04:30,774 --> 00:04:33,488
-Em Relatórios, escolha a data e o tipo.
+00:04:26,536 --> 00:04:29,712
+Em Colunas, além de escolher as colunas visíveis,
 
 67
-00:04:33,488 --> 00:04:37,873
-O Atendimento Diário é a folha do dia com campos de assinatura.
+00:04:29,712 --> 00:04:33,796
+dá para mostrar os nomes longos completos em mais de uma linha.
 
 68
-00:04:37,873 --> 00:04:41,492
-A Presença e Ausência lista quem veio e quem faltou.
+00:04:33,796 --> 00:04:38,852
+Por padrão, o nome termina em reticências e aparece inteiro ao passar o mouse.
 
 69
-00:04:42,592 --> 00:04:47,319
-O Atendimento Diário lista, por profissional, os pacientes de cada horário,
+00:04:39,952 --> 00:04:45,427
+O botão Enviar lembretes abre a lista do dia: uma linha por paciente, com celular,
 
 70
-00:04:47,319 --> 00:04:51,227
-com espaço para a assinatura do responsável e do profissional.
+00:04:45,427 --> 00:04:48,298
+horários e profissionais, e o botão Enviar,
 
 71
-00:04:52,327 --> 00:04:57,750
-A opção Horários do Paciente gera uma folha com os dias e horários do paciente no mês,
+00:04:48,298 --> 00:04:51,970
+que abre o WhatsApp no navegador com a mensagem pronta.
 
 72
-00:04:57,750 --> 00:04:59,579
-para entregar ao responsável.
+00:04:51,970 --> 00:04:56,311
+O envio é feito por você e só é liberado para hoje e para amanhã.
 
 73
-00:05:00,679 --> 00:05:05,885
-O Relatório da Agenda resume o mês com agendamentos, pacientes, sessões,
+00:04:56,311 --> 00:04:57,646
+Em Definir mensagem,
 
 74
-00:05:05,885 --> 00:05:07,404
-presentes e ausentes.
+00:04:57,646 --> 00:05:02,654
+você personaliza o texto usando as variáveis e confere na pré-visualização.
 
 75
-00:05:07,404 --> 00:05:11,453
-No menu Relatórios há ainda outros relatórios de agenda.
+00:05:03,754 --> 00:05:06,468
+Em Relatórios, escolha a data e o tipo.
 
 76
-00:05:12,553 --> 00:05:17,163
-Resumindo: cadastre, crie a agenda, defina horários, agende,
+00:05:06,468 --> 00:05:10,852
+O Atendimento Diário é a folha do dia com campos de assinatura.
 
 77
-00:05:17,163 --> 00:05:20,621
-marque as sessões e confira pelos relatórios.
+00:05:10,852 --> 00:05:14,471
+A Presença e Ausência lista quem veio e quem faltou.
 
 78
-00:05:20,621 --> 00:05:24,079
-Nos meses seguintes, copie a agenda anterior.
+00:05:15,571 --> 00:05:20,299
+O Atendimento Diário lista, por profissional, os pacientes de cada horário,
 
 79
-00:05:24,079 --> 00:05:25,078
+00:05:20,299 --> 00:05:24,206
+com espaço para a assinatura do responsável e do profissional.
+
+80
+00:05:25,306 --> 00:05:30,730
+A opção Horários do Paciente gera uma folha com os dias e horários do paciente no mês,
+
+81
+00:05:30,730 --> 00:05:32,558
+para entregar ao responsável.
+
+82
+00:05:33,658 --> 00:05:38,865
+O Relatório da Agenda resume o mês com agendamentos, pacientes, sessões,
+
+83
+00:05:38,865 --> 00:05:40,383
+presentes e ausentes.
+
+84
+00:05:40,383 --> 00:05:44,433
+No menu Relatórios há ainda outros relatórios de agenda.
+
+85
+00:05:45,533 --> 00:05:47,402
+Algumas novidades recentes.
+
+86
+00:05:47,402 --> 00:05:52,386
+O login pode ter segundo fator, por aplicativo autenticador ou Telegram,
+
+87
+00:05:52,386 --> 00:05:54,533
+e também biometria do aparelho.
+
+88
+00:05:54,533 --> 00:05:57,233
+Há o módulo de Termos e Consentimentos.
+
+89
+00:05:57,233 --> 00:06:01,179
+O sistema se atualiza sozinho quando sai uma versão nova.
+
+90
+00:06:01,179 --> 00:06:06,856
+No cadastro do paciente, o sistema valida homônimos e mostra os planos vinculados.
+
+91
+00:06:06,856 --> 00:06:12,186
+Na agenda, o administrador pode remover uma marcação, com motivo obrigatório,
+
+92
+00:06:12,186 --> 00:06:15,994
+e fechar o mês marcando as sessões vazias como ausente.
+
+93
+00:06:17,094 --> 00:06:21,704
+Resumindo: cadastre, crie a agenda, defina horários, agende,
+
+94
+00:06:21,704 --> 00:06:25,162
+marque as sessões e confira pelos relatórios.
+
+95
+00:06:25,162 --> 00:06:28,620
+Nos meses seguintes, copie a agenda anterior.
+
+96
+00:06:28,620 --> 00:06:29,618
 Bom trabalho!
