@@ -2,7 +2,7 @@
 
 _Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem_
 
-Versão 1.1 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Antes de um profissional preencher um prontuário, a clínica precisa definir quais tipos de prontuário existem (Anamnese, Evolução, Relatório...) e quais campos cada tipo tem (as alíneas). Este manual explica essas duas configurações, feitas pelo administrador, e os Textos padrão, que cada profissional cria para agilizar o preenchimento. O uso do dia a dia (criar, preencher, finalizar) e a auditoria estão em manuais próprios.
 
@@ -28,22 +28,24 @@ Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: A
 
 _Lista de tipos da clínica: nome do tipo, se é visível na agenda e as ações (editar, Modelo, excluir)._
 
-Novo: informe apenas o nome do tipo e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.
+Novo: informe o nome do tipo e, se quiser, a Descrição/Instruções (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.
 
-![Novo tipo: só o nome é pedido.](02-tipo-novo.png)
+![Novo tipo: nome e Descrição/Instruções (opcional).](02-tipo-novo.png)
 
-_Novo tipo: só o nome é pedido._
+_Novo tipo: nome e Descrição/Instruções (opcional)._
 
 Editar (botão amarelo): permite ajustar dois campos.
 
-| Campo / Label na tela | Origem no banco de dados (fórmula) | Onde é calculado |
-|---|---|---|
-| Dias | Número gravado no tipo e copiado para cada prontuário criado. Hoje nenhuma tela usa esse número, então preenchê-lo não muda o comportamento do sistema. | ProntuarioTipo.Dias |
-| Visível na agenda para preenchimento dos profissionais? | Quando marcado, o tipo aparece na lista de tipos da tela Agenda resumida, permitindo criar o prontuário direto a partir da agenda. Na lista de Tipos aparece como "Sim" ou "Não". | ProntuarioTipo.VisivelNaAgenda |
+| Campo | Para que serve |
+|---|---|
+| Visível na agenda para preenchimento dos profissionais? | Quando marcado, o tipo aparece na lista de tipos da tela Agenda resumida, permitindo criar o prontuário direto a partir da agenda. Na lista de Tipos aparece como "Sim" ou "Não". |
+| Descrição/Instruções (opcional) | Orientações que o profissional deve consultar durante o preenchimento. O texto aparece num quadro Descrição/Instruções no alto do prontuário, em todas as alíneas (no celular, recolhido, com um botão para abrir). Use para lembrar regras, como o que não pode faltar no relatório. |
 
-![Editar tipo: Dias e "Visível na agenda". Ao salvar, a tela mostra "Salvo!" e a lista atualiza a coluna "Visível na agenda".](04-tipo-alterar.png)
+![Editar tipo: "Visível na agenda" e Descrição/Instruções. Ao salvar, a tela mostra "Salvo!".](04-tipo-alterar.png)
 
-_Editar tipo: Dias e "Visível na agenda". Ao salvar, a tela mostra "Salvo!" e a lista atualiza a coluna "Visível na agenda"._
+_Editar tipo: "Visível na agenda" e Descrição/Instruções. Ao salvar, a tela mostra "Salvo!"._
+
+> ⚠️ O antigo campo Dias não existe mais na tela: ele era gravado no tipo, mas nenhuma tela usava esse número.
 
 Modelo (botão azul ou verde): serve para anexar ao tipo um arquivo de modelo (por exemplo, um formulário em Word) que os profissionais podem baixar na tela Prontuário. O botão fica verde quando o tipo já tem modelo. O arquivo é guardado no armazenamento de arquivos da clínica (S3); nesta demonstração o envio não foi testado, pois o ambiente de teste não tem esse armazenamento configurado.
 
@@ -91,6 +93,12 @@ Excluir uma alínea (botão vermelho) pede confirmação. Se a clínica tiver a 
 ![Confirmação ao excluir uma alínea.](14-alinea-excluir.png)
 
 _Confirmação ao excluir uma alínea._
+
+Ações de cada alínea. Na linha de cada alínea ficam três botões: Copiar (cinza), Editar (azul) e Excluir (vermelho). Copiar abre a janela Alínea - Copiar, já preenchida com o tipo de campo e, na Marcação, com as opções; escolha o tipo de prontuário de destino (pode ser o mesmo ou outro), digite o título da nova alínea e clique em Salvar. Nada é gravado antes do Salvar. Serve para reaproveitar um campo, como "Queixa principal", em vários tipos.
+
+![Copiar alínea: escolha o tipo de destino e dê um título novo.](07c-alinea-copiar.png)
+
+_Copiar alínea: escolha o tipo de destino e dê um título novo._
 
 ## 2.1 Alínea de Marcação (lista de opções)
 

@@ -10,8 +10,8 @@ SHOTS = BASE
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.1'
-DATA = '16/10/2026'
+VERSAO = '2.0'
+DATA = '12/12/2026'
 TITULO = "Prontuário — Configuração"
 SUBTITULO = "Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem"
 VIDEO_NOME = "https://youtu.be/EtH5lRGkhDc"
@@ -39,15 +39,16 @@ blocks = [
     ('p', 'Um <b>Tipo</b> é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, '
           'Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: <b>Prontuário → Tipos</b> (perfil administrador).'),
     ('img', '01-tipos.png', 'Lista de tipos da clínica: nome do tipo, se é visível na agenda e as ações (editar, Modelo, excluir).'),
-    ('p', '<b>Novo:</b> informe apenas o nome do tipo e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não '
+    ('p', '<b>Novo:</b> informe o nome do tipo e, se quiser, a <b>Descrição/Instruções</b> (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não '
           'serve para preencher: o próximo passo é cadastrar as alíneas.'),
-    ('img', '02-tipo-novo.png', 'Novo tipo: só o nome é pedido.'),
+    ('img', '02-tipo-novo.png', 'Novo tipo: nome e Descrição/Instruções (opcional).'),
     ('p', '<b>Editar</b> (botão amarelo): permite ajustar dois campos.'),
-    ('tabela', [
-        ('Dias', 'Número gravado no tipo e copiado para cada prontuário criado. Hoje nenhuma tela usa esse número, então preenchê-lo não muda o comportamento do sistema.', 'ProntuarioTipo.Dias'),
-        ('Visível na agenda para preenchimento dos profissionais?', 'Quando marcado, o tipo aparece na lista de tipos da tela <b>Agenda resumida</b>, permitindo criar o prontuário direto a partir da agenda. Na lista de Tipos aparece como "Sim" ou "Não".', 'ProntuarioTipo.VisivelNaAgenda'),
-    ]),
-    ('img', '04-tipo-alterar.png', 'Editar tipo: Dias e "Visível na agenda". Ao salvar, a tela mostra "Salvo!" e a lista atualiza a coluna "Visível na agenda".'),
+    ('tabelagen', ['Campo', 'Para que serve'], [
+        ['Visível na agenda para preenchimento dos profissionais?', 'Quando marcado, o tipo aparece na lista de tipos da tela <b>Agenda resumida</b>, permitindo criar o prontuário direto a partir da agenda. Na lista de Tipos aparece como "Sim" ou "Não".'],
+        ['Descrição/Instruções (opcional)', 'Orientações que o profissional deve consultar durante o preenchimento. O texto aparece num quadro <b>Descrição/Instruções</b> no alto do prontuário, em todas as alíneas (no celular, recolhido, com um botão para abrir). Use para lembrar regras, como o que não pode faltar no relatório.'],
+    ], [6, 11.5]),
+    ('img', '04-tipo-alterar.png', 'Editar tipo: "Visível na agenda" e Descrição/Instruções. Ao salvar, a tela mostra "Salvo!".'),
+    ('aviso', 'O antigo campo <b>Dias</b> não existe mais na tela: ele era gravado no tipo, mas nenhuma tela usava esse número.'),
     ('p', '<b>Modelo</b> (botão azul ou verde): serve para anexar ao tipo um arquivo de modelo (por exemplo, um formulário em Word) '
           'que os profissionais podem baixar na tela Prontuário. O botão fica verde quando o tipo já tem modelo. '
           'O arquivo é guardado no armazenamento de arquivos da clínica (S3); nesta demonstração o envio não foi testado, pois o '
@@ -85,6 +86,11 @@ blocks = [
           '<b>BLOCK_ADD_PRONT</b> (bloqueio de novos lançamentos de prontuário), os botões <b>Novo</b> e <b>excluir</b> desta tela '
           'deixam de aparecer, e o cadastro de alíneas fica somente para consulta.'),
     ('img', '14-alinea-excluir.png', 'Confirmação ao excluir uma alínea.'),
+
+    ('p', '<b>Ações de cada alínea.</b> Na linha de cada alínea ficam três botões: <b>Copiar</b> (cinza), <b>Editar</b> (azul) e <b>Excluir</b> (vermelho). '
+          'Copiar abre a janela <b>Alínea - Copiar</b>, já preenchida com o tipo de campo e, na Marcação, com as opções; escolha o <b>tipo de prontuário</b> de destino (pode ser o mesmo ou outro), digite o <b>título</b> da nova alínea e clique em Salvar. '
+          'Nada é gravado antes do Salvar. Serve para reaproveitar um campo, como "Queixa principal", em vários tipos.'),
+    ('img', '07c-alinea-copiar.png', 'Copiar alínea: escolha o tipo de destino e dê um título novo.'),
 
     ('h2', '2.1 Alínea de Marcação (lista de opções)'),
     ('p', 'A alínea do tipo <b>Marcação</b> mostra ao profissional uma lista de opções para marcar, em vez de um texto livre. Serve para respostas padronizadas, '

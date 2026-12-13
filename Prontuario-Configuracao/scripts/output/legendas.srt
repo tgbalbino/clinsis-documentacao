@@ -27,189 +27,205 @@ Vamos começar pelos tipos, que são as categorias, como Anamnese,
 Evolução diária ou Relatório técnico.
 
 8
-00:00:26,550 --> 00:00:30,677
-Para criar um tipo, clique em Novo e informe só o nome.
+00:00:26,550 --> 00:00:30,102
+Para criar um tipo, clique em Novo e informe o nome.
 
 9
-00:00:30,677 --> 00:00:33,454
-O tipo nasce vazio, sem nenhum campo.
+00:00:30,102 --> 00:00:30,786
+Se quiser,
 
 10
-00:00:33,454 --> 00:00:38,032
-Por isso, o próximo passo é sempre cadastrar as alíneas dele.
+00:00:30,786 --> 00:00:39,530
+preencha a Descrição e Instruções: um texto com orientações que o profissional vê no alto do prontuário durante o preenchimento.
 
 11
-00:00:39,132 --> 00:00:41,609
-No botão amarelo, você edita o tipo.
+00:00:39,530 --> 00:00:42,058
+O tipo nasce vazio, sem nenhum campo.
 
 12
-00:00:41,609 --> 00:00:45,945
-O campo Dias é guardado, mas hoje nenhuma tela usa esse número.
+00:00:42,058 --> 00:00:46,225
+Por isso, o próximo passo é sempre cadastrar as alíneas dele.
 
 13
-00:00:45,945 --> 00:00:50,625
-Já a opção Visível na agenda faz o tipo aparecer na Agenda resumida,
+00:00:47,325 --> 00:00:49,735
+No botão amarelo, você edita o tipo.
 
 14
-00:00:50,625 --> 00:00:54,067
-para criar o prontuário direto a partir da agenda.
+00:00:49,735 --> 00:00:54,086
+A opção Visível na agenda faz o tipo aparecer na Agenda resumida,
 
 15
-00:00:54,067 --> 00:00:58,816
-O botão Modelo permite anexar um arquivo, como um formulário em Word,
+00:00:54,086 --> 00:00:57,433
+para criar o prontuário direto a partir da agenda,
 
 16
-00:00:58,816 --> 00:01:00,949
-para os profissionais baixarem.
+00:00:57,433 --> 00:01:00,445
+e a Descrição e Instruções pode ser ajustada.
 
 17
-00:01:00,949 --> 00:01:05,010
-E só é possível excluir um tipo que nunca teve prontuários.
+00:01:00,445 --> 00:01:05,063
+O botão Modelo permite anexar um arquivo, como um formulário em Word,
 
 18
-00:01:06,110 --> 00:01:11,332
-A alínea é cada campo do prontuário, como queixa principal ou conduta.
+00:01:05,063 --> 00:01:07,138
+para os profissionais baixarem.
 
 19
-00:01:11,332 --> 00:01:17,376
-Em Prontuário, Alíneas, clique em Novo, escolha o tipo, o tipo de campo e o nome.
+00:01:07,138 --> 00:01:11,087
+E só é possível excluir um tipo que nunca teve prontuários.
 
 20
-00:01:17,376 --> 00:01:22,748
-O campo pode ser Texto, Sim ou Não, ou Arquivo para anexar um documento.
+00:01:12,187 --> 00:01:17,410
+A alínea é cada campo do prontuário, como queixa principal ou conduta.
 
 21
-00:01:22,748 --> 00:01:27,896
-A janela continua aberta para você cadastrar várias alíneas seguidas.
+00:01:17,410 --> 00:01:23,453
+Em Prontuário, Alíneas, clique em Novo, escolha o tipo, o tipo de campo e o nome.
 
 22
-00:01:28,996 --> 00:01:30,521
-Ao filtrar por um tipo,
+00:01:23,453 --> 00:01:28,825
+O campo pode ser Texto, Sim ou Não, ou Arquivo para anexar um documento.
 
 23
-00:01:30,521 --> 00:01:35,230
-você vê as alíneas dele na ordem em que aparecerão para o profissional.
+00:01:28,825 --> 00:01:33,973
+A janela continua aberta para você cadastrar várias alíneas seguidas.
 
 24
-00:01:35,230 --> 00:01:40,602
-Atenção: o sistema não impede dois nomes iguais, então confira para não duplicar.
+00:01:35,073 --> 00:01:36,668
+Ao filtrar por um tipo,
 
 25
-00:01:41,702 --> 00:01:47,185
-Use as setas para subir ou descer uma alínea e clique em Salvar para gravar a nova ordem.
+00:01:36,668 --> 00:01:41,591
+você vê as alíneas dele na ordem em que aparecerão para o profissional.
 
 26
-00:01:47,185 --> 00:01:51,189
-Evite excluir ou reordenar alíneas de um tipo que já está em uso,
+00:01:41,591 --> 00:01:45,057
+Em cada linha, os botões Copiar, Editar e Excluir.
 
 27
-00:01:51,189 --> 00:01:54,823
-porque isso muda o formulário dos prontuários em andamento.
+00:01:45,057 --> 00:01:50,118
+Copiar leva a alínea para o mesmo tipo ou para outro, com um título novo,
 
 28
-00:01:55,923 --> 00:02:01,641
-Novidade: a alínea do tipo Marcação, uma lista de opções para o profissional marcar.
+00:01:50,118 --> 00:01:51,574
+e só grava ao salvar.
 
 29
-00:02:01,641 --> 00:02:06,882
-O administrador do sistema libera esse tipo por clínica, e ele vem desligado.
+00:01:51,574 --> 00:01:57,190
+Atenção: o sistema não impede dois nomes iguais, então confira para não duplicar.
 
 30
-00:02:06,882 --> 00:02:11,919
-Na alínea, escolha se o profissional responde com uma opção ou com várias,
+00:01:58,290 --> 00:02:04,282
+Na janela Copiar alínea, escolha o tipo de prontuário de destino, o mesmo ou outro,
 
 31
-00:02:11,919 --> 00:02:16,752
-se a resposta é obrigatória, se existe a opção Outros, com texto livre,
+00:02:04,282 --> 00:02:06,665
+e digite o título da nova alínea.
 
 32
-00:02:16,752 --> 00:02:18,998
-e cadastre as opções, até trinta.
+00:02:06,665 --> 00:02:08,903
+Nada é gravado antes de salvar.
 
 33
-00:02:18,998 --> 00:02:22,742
-Editar uma opção não altera prontuários já preenchidos.
+00:02:10,003 --> 00:02:15,485
+Use as setas para subir ou descer uma alínea e clique em Salvar para gravar a nova ordem.
 
 34
-00:02:23,842 --> 00:02:28,564
-O botão Pré-visualizar mostra como o profissional verá a alínea,
+00:02:15,485 --> 00:02:19,489
+Evite excluir ou reordenar alíneas de um tipo que já está em uso,
 
 35
-00:02:28,564 --> 00:02:30,039
-com dados fictícios.
+00:02:19,489 --> 00:02:23,124
+porque isso muda o formulário dos prontuários em andamento.
 
 36
-00:02:30,039 --> 00:02:31,146
-Nada é gravado.
+00:02:24,224 --> 00:02:29,941
+Novidade: a alínea do tipo Marcação, uma lista de opções para o profissional marcar.
 
 37
-00:02:32,246 --> 00:02:33,774
-E, com um tipo filtrado,
+00:02:29,941 --> 00:02:35,183
+O administrador do sistema libera esse tipo por clínica, e ele vem desligado.
 
 38
-00:02:33,774 --> 00:02:38,295
-o botão Pré-visualizar prontuário mostra todas as alíneas em sequência,
+00:02:35,183 --> 00:02:40,220
+Na alínea, escolha se o profissional responde com uma opção ou com várias,
 
 39
-00:02:38,295 --> 00:02:42,688
-ou uma por vez, para conferir o formulário completo antes de liberar.
+00:02:40,220 --> 00:02:45,053
+se a resposta é obrigatória, se existe a opção Outros, com texto livre,
 
 40
-00:02:43,788 --> 00:02:49,038
-Para criar um tipo parecido com outro, use o botão Clonar na lista de tipos.
+00:02:45,053 --> 00:02:47,299
+e cadastre as opções, até trinta.
 
 41
-00:02:49,038 --> 00:02:53,045
-Informe o nome do novo tipo, e o sistema copia as alíneas,
+00:02:47,299 --> 00:02:51,043
+Editar uma opção não altera prontuários já preenchidos.
 
 42
-00:02:53,045 --> 00:02:55,877
-as opções de marcação e os textos padrão.
+00:02:52,142 --> 00:02:56,864
+O botão Pré-visualizar mostra como o profissional verá a alínea,
 
 43
-00:02:55,877 --> 00:02:59,193
-Modelo para download e De-Para não são copiados.
+00:02:56,864 --> 00:02:58,340
+com dados fictícios.
 
 44
-00:03:00,293 --> 00:03:02,140
-Por fim, os textos padrão.
+00:02:58,340 --> 00:02:59,446
+Nada é gravado.
 
 45
-00:03:02,140 --> 00:03:06,475
-Cada profissional cria os seus, em Prontuário, Textos padrão.
+00:03:00,546 --> 00:03:02,074
+E, com um tipo filtrado,
 
 46
-00:03:06,475 --> 00:03:11,521
-Escolha o tipo, dê um título de até vinte caracteres e escreva o texto.
+00:03:02,074 --> 00:03:06,595
+o botão Pré-visualizar prontuário mostra todas as alíneas em sequência,
 
 47
-00:03:11,521 --> 00:03:16,922
-Depois, ao preencher um prontuário, é só inserir o texto pronto numa alínea,
+00:03:06,595 --> 00:03:10,988
+ou uma por vez, para conferir o formulário completo antes de liberar.
 
 48
-00:03:16,922 --> 00:03:18,699
-sem digitar tudo de novo.
+00:03:12,088 --> 00:03:17,338
+Para criar um tipo parecido com outro, use o botão Clonar na lista de tipos.
 
 49
-00:03:19,799 --> 00:03:24,397
-A lista mostra os textos do profissional, com opção de visualizar,
+00:03:17,338 --> 00:03:21,345
+Informe o nome do novo tipo, e o sistema copia as alíneas,
 
 50
-00:03:24,397 --> 00:03:25,721
-alterar ou excluir.
+00:03:21,345 --> 00:03:24,177
+as opções de marcação e os textos padrão.
 
 51
-00:03:25,721 --> 00:03:27,533
-Durante esta documentação,
+00:03:24,177 --> 00:03:27,493
+Modelo para download e De-Para não são copiados.
 
 52
-00:03:27,533 --> 00:03:32,410
-corrigimos um erro: excluir um tipo deixava as alíneas dele para trás,
+00:03:28,593 --> 00:03:30,441
+Por fim, os textos padrão.
 
 53
-00:03:32,410 --> 00:03:35,616
-e o próximo tipo criado herdava essas alíneas.
+00:03:30,441 --> 00:03:34,776
+Cada profissional cria os seus, em Prontuário, Textos padrão.
 
 54
-00:03:35,616 --> 00:03:37,567
-Agora tudo é removido junto.
+00:03:34,776 --> 00:03:39,821
+Escolha o tipo, dê um título de até vinte caracteres e escreva o texto.
+
+55
+00:03:39,821 --> 00:03:45,222
+Depois, ao preencher um prontuário, é só inserir o texto pronto numa alínea,
+
+56
+00:03:45,222 --> 00:03:46,999
+sem digitar tudo de novo.
+
+57
+00:03:48,099 --> 00:03:52,708
+A lista mostra os textos do profissional, com opção de visualizar,
+
+58
+00:03:52,708 --> 00:03:54,034
+alterar ou excluir.
