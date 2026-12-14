@@ -67,9 +67,9 @@ blocos = r"""blocks = [
     ('img', '24-detalhe-plano.png', 'Detalhe do "Paciente 0002": 4 sessões, 1 unidade a cobrar, plano Jiu Semestral.'),
     ('tabelagen', ['Aviso na tela', 'O que significa'], [
         ('Plano pendente', 'Falta escolher o plano. O paciente não pode ser selecionado para gerar a conta.'),
-        ('Conferência OK', 'O detalhamento soma o mesmo número e o mesmo valor da linha do paciente.'),
-        ('Divergência (amarelo)', 'Hoje aparece também quando há sessões previstas que não entram na cobrança, mesmo com o '
-                                  'valor igual. Confira pelas colunas Unidades a cobrar e Valor a receber.'),
+        ('Conferência OK', 'O detalhamento soma as mesmas unidades a cobrar e o mesmo valor da linha do paciente.'),
+        ('Divergência (amarelo)', 'As unidades ou o valor do detalhamento não batem com a linha do paciente. Filtre '
+                                  'novamente antes de gerar a conta.'),
     ], [4.0, 13.0]),
     ('p', 'O plano gravado também pode ser consultado no cadastro do paciente, na aba <b>Planos / Cobrança</b>.'),
 
@@ -137,7 +137,7 @@ N = [
  ('21-especialidade-forma-calculo.png', 'A especialidade define a forma de cálculo. Por sessão, cada sessão é cobrada. Por paciente, o paciente é cobrado uma única vez no mês, pelo valor do plano.'),
  ('23-servico-especialidades.png', 'Cada plano é um serviço, com o seu preço. Marque as especialidades relacionadas. Sem esse vínculo, o plano não aparece no relatório.'),
  ('05-sintetico-resultado.png', 'No relatório sintético, escolha a Agenda do mês, os status de sessão e clique em Filtrar. A lista mostra, por paciente, as unidades a cobrar e o valor a receber.'),
- ('24-detalhe-plano.png', 'A seta de detalhes abre as linhas do paciente. Na cobrança por paciente, escolha o plano: a escolha fica gravada para os próximos meses. O aviso amarelo de divergência também aparece quando há sessões que não entram na cobrança; confira pelas unidades a cobrar e pelo valor.'),
+ ('24-detalhe-plano.png', 'A seta de detalhes abre as linhas do paciente. Na cobrança por paciente, escolha o plano: a escolha fica gravada para os próximos meses. O quadro de conferência mostra se o detalhe bate com a linha do paciente.'),
  ('13-filtro-status-todos.png', 'O filtro de Status define o que é cobrado, e todos vêm marcados. Atenção: as desmarcações, do paciente ou do profissional, agora são cobradas quando marcadas. Se a clínica não cobra desmarcação, desmarque antes de gerar.'),
  ('16-sintetico-somente-presente.png', 'No exemplo de outubro, com todos os status, são duzentos e noventa reais. Marcando apenas Presente, o total cai para duzentos e quinze reais.'),
  ('07-sintetico-modal-gerar-preenchido.png', 'Para cobrar, marque os pacientes e clique em Gerar Conta a Receber. Informe o vencimento, o plano de contas e o centro de custo. Quem está com plano pendente não pode ser selecionado.'),

@@ -27,7 +27,7 @@
  {
   "audio": "06.wav",
   "imagem": "24-detalhe-plano.png",
-  "texto": "A seta de detalhes abre as linhas do paciente. Na cobrança por paciente, escolha o plano: a escolha fica gravada para os próximos meses. O aviso amarelo de divergência também aparece quando há sessões que não entram na cobrança; confira pelas unidades a cobrar e pelo valor."
+  "texto": "A seta de detalhes abre as linhas do paciente. Na cobrança por paciente, escolha o plano: a escolha fica gravada para os próximos meses. O quadro de conferência mostra se o detalhe bate com a linha do paciente."
  },
  {
   "audio": "07.wav",

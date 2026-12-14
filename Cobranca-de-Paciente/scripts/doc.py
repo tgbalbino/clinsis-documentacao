@@ -72,9 +72,9 @@ blocks = [
     ('img', '24-detalhe-plano.png', 'Detalhe do "Paciente 0002": 4 sessões, 1 unidade a cobrar, plano Jiu Semestral.'),
     ('tabelagen', ['Aviso na tela', 'O que significa'], [
         ('Plano pendente', 'Falta escolher o plano. O paciente não pode ser selecionado para gerar a conta.'),
-        ('Conferência OK', 'O detalhamento soma o mesmo número e o mesmo valor da linha do paciente.'),
-        ('Divergência (amarelo)', 'Hoje aparece também quando há sessões previstas que não entram na cobrança, mesmo com o '
-                                  'valor igual. Confira pelas colunas Unidades a cobrar e Valor a receber.'),
+        ('Conferência OK', 'O detalhamento soma as mesmas unidades a cobrar e o mesmo valor da linha do paciente.'),
+        ('Divergência (amarelo)', 'As unidades ou o valor do detalhamento não batem com a linha do paciente. Filtre '
+                                  'novamente antes de gerar a conta.'),
     ], [4.0, 13.0]),
     ('p', 'O plano gravado também pode ser consultado no cadastro do paciente, na aba <b>Planos / Cobrança</b>.'),
 
