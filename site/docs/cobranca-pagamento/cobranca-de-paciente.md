@@ -1,6 +1,6 @@
 # Cobrança de Paciente
 
-Calcula e gera, de uma só vez, a cobrança de todos os pacientes particulares do mês a partir das sessões realizadas, criando as Contas a Receber correspondentes. Possui relatórios sintético e analítico para conferência e proteção contra cobrança em duplicidade. Depende da Tabela de Valores para Cobrança.
+Calcula e gera, de uma só vez, a cobrança dos pacientes particulares do mês, criando as Contas a Receber correspondentes. Cada especialidade cobra de uma de duas formas: por sessão, pelo valor da Tabela de Valores para Cobrança, ou por paciente, pelo valor do plano escolhido, uma única vez no mês. Possui relatórios sintético e analítico para conferência e proteção contra cobrança em duplicidade.
 
 ## Documentação em PDF
 
