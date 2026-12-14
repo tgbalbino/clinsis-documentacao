@@ -1,351 +1,231 @@
 1
-00:00:00,400 --> 00:00:05,713
-O Dashboard de Agenda reúne os principais números dos atendimentos de um período.
+00:00:00,400 --> 00:00:05,509
+O Dashboard de Agenda reúne os principais números dos atendimentos do mês.
 
 2
-00:00:05,713 --> 00:00:09,451
-Fica em Agenda, Dashboard Agenda, e o filtro é o período,
+00:00:05,509 --> 00:00:11,170
+Ele trabalha por competência mensal: escolha o mês, o ano e, se quiser, um método,
 
 3
-00:00:09,451 --> 00:00:11,419
-que já vem com o mês corrente.
+00:00:11,170 --> 00:00:12,481
+e clique em Buscar.
 
 4
-00:00:11,419 --> 00:00:15,092
-Vamos ver o que cada número significa e, principalmente,
+00:00:12,481 --> 00:00:14,897
+O mês inteiro é sempre considerado.
 
 5
-00:00:15,092 --> 00:00:20,273
-como conferir cada um dentro do sistema, usando como exemplo o mês de setembro.
+00:00:14,897 --> 00:00:18,280
+Ver sessões abre a lista das sessões registradas,
 
 6
-00:00:21,373 --> 00:00:26,683
-Um ponto importante: o Dashboard só enxerga sessões que já têm data registrada,
+00:00:18,280 --> 00:00:23,113
+Relatório abre o relatório de agenda, e a borracha volta ao mês atual.
 
 7
-00:00:26,683 --> 00:00:29,976
-ou seja, sessões marcadas como Presente, Ausente,
+00:00:23,113 --> 00:00:27,738
+Neste exemplo, a competência é setembro de dois mil e vinte e seis.
 
 8
-00:00:29,976 --> 00:00:32,665
-Ausente com justificativa ou Remarcação.
+00:00:28,838 --> 00:00:34,366
+No alto, dois cartões comparam o mês com o anterior: entradas e saídas de pacientes,
 
 9
-00:00:32,665 --> 00:00:35,757
-Sessões pendentes e desmarcações não aparecem.
+00:00:34,366 --> 00:00:38,644
+pela data do registro, com a variação em relação ao mês anterior.
 
 10
-00:00:35,757 --> 00:00:39,722
-Em setembro, a agenda tem setenta e seis sessões previstas,
+00:00:39,744 --> 00:00:44,329
+Clique em um desses cartões para ver a evolução dos últimos seis meses,
 
 11
-00:00:39,722 --> 00:00:45,032
-mas o Dashboard mostra sete, que são as três presentes mais as quatro ausentes.
+00:00:44,329 --> 00:00:48,592
+com gráfico e tabela de registros, pacientes e variação mês a mês.
 
 12
-00:00:46,132 --> 00:00:51,104
-Logo abaixo, uma faixa mostra o previsto no mês da agenda: sessões previstas,
+00:00:49,692 --> 00:00:55,090
+Atenção: o Dashboard só enxerga sessões que já têm uma data registrada, ou seja,
 
 13
-00:00:51,104 --> 00:00:54,913
-pendentes e desmarcadas pelo paciente ou pelo profissional.
+00:00:55,090 --> 00:00:59,678
+marcadas como presente, ausente, ausência justificada ou remarcação.
 
 14
-00:00:54,913 --> 00:00:59,433
-Em setembro, são setenta e seis previstas e sessenta e nove pendentes.
+00:00:59,678 --> 00:01:02,310
+Sessões em branco não entram nas taxas.
 
 15
-00:00:59,433 --> 00:01:02,661
-Esses números são sempre do mês inteiro da agenda,
+00:01:02,310 --> 00:01:06,898
+Os cards mostram as sessões registradas, as sessões passadas do mês,
 
 16
-00:01:02,661 --> 00:01:07,697
-e a previsão bate com a coluna de sessões do relatório Quantidade de Marcação.
+00:01:06,898 --> 00:01:12,093
+com e sem marcação, os pacientes, a taxa de presença e a taxa de absenteísmo.
 
 17
-00:01:08,797 --> 00:01:11,593
-Qualquer número do painel pode ser aberto.
+00:01:12,093 --> 00:01:15,332
+Passe o mouse sobre as taxas para ver a fórmula.
 
 18
-00:01:11,593 --> 00:01:15,653
-Clique em um card, em uma linha das tabelas por profissional,
+00:01:15,332 --> 00:01:18,300
+Se poucas sessões do mês estiverem marcadas,
 
 19
-00:01:15,653 --> 00:01:19,114
-especialidade ou operadora, ou no botão Ver sessões.
+00:01:18,300 --> 00:01:22,956
+um aviso amarelo alerta que as taxas podem não representar a clínica.
 
 20
-00:01:19,114 --> 00:01:24,305
-Abre a lista das sessões que formam aquele número, com paciente, profissional,
+00:01:24,056 --> 00:01:25,212
+O quadro Presença,
 
 21
-00:01:24,305 --> 00:01:27,700
-operadora, data de inclusão e dias de antecedência,
+00:01:25,212 --> 00:01:33,430
+ausência e sem marcação divide todas as sessões já passadas do mês da agenda em quatro cards que somam cem por cento: presentes,
 
 22
-00:01:27,700 --> 00:01:29,962
-e você pode exportar para o Excel.
+00:01:33,430 --> 00:01:36,512
+ausentes, ausências justificadas e sem marcação.
 
 23
-00:01:29,962 --> 00:01:33,290
-O total da lista é sempre igual ao número clicado.
+00:01:36,512 --> 00:01:39,851
+Ele mostra quanto do mês já foi marcado pela equipe.
 
 24
-00:01:34,390 --> 00:01:36,841
-Os outros cards também abrem listas.
+00:01:40,951 --> 00:01:44,459
+O previsto no mês soma o mês inteiro: sessões previstas,
 
 25
-00:01:36,841 --> 00:01:42,356
-Pacientes novos e recorrentes mostram a data da primeira sessão de cada paciente.
+00:01:44,459 --> 00:01:49,470
+sessões passadas sem marcação e desmarcações pelo paciente ou pelo profissional.
 
 26
-00:01:42,356 --> 00:01:46,509
-A taxa de ocupação lista os horários que formam a capacidade,
+00:01:49,470 --> 00:01:50,222
+Logo abaixo,
 
 27
-00:01:46,509 --> 00:01:48,483
-noventa e nove neste exemplo.
+00:01:50,222 --> 00:01:58,679
+o card de agendamentos semanais com quantidade de sessões diferente do esperado mostra quantos têm sessões a menos ou a mais que o mês,
 
 28
-00:01:48,483 --> 00:01:52,364
-O número de linhas da lista deve sempre bater com o card.
+00:01:58,679 --> 00:02:00,245
+com o link Ver e ajustar.
 
 29
-00:01:53,464 --> 00:01:58,798
-Para conferir na Agenda, abra Agenda e clique em Acessar no mês desejado.
+00:02:01,345 --> 00:02:06,455
+Pacientes novos são os que tiveram a primeira sessão registrada da história no mês,
 
 30
-00:01:58,798 --> 00:02:03,255
-A grade tem uma linha por agendamento, com até cinco sessões.
+00:02:06,455 --> 00:02:08,734
+e recorrentes já tinham sessão antes.
 
 31
-00:02:04,355 --> 00:02:09,324
-Clique em Filtros, escolha Presente no campo Sessão 1 e filtre.
+00:02:08,734 --> 00:02:13,290
+Dias de antecedência é a média entre a inclusão do agendamento e a sessão.
 
 32
-00:02:09,324 --> 00:02:12,716
-O rodapé mostra o total de registros: dois.
+00:02:13,290 --> 00:02:18,339
+A ocupação de horários divide os horários com paciente pelos horários disponíveis,
 
 33
-00:02:12,716 --> 00:02:17,606
-Repita para as Sessões 2 a 5: a quarta tem um, as outras zero.
+00:02:18,339 --> 00:02:21,541
+e terapias de grupo no mesmo horário contam uma vez.
 
 34
-00:02:17,606 --> 00:02:19,814
-Somando, são três presentes.
+00:02:22,641 --> 00:02:27,099
+Clique no card de ocupação para ver a evolução dos últimos seis meses,
 
 35
-00:02:20,914 --> 00:02:24,185
-Fazendo o mesmo com Ausente, dá quatro ausentes.
+00:02:27,099 --> 00:02:32,322
+com a variação em pontos percentuais em relação ao mês anterior e ao primeiro mês.
 
 36
-00:02:24,185 --> 00:02:29,363
-Então as sessões registradas são sete, a taxa de presença é três sobre sete,
+00:02:32,322 --> 00:02:35,952
+Serve para saber se a agenda está enchendo ou esvaziando.
 
 37
-00:02:29,363 --> 00:02:34,542
-quarenta e dois vírgula nove por cento, e o absenteísmo é quatro sobre sete,
+00:02:37,052 --> 00:02:43,916
+Os gráficos mostram a distribuição das sessões por situação e a evolução diária de presentes e ausentes no mês.
 
 38
-00:02:34,542 --> 00:02:37,131
-cinquenta e sete vírgula um por cento.
+00:02:45,016 --> 00:02:50,166
+O quadro Evolução de Presenças e Ausências por Agenda usa uma janela própria,
 
 39
-00:02:37,131 --> 00:02:38,562
-Bate com o Dashboard.
+00:02:50,166 --> 00:02:54,179
+dos últimos meses ou semanas, independente do mês escolhido.
 
 40
-00:02:39,662 --> 00:02:43,907
-Absenteísmo é o nome técnico das faltas: de cada cem sessões,
+00:02:54,179 --> 00:02:57,523
+Escolha a periodicidade, quantos períodos mostrar,
 
 41
-00:02:43,907 --> 00:02:45,716
-quantas o paciente faltou.
+00:02:57,523 --> 00:03:01,536
+como agrupar e o indicador: taxa de presença ou de ausência.
 
 42
-00:02:45,716 --> 00:02:49,683
-A conta é ausentes divididos por presentes mais ausentes.
-
-43
-00:02:49,683 --> 00:02:53,998
-Só contam as sessões Presente e Ausente; ausência justificada,
-
-44
-00:02:53,998 --> 00:02:56,712
-remarcação e desmarcação ficam de fora.
-
-45
-00:02:56,712 --> 00:03:00,678
-Para conferir, clique no card: abre a lista dos ausentes,
-
-46
-00:03:00,678 --> 00:03:02,905
-e o total é o numerador da taxa.
-
-47
-00:03:02,905 --> 00:03:07,080
-Também dá para conferir pelos filtros da Agenda, como vimos,
-
-48
-00:03:07,080 --> 00:03:09,934
-ou pelo relatório Quantidade de Marcação.
-
-49
-00:03:11,034 --> 00:03:14,027
-No relatório Agenda, Quantidade de Marcação,
-
-50
-00:03:14,027 --> 00:03:18,790
-a linha de total soma o mês inteiro: setenta e seis sessões previstas,
-
-51
-00:03:18,790 --> 00:03:21,036
-três presentes e quatro ausentes.
-
-52
-00:03:21,036 --> 00:03:26,955
-Divida os ausentes pela soma de presentes e ausentes e você chega ao mesmo absenteísmo.
-
-53
-00:03:26,955 --> 00:03:31,310
-Atenção: a quantidade de sessões é a prevista, não a registrada,
-
-54
-00:03:31,310 --> 00:03:33,691
-e a coluna Outras são as pendentes.
-
-55
-00:03:34,791 --> 00:03:44,338
-Antecedência é quanto tempo o agendamento ficou na agenda antes da sessão: os dias entre a data em que o agendamento foi incluído e a data da sessão.
-
-56
-00:03:44,338 --> 00:03:49,144
-Por exemplo, incluído em dezenove de julho e atendido em vinte de setembro,
-
-57
-00:03:49,144 --> 00:03:50,746
-são sessenta e três dias.
-
-58
-00:03:50,746 --> 00:03:52,156
-O card mostra a média.
-
-59
-00:03:52,156 --> 00:03:54,975
-A data de inclusão é do agendamento inteiro,
-
-60
-00:03:54,975 --> 00:03:58,948
-então sessões mais distantes do pacote têm antecedência maior.
-
-61
-00:03:58,948 --> 00:04:00,998
-Para conferir, abra Ver sessões,
-
-62
-00:04:00,998 --> 00:04:10,353
-some a coluna Antecedência e divida pelo número de linhas: oitocentos e noventa e dois divididos por sete dão cento e vinte e sete vírgula quatro,
-
-63
-00:04:10,353 --> 00:04:11,250
-igual ao card.
-
-64
-00:04:12,351 --> 00:04:16,610
-A taxa de ocupação divide as sessões registradas pela capacidade,
-
-65
-00:04:16,610 --> 00:04:21,066
-que é a soma dos horários configurados dos profissionais no período.
-
-66
-00:04:21,066 --> 00:04:24,736
-Esses horários aparecem em Agenda, Mais ações, Horários,
-
-67
-00:04:24,736 --> 00:04:27,358
-na grade da semana de cada profissional.
-
-68
-00:04:27,358 --> 00:04:30,438
-Como só as sessões registradas entram na conta,
-
-69
-00:04:30,438 --> 00:04:33,059
-a taxa fica baixa em meses em andamento.
-
-70
-00:04:34,159 --> 00:04:41,968
-O quadro Faturamento por Convênio é o único que não usa a data da sessão: ele usa a data do pagamento no Financeiro.
-
-71
-00:04:41,968 --> 00:04:47,489
-Valor faturado é o valor da guia, e valor recebido é a soma das baixas dessa guia.
-
-72
-00:04:47,489 --> 00:04:51,326
-Neste ambiente de teste não há guia com baixa no período,
-
-73
-00:04:51,326 --> 00:04:53,278
-então o quadro aparece vazio.
-
-74
-00:04:53,278 --> 00:04:57,991
-Para conferir quando houver, use o relatório Financeiro, Recebimentos,
-
-75
-00:04:57,991 --> 00:05:01,087
-com o mesmo período, filtrando pela operadora.
-
-76
-00:05:02,187 --> 00:05:06,533
-Novidade: o quadro Evolução de Presenças e Ausências por Agenda.
-
-77
-00:05:06,533 --> 00:05:11,218
-Ele não depende do período escolhido no topo: usa uma janela própria,
-
-78
-00:05:11,218 --> 00:05:13,187
-dos últimos meses ou semanas,
-
-79
-00:05:13,187 --> 00:05:16,922
-para mostrar se a presença está melhorando ou piorando.
-
-80
-00:05:16,922 --> 00:05:22,557
-Escolha a periodicidade, quantos períodos mostrar, como agrupar, por especialidade,
-
-81
-00:05:22,557 --> 00:05:26,224
-convênio, operadora, método, programa ou profissional,
-
-82
-00:05:26,224 --> 00:05:29,415
-e o indicador: taxa de presença ou de ausência.
-
-83
-00:05:29,415 --> 00:05:32,742
+00:03:01,536 --> 00:03:04,814
 A tabela mostra a variação em pontos percentuais,
 
-84
-00:05:32,742 --> 00:05:35,662
+43
+00:03:04,814 --> 00:03:07,690
 e o asterisco marca o período em andamento.
 
-85
-00:05:35,662 --> 00:05:38,446
+44
+00:03:07,690 --> 00:03:10,432
 Clique em uma célula para ver as sessões.
 
-86
-00:05:39,546 --> 00:05:44,946
-Aqui, a mesma evolução agrupada por especialidade, com uma linha por grupo.
+45
+00:03:11,532 --> 00:03:16,073
+As tabelas resumem as sessões por profissional, especialidade,
 
-87
-00:05:44,946 --> 00:05:49,842
-As taxas consideram só as sessões com desfecho registrado: presente,
+46
+00:03:16,073 --> 00:03:19,882
+particular e convênio, operadora, método e programa.
 
-88
-00:05:49,842 --> 00:05:52,074
-ausente e ausência justificada.
+47
+00:03:20,982 --> 00:03:26,309
+Mais abaixo, as sessões por faixa etária e os dias e horários mais concorridos.
+
+48
+00:03:27,409 --> 00:03:32,710
+O quadro Faturamento por Convênio é o único que usa a data de recebimento da guia,
+
+49
+00:03:32,710 --> 00:03:34,197
+e não a data da sessão.
+
+50
+00:03:34,197 --> 00:03:37,882
+Mostra o valor faturado e o valor recebido por operadora,
+
+51
+00:03:37,882 --> 00:03:41,697
+e o botão Apurar operadoras abre a apuração da competência.
+
+52
+00:03:42,797 --> 00:03:45,834
+Qualquer número do painel pode ser aberto.
+
+53
+00:03:45,834 --> 00:03:51,837
+Clique em um card, como presentes, e a lista mostra cada sessão com data, paciente,
+
+54
+00:03:51,837 --> 00:03:57,044
+profissional, especialidade, operadora, status, inclusão e antecedência.
+
+55
+00:03:57,044 --> 00:04:00,515
+O botão Exportar leva a lista para uma planilha.
+
+56
+00:04:00,515 --> 00:04:03,046
+É assim que se confere cada número.
+
+57
+00:04:04,146 --> 00:04:08,613
+O botão Ver sessões lista todas as sessões registradas da competência.
+
+58
+00:04:08,613 --> 00:04:13,846
+A coluna de antecedência permite conferir a média do card de dias de antecedência.

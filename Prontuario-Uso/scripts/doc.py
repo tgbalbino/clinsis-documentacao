@@ -10,8 +10,8 @@ SHOTS = BASE
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.1'
-DATA = '16/10/2026'
+VERSAO = '2.0'
+DATA = '12/12/2026'
 TITULO = "Prontuário — Uso pelo Profissional"
 SUBTITULO = "Criar, preencher, finalizar, consultar e imprimir prontuários"
 VIDEO_NOME = "https://youtu.be/KJeRf5yIZXM"
@@ -35,7 +35,7 @@ blocks = [
 
     ('h2', '1. Encontrar prontuários (a lista)'),
     ('p', 'Ao abrir a tela, aparece a janela <b>Filtrar</b>. O <b>Tipo</b> é obrigatório (Anamnese, Evolução diária...). Os demais filtros são opcionais.'),
-    ('img', '01-inbox.png', 'Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas de emissão e de inclusão, situação (Finalizado), ordenação e tags.'),
+    ('img', 'N01-filtro.png', 'Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas de emissão e de inclusão, situação (Finalizado), ordenação e tags.'),
     ('tabelagen', ['Filtro', 'Para que serve'],
      [
          ['Nº Prontuário', 'Busca direto pelo número do prontuário (só o número, sem zeros à esquerda).'],
@@ -47,7 +47,7 @@ blocks = [
          ['Ordenação', 'Mais recentes primeiro, entre outras.'],
          ['Tags', 'Só aparece se a clínica usa tags. Com nenhuma marcada, retorna todos.'],
      ], [4.5, 13.0]),
-    ('img', '13-lista-filtrada.png', 'Resultado do filtro: número, profissional, paciente, mãe, situação, datas e as ações da linha.'),
+    ('img', 'N02-lista.png', 'Resultado do filtro: número, profissional, paciente, mãe, situação, datas e as ações da linha.'),
     ('p', 'Situação: <b>Digitação</b> (rascunho, ainda editável) ou <b>Finalizada</b> (travada). Ações de cada linha: <b>olho</b> (visualizar), '
           '<b>tags</b> (ver as tags do prontuário, quando a clínica usa tags), <b>amarelo</b> (abrir para preencher, só nos seus prontuários) e '
           '<b>lixeira</b> (só nos seus rascunhos). A caixa de seleção existe só nos finalizados e serve para imprimir.'),
@@ -56,7 +56,7 @@ blocks = [
     ('p', 'Depois de filtrar por um tipo, clique em <b>Novo</b>. A janela "Selecionar Paciente" tem duas abas: <b>Buscar da agenda</b> e '
           '<b>Buscar por dados</b>.'),
     ('img', '05-novo-menu.png', 'Janela para selecionar o paciente e a especialidade.'),
-    ('img', '06-pacientes-agenda.png', '"Listar Pacientes da agenda atual" mostra os pacientes do profissional na agenda do mês, para marcar um ou vários.'),
+    ('img', 'N04-pacientes-agenda.png', '"Listar Pacientes da agenda atual" mostra os pacientes do profissional na agenda do mês, para marcar um ou vários.'),
     ('p', 'Marque o(s) paciente(s), escolha a <b>Especialidade</b> (obrigatória: ela é gravada no prontuário e é ela que define o '
           '"Relatório Compartilhado") e clique em <b>Adicionar</b>. Pacientes que já têm um rascunho do mesmo tipo não aparecem para não criar '
           'duplicado. Quando se cria um só, o sistema já abre o prontuário para preenchimento.'),
@@ -64,7 +64,7 @@ blocks = [
     ('aviso', '<b>Regra da Evolução diária:</b> esse tipo não pode ser criado com data mais de 1 dia no futuro.'),
 
     ('h2', '3. Preencher o prontuário'),
-    ('img', '08-apos-adicionar.png', 'Prontuário recém-criado: dados do paciente, data de emissão, tags e a primeira alínea.'),
+    ('img', 'N06-preencher.png', 'Prontuário recém-criado: dados do paciente, data de emissão, tags e a primeira alínea.'),
     ('tabelagen', ['Área da tela', 'Como funciona'],
      [
          ['Cabeçalho', 'Tipo, paciente, mãe e o número do prontuário (N°).'],
@@ -74,6 +74,11 @@ blocks = [
          ['Descrever', 'Caixa de texto da alínea, com contador de caracteres. Salvar grava só a alínea atual ("Texto Salvo.").'],
          ['Texto Padrão', 'Lista dos seus textos padrão do tipo. Ao escolher um, o sistema pergunta se deseja inserir.'],
      ], [4.0, 13.5]),
+    ('p', '<b>Estagiário assistente.</b> Quando a clínica tem estagiários cadastrados, aparece abaixo das tags o campo <b>Estagiário assistente</b>, que registra quem auxiliou no atendimento. '
+          'Clique na <b>lupa</b> para pesquisar e escolher um estagiário ativo da clínica, e no <b>X</b> para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).'),
+    ('p', '<b>Ditado na própria alínea.</b> Em alíneas de texto, como a da evolução diária, aparece um <b>botão de microfone</b> abaixo da caixa de texto e um seletor do <b>provedor</b> de transcrição (Groq Whisper ou OpenAI Whisper), '
+          'que usa a chave pessoal cadastrada em Perfil. A tela avisa que <b>a revisão usa o provedor configurado e não altera o texto automaticamente</b>: você confere o que foi transcrito e salva. '
+          'O mesmo ditado existe na Home, no cartão <b>Evolução por áudio</b> (veja o manual da Área do Profissional).'),
     ('img', '09-texto-padrao-confirmar.png', 'Ao escolher um texto padrão, a confirmação avisa que o texto já digitado no campo será apagado.'),
     ('aviso', '<b>Atenção:</b> inserir um texto padrão <b>substitui</b> o que já foi digitado na alínea. Insira o texto padrão primeiro e complemente depois.'),
     ('img', '10-alinea-salva.png', 'Alínea salva. O botão <b>Finalizar</b> só aparece depois que há texto salvo.'),
@@ -116,8 +121,9 @@ blocks = [
      ], [4.0, 13.5]),
 
     ('h2', '6. Consultar e imprimir'),
-    ('p', 'O <b>olho</b> abre a visualização (só leitura), que também traz o botão <b>Página de impressão / Download</b>.'),
-    ('img', '15-visualizar.png', 'Visualização do prontuário finalizado.'),
+    ('p', 'O <b>olho</b> abre a visualização (só leitura), que também traz o botão <b>Imprimir / Download</b>. O cabeçalho mostra o número, o paciente, o tipo, a situação (Finalizado), a mãe, '
+          'o <b>profissional com o seu registro profissional</b> (por exemplo, o número do conselho), a data de emissão e a data e hora da finalização. O registro também sai junto ao nome do profissional na impressão.'),
+    ('img', 'N05-visualizar.png', 'Visualização do prontuário finalizado.'),
     ('p', 'Para gerar o <b>PDF</b> direto da lista, marque a caixa dos prontuários finalizados e clique no ícone da impressora. '
           'Só é possível imprimir de <b>um paciente por vez</b> ("Selecione documentos de apenas 1 paciente"). O arquivo baixa como '
           '"pac_&lt;nome do paciente&gt;_&lt;data e hora&gt;.pdf".'),

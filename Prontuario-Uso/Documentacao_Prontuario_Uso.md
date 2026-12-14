@@ -2,7 +2,7 @@
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 1.1 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 
@@ -24,7 +24,7 @@ O acesso é por Prontuário no menu lateral (na área do profissional). O módul
 
 Ao abrir a tela, aparece a janela Filtrar. O Tipo é obrigatório (Anamnese, Evolução diária...). Os demais filtros são opcionais.
 
-![Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas de emissão e de inclusão, situação (Finalizado), ordenação e tags.](01-inbox.png)
+![Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas de emissão e de inclusão, situação (Finalizado), ordenação e tags.](N01-filtro.png)
 
 _Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas de emissão e de inclusão, situação (Finalizado), ordenação e tags._
 
@@ -39,7 +39,7 @@ _Filtros: número do prontuário, tipo (obrigatório), nome do paciente, datas d
 | Ordenação | Mais recentes primeiro, entre outras. |
 | Tags | Só aparece se a clínica usa tags. Com nenhuma marcada, retorna todos. |
 
-![Resultado do filtro: número, profissional, paciente, mãe, situação, datas e as ações da linha.](13-lista-filtrada.png)
+![Resultado do filtro: número, profissional, paciente, mãe, situação, datas e as ações da linha.](N02-lista.png)
 
 _Resultado do filtro: número, profissional, paciente, mãe, situação, datas e as ações da linha._
 
@@ -53,7 +53,7 @@ Depois de filtrar por um tipo, clique em Novo. A janela "Selecionar Paciente" te
 
 _Janela para selecionar o paciente e a especialidade._
 
-!["Listar Pacientes da agenda atual" mostra os pacientes do profissional na agenda do mês, para marcar um ou vários.](06-pacientes-agenda.png)
+!["Listar Pacientes da agenda atual" mostra os pacientes do profissional na agenda do mês, para marcar um ou vários.](N04-pacientes-agenda.png)
 
 _"Listar Pacientes da agenda atual" mostra os pacientes do profissional na agenda do mês, para marcar um ou vários._
 
@@ -67,7 +67,7 @@ _Paciente e especialidade selecionados, prontos para Adicionar._
 
 ## 3. Preencher o prontuário
 
-![Prontuário recém-criado: dados do paciente, data de emissão, tags e a primeira alínea.](08-apos-adicionar.png)
+![Prontuário recém-criado: dados do paciente, data de emissão, tags e a primeira alínea.](N06-preencher.png)
 
 _Prontuário recém-criado: dados do paciente, data de emissão, tags e a primeira alínea._
 
@@ -79,6 +79,10 @@ _Prontuário recém-criado: dados do paciente, data de emissão, tags e a primei
 | Alínea | Cada alínea é um campo do formulário. Use Anterior / Próxima para navegar; o "1/1" mostra a posição. |
 | Descrever | Caixa de texto da alínea, com contador de caracteres. Salvar grava só a alínea atual ("Texto Salvo."). |
 | Texto Padrão | Lista dos seus textos padrão do tipo. Ao escolher um, o sistema pergunta se deseja inserir. |
+
+Estagiário assistente. Quando a clínica tem estagiários cadastrados, aparece abaixo das tags o campo Estagiário assistente, que registra quem auxiliou no atendimento. Clique na lupa para pesquisar e escolher um estagiário ativo da clínica, e no X para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).
+
+Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na Home, no cartão Evolução por áudio (veja o manual da Área do Profissional).
 
 ![Ao escolher um texto padrão, a confirmação avisa que o texto já digitado no campo será apagado.](09-texto-padrao-confirmar.png)
 
@@ -142,9 +146,9 @@ _Prontuário finalizado: alíneas em sequência; na marcação, as opções esco
 
 ## 6. Consultar e imprimir
 
-O olho abre a visualização (só leitura), que também traz o botão Página de impressão / Download.
+O olho abre a visualização (só leitura), que também traz o botão Imprimir / Download. O cabeçalho mostra o número, o paciente, o tipo, a situação (Finalizado), a mãe, o profissional com o seu registro profissional (por exemplo, o número do conselho), a data de emissão e a data e hora da finalização. O registro também sai junto ao nome do profissional na impressão.
 
-![Visualização do prontuário finalizado.](15-visualizar.png)
+![Visualização do prontuário finalizado.](N05-visualizar.png)
 
 _Visualização do prontuário finalizado._
 

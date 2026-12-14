@@ -2,7 +2,7 @@
 
 _O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões_
 
-Versão 1.6 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Este é o manual de entrada do ClinSis. Ele explica, em linguagem simples, o que o sistema faz, como as partes se encaixam (Cadastros → Agenda → Atendimento/Prontuário → Financeiro), quais cadastros precisam existir antes de agendar, como criar a agenda do mês, como configurar os horários e agendar pacientes, e para que serve cada impressão da agenda.
 
@@ -30,6 +30,12 @@ _Tela inicial (Home) do administrador: atalhos para Agenda, Doc Faturamento, Pro
 | Controlar o financeiro | Contas a Receber (pacientes e convênios), Contas a Pagar (profissionais e despesas), Caixa, Fluxo de Caixa e Dashboard. |
 | Dar visibilidade | Relatórios e dashboards de agenda, presença, produção e faturamento para a gestão decidir com números. |
 | Controlar quem faz o quê | Perfis de acesso (Administrador, Atendente, Profissional), setores e permissões extras por usuário. |
+
+Ao abrir a Home, o administrador pode ver o aviso Profissionais sem agenda: "Existem N profissional(is) ativo(s) sem agenda nas últimas 2 agendas. Deseja visualizar a tela de inativação de profissionais?". Sim, visualizar abre a lista de profissionais para inativar quem não atende mais; Não fecha o aviso; e Adiar aviso o esconde pelo tempo escolhido (por exemplo, 1 hora).
+
+![Home com o aviso de profissionais ativos sem agenda nas últimas agendas, com as opções Sim, Não e Adiar aviso.](a01b-home-aviso-sem-agenda.png)
+
+_Home com o aviso de profissionais ativos sem agenda nas últimas agendas, com as opções Sim, Não e Adiar aviso._
 
 ## Funcionalidades base (menu lateral)
 
@@ -185,18 +191,22 @@ _Filtros da lista de Acessos: status, nome, perfil, perfil secundário e setor._
 
 ## Criando um novo acesso
 
-Clique em Novo e informe o CPF da pessoa:
+Clique em Novo. O formulário Novo acesso à clínica é único, tanto para quem já tem usuário quanto para quem ainda não tem. Comece pelo CPF e clique na lupa: o sistema carrega ou completa os dados do usuário.
 
-![Novo Acesso: o primeiro passo é pesquisar pelo CPF.](c09b-acesso-novo.png)
+![Novo acesso à clínica: CPF com busca, e-mail, nome, data de nascimento, perfil, perfil secundário, setor e Controla Caixa.](c09b-acesso-novo.png)
 
-_Novo Acesso: o primeiro passo é pesquisar pelo CPF._
+_Novo acesso à clínica: CPF com busca, e-mail, nome, data de nascimento, perfil, perfil secundário, setor e Controla Caixa._
 
-| Situação | O que o sistema faz |
+| Campo | Como preencher |
 |---|---|
-| A pessoa já tem usuário no ClinSis | Pergunta "Deseja permitir acesso a ?". Escolha o Perfil (Atendente ou Profissional) e o Setor e confirme em "Sim, Permitir acesso". O login existente passa a valer também para esta clínica. |
-| A pessoa ainda não tem usuário | Abre o formulário de criação: Login, E-mail, Nome, Perfil (Atendente ou Profissional) e Setor. Ao salvar, o usuário é criado com a senha padrão do sistema. |
+| CPF (obrigatório) | Informe e clique na lupa. Se a pessoa já tem usuário, os dados vêm preenchidos e o login existente passa a valer também para esta clínica. Se o login já existir em outro cadastro, o sistema avisa que o login está duplicado. |
+| E-mail, Nome e Data de nascimento (obrigatórios) | Dados do usuário. O e-mail é usado para os avisos do sistema, e a data de nascimento ajuda a confirmar a identidade. |
+| Perfil (obrigatório) | Recepção, Profissional ou Administrador. Define o que a pessoa enxerga no menu. |
+| Perfil secundário | Opcional: um segundo perfil para quem exerce dois papéis. A pessoa alterna entre eles em Alterar Perfil, na Home. |
+| Setor | Setor da clínica a que a pessoa pertence (por exemplo, Recepção, Contabilidade). Em N/I o usuário fica sem setor. |
+| Controla Caixa (exige caixa aberto) | Quando ligada, o usuário só consegue lançar baixas com o caixa aberto. |
 
-> ⚠️ O perfil Administrador não é escolhido na criação; ele é definido depois, pela opção Editar do usuário.
+> ⚠️ Ao salvar, o usuário novo recebe a senha padrão do sistema e deve trocá-la. Usuários de perfil Profissional também podem ter o acesso liberado direto na lista de profissionais, pelo ícone azul da coluna Acesso.
 
 ## Gerenciando um acesso existente
 
@@ -208,7 +218,7 @@ _Menu de ações do usuário: Editar, Desativar, Permissões, bloquear dias e Re
 
 | Opção | Para que serve |
 |---|---|
-| Editar | Altera Perfil, Perfil Secundário, Setor e liga/desliga Controla Caixa (exige caixa aberto para o usuário lançar baixas). |
+| Editar | Altera Perfil, Perfil Secundário, Setor e liga/desliga Controla Caixa (exige caixa aberto para o usuário lançar baixas). O CPF aparece mascarado. |
 | Desativar / Ativar | Bloqueia ou libera o acesso do usuário à clínica, sem apagar o histórico. |
 | Permissões | Permissões extras por usuário. Hoje existe "Permite gerenciar acessos", que libera a tela de Acessos para quem não é administrador. |
 | bloquear dias | Define em quais dias da semana o usuário pode entrar (marque só os dias permitidos). |
@@ -398,6 +408,19 @@ _Marcar Sessão: identifica profissional, paciente, dia e hora e pede a sessão 
 | Agenda do profissional (consultório) | Para consultório de um profissional com agenda por data: calendário do mês com marcação por dia, horários por dia, prévia antes de gravar e bloqueio de feriados e recessos da Inatividade da clínica. |
 | Aviso de paciente já agendado | Ao marcar, o sistema avisa quando o paciente já tem agendamento na agenda, e a pesquisa da agenda ignora acentos. |
 | Responsáveis, Revisão cadastral, Totem e Painel | Têm manuais próprios: Responsáveis do Paciente, Revisão Cadastral de Pacientes, Totem de Check-in e Painel de Chegada (TV). |
+
+## Novidades de novembro e dezembro de 2026
+
+| Novidade | Como funciona |
+|---|---|
+| Segurança do login | O administrador pode proteger o login com um segundo fator: código do aplicativo autenticador (MFA/TOTP, com a opção de confiar no aparelho) ou aviso pelo Telegram no login da Área do Administrador. Também é possível entrar direto com a biometria ou chave de segurança do aparelho (WebAuthn). A configuração é feita pela equipe do ClinSis. |
+| Termos e Consentimentos | Menu próprio e modelos em Tabelas Aux. → Modelos de Termos: a clínica cria termos, emite para pacientes e consulta o que foi assinado. O módulo é liberado por clínica. |
+| Atualização automática do sistema | O sistema percebe quando há uma versão nova do front, ao abrir, no login e com a aba aberta, e atualiza para você não ficar com tela antiga. O painel de versões mostra o que está em cada aparelho. |
+| Cadastro do paciente | Validação de pacientes homônimos no cadastro, calendário na data de nascimento, aba Planos / Cobrança com os planos vinculados ao paciente, e o indicador Ativo na lista de pacientes. |
+| Agenda: feriados e remoção de marcação | A agenda avisa feriados pendentes do mês. O administrador pode remover a marcação de uma sessão (presença, ausência ou justificada), com motivo obrigatório escolhido em Motivos, e o sistema guarda o registro do que havia antes. |
+| Divergências de sessão e Fechar mês | Tela para ajustar agendamentos com número de sessões diferente do mês e para fechar o mês marcando as sessões vazias como Ausente (com prévia, histórico e desfazer). Têm manual próprio. |
+| Logos da clínica | Em Clínica, a área Imagens (Gerenciar) guarda os logotipos usados nos relatórios, nas confirmações e na tela do sistema. |
+| Mais manuais | Marketing e mensagem para ausentes no WhatsApp, Dashboard de Agenda com competência mensal e Efetividade do aviso têm manuais próprios. |
 
 ## Ferramentas da tela de agendamento
 

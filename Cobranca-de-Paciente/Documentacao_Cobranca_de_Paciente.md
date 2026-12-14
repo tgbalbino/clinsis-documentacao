@@ -1,150 +1,189 @@
 # Cobrança de Paciente
 
-_Calcular e gerar, de uma vez, a cobrança de todos os pacientes particulares do mês_
+_Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano_
 
-Versão 1.1 — 26/09/2026
+Versão 2.0 — 13/12/2026
 
-Cobrança de Paciente calcula, a partir dos atendimentos particulares realizados no mês, quanto cada paciente deve pagar pelas sessões que teve — e gera a Conta a Receber correspondente com um clique, em vez de lançar uma conta manual pra cada paciente. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Cobrança (Tabelas Aux. → Tab. Cobrança), com o valor cobrado por sessão/atendimento particular.
+Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar e gera a Conta a Receber correspondente, sem lançar uma conta manual por paciente. A especialidade pode cobrar por sessão (valor da Tabela de Valores para Cobrança) ou por paciente (valor do plano escolhido para ele).
 
 Assista ao vídeo narrado desta rotina: [https://youtu.be/ViW55USFc6I](https://youtu.be/ViW55USFc6I)
 
 ---
 
-## Configuração prévia: Tabela de Valores para Cobrança
+## Por sessão ou por paciente
 
-Em Tabelas Aux. → Tab. Cobrança (rota /aux/cobranca/gerenciar) fica a configuração dos valores cobrados de cada paciente particular, organizada em três abas:
+Em Tabelas Aux. → Especialidade, o campo Forma de cálculo define como cada especialidade é cobrada. A mesma forma vale para o pagamento do profissional.
 
-![Aba Especialidade: valor cobrado por sessão de cada especialidade, aplicado a qualquer profissional que não tenha um valor específico cadastrado (ex.: Fisioterapeuta R$ 2,00, Terapeuta Ocupacional R$ 1,99).](00-cobranca-config-especialidade.png)
+| Forma de cálculo | Como o valor é calculado | De onde vem o valor |
+|---|---|---|
+| Por sessão | Cada sessão do mês que entra no filtro é uma unidade a cobrar. | Tabelas Aux. → Tab. Cobrança |
+| Por paciente | O paciente é cobrado uma única vez no mês, independentemente do número de sessões. | Plano (serviço) escolhido para o paciente |
 
-_Aba Especialidade: valor cobrado por sessão de cada especialidade, aplicado a qualquer profissional que não tenha um valor específico cadastrado (ex.: Fisioterapeuta R$ 2,00, Terapeuta Ocupacional R$ 1,99)._
+![Lista de especialidades com a coluna Forma de cálculo. No exemplo, Jiu Jitsu é "Por paciente".](21-especialidade-forma-calculo.png)
+
+_Lista de especialidades com a coluna Forma de cálculo. No exemplo, Jiu Jitsu é "Por paciente"._
+
+## Configuração para cobrança por sessão: Tab. Cobrança
+
+Em Tabelas Aux. → Tab. Cobrança ficam os valores por sessão, em três abas:
 
 | Campo / Label na tela | Origem no banco de dados (fórmula) | Onde é calculado |
 |---|---|---|
-| Aba Especialidade | Valor padrão cobrado por sessão de cada especialidade, aplicado a todos os profissionais que não tiverem um valor específico. | ConfigCobrancaEspecPagtoController.cs |
-| Aba Profissional | Valor específico por Profissional + Especialidade, que sobrepõe o valor padrão da aba Especialidade quando presente. | ConfigCobrancaProfEspecPagtoController.cs |
-| Aba Operadora | Valores específicos por Operadora de convênio (colunas Valor e Valor Social), usados quando o relatório de cobrança de convênio for aplicável. | ConfigCobrancaRepository.cs |
+| Aba Especialidade | Valor padrão por sessão de cada especialidade, para quem não tem valor específico. | ConfigCobrancaEspecPagtoController.cs |
+| Aba Profissional | Valor específico por Profissional e Especialidade, que sobrepõe o padrão. | ConfigCobrancaProfEspecPagtoController.cs |
+| Aba Operadora | Valores por operadora de convênio. | ConfigCobrancaRepository.cs |
 
-![Aba Profissional: lista de profissionais da clínica com os valores específicos por especialidade.](01-cobranca-config-profissional.png)
+![Aba Especialidade, com a coluna Tipo de Marcação.](00-cobranca-config-especialidade.png)
 
-_Aba Profissional: lista de profissionais da clínica com os valores específicos por especialidade._
+_Aba Especialidade, com a coluna Tipo de Marcação._
 
-![Aba Operadora: valores de cobrança específicos por convênio (colunas Valor e Valor Social).](02-cobranca-config-operadora.png)
+O botão + cria um valor específico para um tipo de marcação (por exemplo, um preço diferente para Avaliação). A linha "Todos os tipos" continua valendo para os demais. O tipo Retorno, quando habilitado na clínica, não é cobrado.
 
-_Aba Operadora: valores de cobrança específicos por convênio (colunas Valor e Valor Social)._
+![Nova linha de valor para o tipo Avaliação, antes de salvar.](20-config-valor-por-tipo.png)
 
-> ⚠️ Assim como acontece no Pagamento de Profissionais, o campo Valor Social (nas abas Especialidade e Operadora) fica salvo no cadastro, mas não é usado hoje no cálculo da cobrança — o relatório sempre soma pelo campo "Valor" normal. Não conte com uma diferenciação automática de valor social nesta tela.
+_Nova linha de valor para o tipo Avaliação, antes de salvar._
+
+![Aba Profissional: valores específicos por especialidade.](01-cobranca-config-profissional.png)
+
+_Aba Profissional: valores específicos por especialidade._
+
+![Aba Operadora: valores por convênio.](02-cobranca-config-operadora.png)
+
+_Aba Operadora: valores por convênio._
+
+> ⚠️ O campo Valor Social fica salvo no cadastro, mas não é usado no cálculo da cobrança: o relatório sempre soma pelo campo "Valor".
+
+## Configuração para cobrança por paciente: planos
+
+Cada plano é um serviço em Tabelas Aux. → Serviços (ex.: Jiu Trimestral, Jiu Semestral), com o seu preço. Em Especialidades relacionadas, marque as especialidades que usam o plano. Sem esse vínculo, o serviço não é oferecido como plano no relatório.
+
+![Serviços com o preço e as especialidades relacionadas.](22-servicos-lista.png)
+
+_Serviços com o preço e as especialidades relacionadas._
+
+![Cadastro do plano "Jiu Semestral", vinculado à especialidade Jiu Jitsu.](23-servico-especialidades.png)
+
+_Cadastro do plano "Jiu Semestral", vinculado à especialidade Jiu Jitsu._
 
 ## Relatório de Cobrança de Paciente (sintético)
 
-Rota /relatorio/valorreceber/agrupado. Clique em Filtros, escolha a Agenda (mês/ano) que quer calcular, marque os Status de sessão que devem entrar na cobrança e clique em Filtrar. O relatório considera apenas agendamentos Particulares (convênio não entra aqui) e soma, por paciente, quanto ele deve pagar.
+Em Relatórios → Cobrança de Paciente (sintético), clique em Filtros, escolha a Agenda (mês/ano), marque os Status de sessão que entram na cobrança e clique em Filtrar. Só entram agendamentos Particulares. A coluna Sessões da lista mostra as unidades a cobrar.
 
-![Tela inicial do relatório sintético, antes de aplicar o filtro.](03-sintetico-inicial.png)
+![Tela inicial do relatório sintético.](03-sintetico-inicial.png)
 
-_Tela inicial do relatório sintético, antes de aplicar o filtro._
+_Tela inicial do relatório sintético._
 
-![Filtro preenchido: Agenda de Setembro/2026 e todos os Status de sessão marcados.](04-sintetico-filtro-preenchido.png)
+![Filtro com a Agenda de Outubro/2026.](04-sintetico-filtro-preenchido.png)
 
-_Filtro preenchido: Agenda de Setembro/2026 e todos os Status de sessão marcados._
+_Filtro com a Agenda de Outubro/2026._
 
-![Resultado: uma linha por paciente com o total de sessões e o Valor a Receber calculado — no exemplo, 9 pacientes somando R$ 22,97.](05-sintetico-resultado.png)
+![Resultado do exemplo: 6 pacientes, 8 unidades a cobrar, R$ 290,00.](05-sintetico-resultado.png)
 
-_Resultado: uma linha por paciente com o total de sessões e o Valor a Receber calculado — no exemplo, 9 pacientes somando R$ 22,97._
+_Resultado do exemplo: 6 pacientes, 8 unidades a cobrar, R$ 290,00._
+
+## Detalhamento e escolha do plano
+
+A seta em Detalhes abre as linhas do paciente: profissional, especialidade, forma, plano, sessões, unidades a cobrar, valor unitário e valor a receber. Nas linhas Por paciente, escolha o plano em Plano/serviço. A escolha fica gravada para o paciente e a especialidade e volta nos próximos meses.
+
+![Detalhe do "Paciente 0002": 4 sessões, 1 unidade a cobrar, plano Jiu Semestral.](24-detalhe-plano.png)
+
+_Detalhe do "Paciente 0002": 4 sessões, 1 unidade a cobrar, plano Jiu Semestral._
+
+| Aviso na tela | O que significa |
+|---|---|
+| Plano pendente | Falta escolher o plano. O paciente não pode ser selecionado para gerar a conta. |
+| Conferência OK | O detalhamento soma as mesmas unidades a cobrar e o mesmo valor da linha do paciente. |
+| Divergência (amarelo) | As unidades ou o valor do detalhamento não batem com a linha do paciente. Filtre novamente antes de gerar a conta. |
+
+O plano gravado também pode ser consultado no cadastro do paciente, na aba Planos / Cobrança.
 
 ## Quais sessões entram na cobrança: o filtro de Status
 
-A quantidade de sessões cobradas de cada paciente não é fixa: ela depende dos Status marcados no filtro do relatório — a mesma regra do Pagamento de Profissionais. Cada agendamento do mês tem até 5 sessões, e cada sessão recebe na Agenda uma situação (Presente, Ausente, Ausente - Justificativa, Remarcação, Pac. Desmarcou, Pro. Desmarcou). O sistema olha sessão por sessão e só cobra as que estão num dos status marcados. Por isso, o mesmo mês pode dar valores diferentes conforme o filtro.
+O sistema olha sessão por sessão e só cobra as que estão em um dos status marcados. Ao abrir o filtro, todos vêm marcados.
 
-![Filtros do relatório com a lista de Status aberta. Ao abrir a tela, todos os status já vêm marcados — ou seja, por padrão as faltas (Ausente e Ausente - Justificativa) e as remarcações também são cobradas do paciente.](13-filtro-status-todos.png)
+![Lista de Status do filtro, com todos marcados.](13-filtro-status-todos.png)
 
-_Filtros do relatório com a lista de Status aberta. Ao abrir a tela, todos os status já vêm marcados — ou seja, por padrão as faltas (Ausente e Ausente - Justificativa) e as remarcações também são cobradas do paciente._
+_Lista de Status do filtro, com todos marcados._
 
 | Status da sessão | Se estiver marcado no filtro, a sessão é cobrada? |
 |---|---|
 | PRESENTE | Sim. |
-| AUSENTE | Sim — a falta é cobrada do paciente como uma sessão. Desmarque se a clínica não cobra faltas. |
-| AUSENTE - JUSTIFICATIVA | Sim — mesma regra do Ausente. Desmarque se a falta justificada não deve ser cobrada. |
+| AUSENTE / AUSENTE - JUSTIFICATIVA | Sim. Desmarque se a clínica não cobra faltas. |
 | REMARCAÇÃO | Sim. |
-| PAC. DESMARCOU / PRO. DESMARCOU | Normalmente não. Ao marcar uma sessão como desmarcada, o sistema não registra a data dela, e o cálculo só conta sessões com data registrada. A exceção é a sessão que já tinha sido marcada antes com outro status (ex.: Presente) e depois foi trocada para desmarcação: ela mantém a data anterior e passa a contar. |
-| Sessão ainda sem marcação | Nunca — nem com todos os status marcados. Sessões com data futura também só contam depois que a data chegar. |
+| PAC. DESMARCOU / PRO. DESMARCOU | Sim, inclusive as de data futura. Desmarque se a clínica não cobra desmarcações. |
+| Sessão sem marcação | Nunca. |
 
-Exemplo real (Setembro/2026, ambiente de testes). O "Paciente 0005" (Terapeuta Ocupacional, R$ 2,51 por sessão) tem 4 sessões previstas no mês, e a única já marcada foi uma falta (Ausente). Rodando o mesmo relatório com três combinações de Status:
+> ⚠️ As desmarcações agora são cobradas quando marcadas no filtro, e elas vêm marcadas por padrão. Se a clínica não cobra desmarcação, desmarque os dois status antes de gerar as contas.
 
-| Status marcados no filtro | Paciente 0005 | Sessões (total) | Valor a Receber (total) |
-|---|---|---|---|
-| Todos (padrão da tela) | Aparece: 1 sessão, R$ 2,51 (a falta é cobrada) | 11 | R$ 27,39 |
-| Somente PRESENTE | Não aparece — nada a cobrar | 10 | R$ 24,87 |
-| Somente AUSENTE + AUSENTE - JUSTIFICATIVA | Único paciente da lista: 1 sessão, R$ 2,51 | 1 | R$ 2,51 |
+Exemplo (Outubro/2026, ambiente de testes):
 
-Repare que a diferença entre "Todos" e "Somente PRESENTE" (11 − 10 = 1 sessão; R$ 27,39 − R$ 24,87 = R$ 2,51) é exatamente a falta do Paciente 0005.
+| Status marcados | Unidades a cobrar | Valor a receber |
+|---|---|---|
+| Todos (padrão da tela) | 8 | R$ 290,00 |
+| Somente PRESENTE | 5 | R$ 215,00 |
+| Somente AUSENTE + AUSENTE - JUSTIFICATIVA | 4 | R$ 190,00 |
+| Somente PAC. DESMARCOU + PRO. DESMARCOU | 3 | R$ 165,00 |
 
-![Todos os status marcados: 11 sessões, R$ 27,39. O Paciente 0005 aparece com 1 sessão (a falta) e, neste ambiente de testes, já teve a Conta a Receber gerada — ou seja, a falta foi cobrada.](14-sintetico-todos-status.png)
+![Para cobrar só atendimentos realizados: "Limpar" e marque apenas PRESENTE.](15-filtro-status-somente-presente.png)
 
-_Todos os status marcados: 11 sessões, R$ 27,39. O Paciente 0005 aparece com 1 sessão (a falta) e, neste ambiente de testes, já teve a Conta a Receber gerada — ou seja, a falta foi cobrada._
+_Para cobrar só atendimentos realizados: "Limpar" e marque apenas PRESENTE._
 
-![Para cobrar só atendimentos realizados: clique em "Limpar" e marque apenas PRESENTE.](15-filtro-status-somente-presente.png)
+![Somente PRESENTE: 5 unidades, R$ 215,00.](16-sintetico-somente-presente.png)
 
-_Para cobrar só atendimentos realizados: clique em "Limpar" e marque apenas PRESENTE._
+_Somente PRESENTE: 5 unidades, R$ 215,00._
 
-![Somente PRESENTE: o Paciente 0005 sai da lista e o total cai para 10 sessões e R$ 24,87.](16-sintetico-somente-presente.png)
+![Somente as ausências: 4 unidades, R$ 190,00.](17-sintetico-somente-ausentes.png)
 
-_Somente PRESENTE: o Paciente 0005 sai da lista e o total cai para 10 sessões e R$ 24,87._
+_Somente as ausências: 4 unidades, R$ 190,00._
 
-![Somente AUSENTE e AUSENTE - JUSTIFICATIVA: aparece só quem tem falta no mês — útil para conferir quanto das faltas está sendo cobrado.](17-sintetico-somente-ausentes.png)
+![Somente as desmarcações: 3 unidades, R$ 165,00.](25-sintetico-somente-desmarcacoes.png)
 
-_Somente AUSENTE e AUSENTE - JUSTIFICATIVA: aparece só quem tem falta no mês — útil para conferir quanto das faltas está sendo cobrado._
+_Somente as desmarcações: 3 unidades, R$ 165,00._
 
-![O relatório analítico com o mesmo filtro mostra o detalhe: Paciente 0005, profissional PSICANALISTA, TO, 4 sessões previstas e 1 a receber.](18-analitico-somente-ausentes.png)
-
-_O relatório analítico com o mesmo filtro mostra o detalhe: Paciente 0005, profissional PSICANALISTA, TO, 4 sessões previstas e 1 a receber._
-
-> ⚠️ O botão Gerar Conta a Receber gera a conta com o Valor a Receber que está na tela, ou seja, calculado com os Status marcados naquele momento. Por isso, confira o filtro de Status antes de gerar, de acordo com a regra da clínica (ex.: cobrar faltas ou não). Depois de gerada, a conta não muda se o filtro for alterado.
-
-Diferente do Pagamento de Profissionais, a cobrança de paciente é sempre por sessão: o campo "Tipo de Cobrança" da Especialidade não é usado aqui, e esta tela não tem o filtro "Considera Marcação".
+Na forma Por paciente, basta uma sessão em um status marcado para o plano ser cobrado uma vez.
 
 ## Gerando a Conta a Receber
 
-Marque o checkbox dos pacientes desejados (só aparece para quem tem Valor a Receber maior que zero) e clique em Gerar Conta a Receber. Preencha Data de Vencimento (mínimo hoje + 5 dias), Plano de Contas e Centro de Custo, todos obrigatórios, e confirme em Sim / Gerar.
+Marque os pacientes e clique em Gerar Conta a Receber. Informe Data de Vencimento (mínimo hoje + 5 dias), Plano de Contas e Centro de Custo, todos obrigatórios, e confirme em Sim / Gerar.
 
-![Paciente selecionado (Paciente 000, R$ 2,00) antes de abrir o modal de geração.](06-sintetico-linha-selecionada.png)
+![Paciente selecionado na lista.](06-sintetico-linha-selecionada.png)
 
-_Paciente selecionado (Paciente 000, R$ 2,00) antes de abrir o modal de geração._
+_Paciente selecionado na lista._
 
-![Modal "Gerar conta a receber" preenchido: Data de Vencimento 30/09/2026, Plano de Contas "Consulta Particular" e Centro de Custo "Administrativo / Financeiro".](07-sintetico-modal-gerar-preenchido.png)
+![Janela "Gerar conta a receber".](07-sintetico-modal-gerar-preenchido.png)
 
-_Modal "Gerar conta a receber" preenchido: Data de Vencimento 30/09/2026, Plano de Contas "Consulta Particular" e Centro de Custo "Administrativo / Financeiro"._
+_Janela "Gerar conta a receber"._
 
-![Depois de gerar: aviso "Contas a receber geradas com sucesso" no canto superior direito.](08-sintetico-apos-gerar.png)
+![Aviso "Contas a receber geradas com sucesso".](08-sintetico-apos-gerar.png)
 
-_Depois de gerar: aviso "Contas a receber geradas com sucesso" no canto superior direito._
+_Aviso "Contas a receber geradas com sucesso"._
 
-## Onde a conta gerada aparece — e por que ela nasce "Em Aberto"
+> ⚠️ A conta usa o valor que está na tela, calculado com os Status marcados naquele momento. Confira o filtro antes de gerar. Depois de gerada, a conta não muda se o filtro for alterado.
 
-A conta criada aparece na tela de Contas a Receber, com o nome do paciente, o Plano de Contas, o Centro de Custo e o valor calculado. Assim como no Pagamento de Profissionais, ela nasce com Situação "Aberto" e Saldo Restante igual ao valor total — o relatório só calcula e registra a cobrança; o recebimento em si (o paciente efetivamente pagando) é lançado depois, manualmente, dando baixa nessa conta quando o dinheiro entrar de fato.
+## Onde a conta gerada aparece
 
-![Conferindo em Contas a Receber: a conta do "Paciente 000" (Plano de Contas "Consulta Particular", R$ 2,00) aparece com Situação "Aberto" e Saldo Restante R$ 2,00 — pendente do recebimento.](09-conta-a-receber-gerada-pela-cobranca.png)
+A conta vai para Contas a Receber com o paciente, o Plano de Contas, o Centro de Custo e o valor. Ela nasce Em Aberto: o recebimento é lançado depois, dando baixa quando o dinheiro entrar.
 
-_Conferindo em Contas a Receber: a conta do "Paciente 000" (Plano de Contas "Consulta Particular", R$ 2,00) aparece com Situação "Aberto" e Saldo Restante R$ 2,00 — pendente do recebimento._
+![Conta gerada pela cobrança, com situação "Aberto".](09-conta-a-receber-gerada-pela-cobranca.png)
 
-## Relatório de Cobrança de Paciente (analítico)
+_Conta gerada pela cobrança, com situação "Aberto"._
 
-Rota /relatorio/valorreceber (sem "/agrupado"). É a versão detalhada do mesmo cálculo do relatório sintético: em vez de uma linha por paciente, mostra uma linha por Paciente + Profissional + Especialidade, com Sessões, Sessões a Receber, Valor da Sessão e Valor a Receber. Os filtros são os mesmos (Agenda, Especialidade, Paciente, Status), mas esta tela não tem botão para gerar Conta a Receber — só "Filtros" e "Exportar".
+## Relatório analítico
 
-![Tela inicial do relatório analítico, antes de aplicar o filtro.](10-analitico-inicial.png)
+O relatório de Cobrança de Paciente analítico mostra uma linha por Paciente, Profissional e Especialidade, com Forma, Plano/serviço, Sessões, Unidades a cobrar e valores. É a tela de conferência antes de gerar a cobrança; a geração é feita pelo sintético.
 
-_Tela inicial do relatório analítico, antes de aplicar o filtro._
+![Tela inicial do relatório analítico.](10-analitico-inicial.png)
 
-![Mesma Agenda (Setembro/2026) do exemplo do sintético, agora aberta por Paciente + Profissional + Especialidade: o total geral (R$ 22,97) bate exatamente com o sintético.](11-analitico-resultado.png)
+_Tela inicial do relatório analítico._
 
-_Mesma Agenda (Setembro/2026) do exemplo do sintético, agora aberta por Paciente + Profissional + Especialidade: o total geral (R$ 22,97) bate exatamente com o sintético._
+![Outubro/2026: 32 sessões, 8 unidades a cobrar, R$ 290,00, o mesmo total do sintético.](11-analitico-resultado.png)
 
-Serve como tela de conferência/auditoria antes de gerar a cobrança em lote pelo relatório sintético: permite ver exatamente quais sessões, de qual profissional, estão compondo o valor total de cada paciente antes de confirmar a geração.
+_Outubro/2026: 32 sessões, 8 unidades a cobrar, R$ 290,00, o mesmo total do sintético._
 
 ## Proteção contra cobrança em duplicidade
 
-Rodar o relatório sintético mais de uma vez para o mesmo mês não gera cobrança duplicada: assim que uma Conta a Receber é gerada para um paciente naquela Agenda, o relatório passa a marcar esse paciente como "Conta a receber gerada" e esconde o checkbox de seleção dele — só volta a aparecer selecionável se essa conta for cancelada. Isso evita cobrar o mesmo paciente duas vezes pelas mesmas sessões.
+Depois que a conta é gerada para um paciente naquela Agenda, o relatório mostra "Conta a receber gerada" e esconde a seleção dele. Ele só volta a ser selecionável se a conta for cancelada.
 
-![Depois de gerado, o paciente já cobrado (ex.: "Paciente 0005") aparece com o aviso "Conta a receber gerada" no lugar do checkbox, impedindo nova seleção para aquele mesmo mês.](12-sintetico-com-cobrancas-ja-geradas.png)
+![Paciente já cobrado, sem a caixa de seleção.](12-sintetico-com-cobrancas-ja-geradas.png)
 
-_Depois de gerado, o paciente já cobrado (ex.: "Paciente 0005") aparece com o aviso "Conta a receber gerada" no lugar do checkbox, impedindo nova seleção para aquele mesmo mês._
-
-> ⚠️ Esta é uma das rotinas que geram Conta a Receber automaticamente: em vez de lançar manualmente uma conta para cada paciente todo mês, o sistema calcula e gera tudo de uma vez a partir dos atendimentos particulares realizados e da Tabela de Valores configurada — o Plano de Contas usado costuma ser algo como "Consulta Particular". Assim como no Pagamento de Profissionais, a conta nasce em aberto: a baixa/recebimento em si é um passo manual separado, feito quando o paciente realmente paga.
+_Paciente já cobrado, sem a caixa de seleção._

@@ -17,18 +17,7 @@ DATA = sys.argv[1] if len(sys.argv) > 1 else "lote"
 
 # (pasta da rotina, prefixo do arquivo de vídeo, título curto da miniatura, categoria)
 LOTE = [
-    ("Totem-de-Checkin", "video-totem-de-checkin", "Totem de Check-in", "AGENDA E ATENDIMENTO"),
-    ("Painel-de-Chegada", "video-painel-de-chegada", "Painel de Chegada (TV)", "AGENDA E ATENDIMENTO"),
-    ("Responsaveis-do-Paciente", "video-responsaveis-do-paciente", "Responsáveis do Paciente", "AGENDA E ATENDIMENTO"),
-    ("Revisao-Cadastral", "video-revisao-cadastral", "Revisão Cadastral", "AGENDA E ATENDIMENTO"),
-    ("Estorno-de-Baixas", "video-estorno-de-baixas", "Estorno de Baixas", "FINANCEIRO"),
-    ("Liquidacao-Financeira-Cheque-e-Cartao", "video-controle-de-cheques-liquidacao", "Cheques e Liquidação", "FINANCEIRO"),
-    ("Checkin", "video-checkin", "Checkin de Paciente (atualizado)", "ATENDIMENTO"),
-    ("Prontuario-Configuracao", "video-prontuario-configuracao", "Prontuário: Configuração (atualizado)", "PRONTUÁRIO"),
-    ("Prontuario-Uso", "video-prontuario-uso", "Prontuário: Uso (atualizado)", "PRONTUÁRIO"),
-    ("Contas-a-Receber", "video-contas-a-receber", "Contas a Receber (atualizado)", "FINANCEIRO"),
-    ("Dashboard-Financeiro-e-Fluxo-Caixa", "video-dashboard-financeiro-e-fluxo-caixa", "Dashboard Financeiro (atualizado)", "PAINÉIS"),
-    ("Dashboard-de-Agenda", "video-dashboard-agenda", "Dashboard de Agenda (atualizado)", "PAINÉIS"),
+    ("Cobranca-de-Paciente", "video-cobranca-de-paciente", "Cobrança de Paciente (atualizado)", "FINANCEIRO"),
 ]
 
 # 1) guarda o que já estava na pasta

@@ -1,207 +1,139 @@
 1
-00:00:00,400 --> 00:00:05,561
+00:00:00,400 --> 00:00:05,524
 Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês,
 
 2
-00:00:05,561 --> 00:00:10,857
-quanto cada paciente deve pagar, e gera a Conta a Receber de todos de uma vez.
+00:00:05,524 --> 00:00:07,681
+quanto cada paciente deve pagar.
 
 3
-00:00:10,857 --> 00:00:15,746
-Antes de usar, é preciso configurar uma Tabela de Valores para Cobrança,
+00:00:07,681 --> 00:00:12,400
+Os valores por sessão ficam em Tabelas Auxiliares, Tabela de Cobrança,
 
 4
-00:00:15,746 --> 00:00:17,580
-em Tabelas Auxiliares, Tab.
+00:00:12,400 --> 00:00:15,974
+por especialidade, por profissional ou por operadora.
 
 5
-00:00:17,580 --> 00:00:20,296
-Cobrança, com o valor por especialidade.
+00:00:15,974 --> 00:00:19,479
+O Valor Social fica salvo, mas não entra no cálculo.
 
 6
-00:00:21,396 --> 00:00:25,455
-A aba Profissional permite um valor específico por profissional,
+00:00:20,579 --> 00:00:26,061
+O botão de mais cria um valor específico para um tipo de marcação, como a Avaliação.
 
 7
-00:00:25,455 --> 00:00:29,070
-que tem prioridade sobre o valor padrão da especialidade.
+00:00:26,061 --> 00:00:28,933
+Os demais tipos continuam com o valor geral.
 
 8
-00:00:29,070 --> 00:00:32,621
-A aba Operadora guarda valores específicos por convênio.
+00:00:30,033 --> 00:00:33,021
+A especialidade define a forma de cálculo.
 
 9
-00:00:33,721 --> 00:00:38,433
-Atenção: o campo Valor Social, nas abas Especialidade e Operadora,
+00:00:33,021 --> 00:00:35,440
+Por sessão, cada sessão é cobrada.
 
 10
-00:00:38,433 --> 00:00:41,503
-fica salvo mas não é usado no cálculo hoje.
+00:00:35,440 --> 00:00:40,919
+Por paciente, o paciente é cobrado uma única vez no mês, pelo valor do plano.
 
 11
-00:00:41,503 --> 00:00:44,930
-O relatório sempre soma pelo campo Valor normal.
+00:00:42,019 --> 00:00:44,922
+Cada plano é um serviço, com o seu preço.
 
 12
-00:00:46,030 --> 00:00:49,252
-No relatório sintético, escolha a Agenda do mês,
+00:00:44,922 --> 00:00:47,612
+Marque as especialidades relacionadas.
 
 13
-00:00:49,252 --> 00:00:52,408
-marque os status de sessão e clique em Filtrar.
+00:00:47,612 --> 00:00:51,223
+Sem esse vínculo, o plano não aparece no relatório.
 
 14
-00:00:52,408 --> 00:00:55,764
-Só entram atendimentos particulares nesse cálculo.
+00:00:52,323 --> 00:00:55,764
+No relatório sintético, escolha a Agenda do mês,
 
 15
-00:00:56,864 --> 00:00:59,104
-O resultado mostra, por paciente,
+00:00:55,764 --> 00:00:58,630
+os status de sessão e clique em Filtrar.
 
 16
-00:00:59,104 --> 00:01:03,176
-quantas sessões entram no cálculo e o valor total a receber.
+00:00:58,630 --> 00:01:03,719
+A lista mostra, por paciente, as unidades a cobrar e o valor a receber.
 
 17
-00:01:04,276 --> 00:01:10,391
-Atenção ao filtro de Status: é ele que define quantas sessões são cobradas de cada paciente,
+00:01:04,819 --> 00:01:07,930
+A seta de detalhes abre as linhas do paciente.
 
 18
-00:01:10,391 --> 00:01:13,581
-com a mesma regra do Pagamento de Profissionais.
+00:01:07,930 --> 00:01:09,621
+Na cobrança por paciente,
 
 19
-00:01:13,581 --> 00:01:17,236
-Só entram as sessões que estão num dos status marcados.
+00:01:09,621 --> 00:01:13,883
+escolha o plano: a escolha fica gravada para os próximos meses.
 
 20
-00:01:17,236 --> 00:01:20,759
-A tela já abre com todos marcados, então, por padrão,
+00:01:13,883 --> 00:01:18,820
+O quadro de conferência mostra se o detalhe bate com a linha do paciente.
 
 21
-00:01:20,759 --> 00:01:23,484
-faltas e remarcações também são cobradas.
+00:01:19,920 --> 00:01:24,502
+O filtro de Status define o que é cobrado, e todos vêm marcados.
 
 22
-00:01:23,484 --> 00:01:28,735
-Desmarcações normalmente não entram, e sessões ainda sem marcação nunca entram.
+00:01:24,502 --> 00:01:28,584
+Atenção: as desmarcações, do paciente ou do profissional,
 
 23
-00:01:29,835 --> 00:01:33,481
-No exemplo de setembro, com todos os status marcados,
+00:01:28,584 --> 00:01:31,090
+agora são cobradas quando marcadas.
 
 24
-00:01:33,481 --> 00:01:37,265
-o Paciente zero zero zero cinco aparece com uma sessão,
+00:01:31,090 --> 00:01:35,457
+Se a clínica não cobra desmarcação, desmarque antes de gerar.
 
 25
-00:01:37,265 --> 00:01:39,810
-dois reais e cinquenta e um centavos.
+00:01:36,557 --> 00:01:41,882
+No exemplo de outubro, com todos os status, são duzentos e noventa reais.
 
 26
-00:01:39,810 --> 00:01:42,768
-Essa sessão é uma falta, e ela foi cobrada.
+00:01:41,882 --> 00:01:46,768
+Marcando apenas Presente, o total cai para duzentos e quinze reais.
 
 27
-00:01:42,768 --> 00:01:47,928
-O total fica em onze sessões e vinte e sete reais e trinta e nove centavos.
+00:01:47,868 --> 00:01:52,540
+Para cobrar, marque os pacientes e clique em Gerar Conta a Receber.
 
 28
-00:01:49,028 --> 00:01:52,330
-Marcando só Presente, esse paciente sai da lista,
+00:01:52,540 --> 00:01:56,724
+Informe o vencimento, o plano de contas e o centro de custo.
 
 29
-00:01:52,330 --> 00:01:57,722
-e o total cai para dez sessões e vinte e quatro reais e oitenta e sete centavos.
+00:01:56,724 --> 00:02:00,489
+Quem está com plano pendente não pode ser selecionado.
 
 30
-00:01:57,722 --> 00:01:59,946
-A diferença é exatamente a falta.
+00:02:01,589 --> 00:02:05,523
+As contas são geradas na hora, com o aviso de sucesso.
 
 31
-00:02:01,046 --> 00:02:05,824
-E marcando só as ausências, o relatório mostra apenas quem tem falta no mês,
+00:02:06,623 --> 00:02:09,907
+Em Contas a Receber, a conta aparece em aberto.
 
 32
-00:02:05,824 --> 00:02:08,842
-o que ajuda a conferir o que está sendo cobrado.
+00:02:09,907 --> 00:02:12,842
+A baixa é feita quando o pagamento entrar.
 
 33
-00:02:09,942 --> 00:02:13,605
-A conta a receber é gerada com o valor que está na tela,
+00:02:13,942 --> 00:02:18,883
+O relatório analítico detalha por paciente, profissional e especialidade,
 
 34
-00:02:13,605 --> 00:02:16,811
-calculado com os status marcados naquele momento.
+00:02:18,883 --> 00:02:21,387
+e serve para conferir antes de gerar.
 
 35
-00:02:16,811 --> 00:02:22,110
-Por isso, confira o filtro de Status antes de gerar, conforme a regra da clínica,
-
-36
-00:02:22,110 --> 00:02:25,316
-por exemplo, se faltas devem ou não ser cobradas.
-
-37
-00:02:26,416 --> 00:02:30,766
-Marque os pacientes desejados e clique em Gerar Conta a Receber.
-
-38
-00:02:30,766 --> 00:02:36,409
-Preencha Data de Vencimento, Plano de Contas e Centro de Custo, todos obrigatórios,
-
-39
-00:02:36,409 --> 00:02:38,108
-e confirme em Sim, Gerar.
-
-40
-00:02:39,208 --> 00:02:43,001
-A conta é gerada na hora, com o aviso de sucesso.
-
-41
-00:02:44,101 --> 00:02:46,170
-Conferindo em Contas a Receber,
-
-42
-00:02:46,170 --> 00:02:52,108
-a conta do paciente aparece lá com situação Aberto e saldo restante igual ao valor total.
-
-43
-00:02:52,108 --> 00:02:57,646
-Essa rotina só calcula e registra a cobrança; o recebimento em si é lançado depois,
-
-44
-00:02:57,646 --> 00:03:00,715
-manualmente, quando o paciente realmente paga.
-
-45
-00:03:01,815 --> 00:03:05,674
-Existe também o Relatório de Cobrança de Paciente analítico,
-
-46
-00:03:05,674 --> 00:03:10,691
-que mostra a mesma conta detalhada por paciente, profissional e especialidade,
-
-47
-00:03:10,691 --> 00:03:13,070
-sem o botão de gerar conta a receber.
-
-48
-00:03:13,070 --> 00:03:15,836
-Serve pra conferir, antes de gerar em lote,
-
-49
-00:03:15,836 --> 00:03:20,016
-exatamente quais sessões estão compondo o valor de cada paciente.
-
-50
-00:03:21,116 --> 00:03:29,716
-Rodar o relatório de novo não gera cobrança duplicada: o paciente que já teve conta gerada aparece marcado como Conta a receber gerada,
-
-51
-00:03:29,716 --> 00:03:32,009
-sem checkbox pra selecionar de novo,
-
-52
-00:03:32,009 --> 00:03:35,067
-evitando cobrar duas vezes pelas mesmas sessões.
+00:02:22,487 --> 00:02:30,163
+Rodar o relatório de novo não duplica a cobrança: quem já teve a conta gerada aparece marcado e não pode ser selecionado.

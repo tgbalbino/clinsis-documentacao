@@ -9,7 +9,7 @@ TÍTULO:
 ClinSis | WhatsApp - lembretes e confirmações (com legendas)
 
 DESCRIÇÃO:
-Envio manual e envio automático pela API oficial da Meta: requisitos, configuração, templates, consentimento e acompanhamento.
+Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento.
 
 O ClinSis avisa os pacientes de seus agendamentos por WhatsApp de duas formas: o envio manual, em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o envio automático pela API oficial da Meta (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte e o paciente confirma ou avisa que não poderá ir por um link. Este documento explica as duas formas, o que a clínica precisa ter na Meta, como configurar, como acompanhar e os erros mais comuns. Assista ao vídeo narrado desta rotina...
 
@@ -22,8 +22,8 @@ Neste vídeo:
 • 2. Envio automático pela Meta: o que a clínica precisa ter
 • Sobre o número comercial
 • Passo a passo resumido na Meta
+• Alternativa sem conta de desenvolvedor: App do Clinsis
 • 3. Configuração no ClinSis
-• Filtros: quando não enviar o lembrete
 
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
 https://tgbalbino.github.io/clinsis-documentacao/
@@ -38,7 +38,7 @@ TÍTULO:
 ClinSis | WhatsApp - lembretes e confirmações (sem legendas)
 
 DESCRIÇÃO:
-Envio manual e envio automático pela API oficial da Meta: requisitos, configuração, templates, consentimento e acompanhamento.
+Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento.
 
 O ClinSis avisa os pacientes de seus agendamentos por WhatsApp de duas formas: o envio manual, em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o envio automático pela API oficial da Meta (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte e o paciente confirma ou avisa que não poderá ir por um link. Este documento explica as duas formas, o que a clínica precisa ter na Meta, como configurar, como acompanhar e os erros mais comuns. Assista ao vídeo narrado desta rotina...
 
@@ -51,8 +51,8 @@ Neste vídeo:
 • 2. Envio automático pela Meta: o que a clínica precisa ter
 • Sobre o número comercial
 • Passo a passo resumido na Meta
+• Alternativa sem conta de desenvolvedor: App do Clinsis
 • 3. Configuração no ClinSis
-• Filtros: quando não enviar o lembrete
 
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
 https://tgbalbino.github.io/clinsis-documentacao/

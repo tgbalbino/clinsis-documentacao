@@ -1,283 +1,475 @@
 1
-00:00:00,400 --> 00:00:05,883
-O ClinSis avisa os pacientes dos seus agendamentos por WhatsApp de duas formas.
+00:00:00,400 --> 00:00:04,384
+O ClinSis avisa os pacientes por WhatsApp de várias formas.
 
 2
-00:00:05,883 --> 00:00:06,993
+00:00:04,384 --> 00:00:05,464
 No envio manual,
 
 3
-00:00:06,993 --> 00:00:11,921
+00:00:05,464 --> 00:00:10,258
 a recepção abre o WhatsApp com a mensagem pronta e envia com um clique.
 
 4
-00:00:11,921 --> 00:00:13,309
+00:00:10,258 --> 00:00:11,608
 No envio automático,
 
 5
-00:00:13,309 --> 00:00:18,792
-o sistema usa a API oficial da Meta e envia sozinho o lembrete do dia seguinte.
+00:00:11,608 --> 00:00:16,672
+o sistema usa a API oficial da Meta para enviar o lembrete do dia seguinte,
 
 6
-00:00:18,792 --> 00:00:24,552
-Tudo fica em Tabelas Aux, WhatsApp e WhatsApp Meta, e só o administrador configura.
+00:00:16,672 --> 00:00:21,871
+uma mensagem para quem faltou e, se a clínica quiser, campanhas de marketing.
 
 7
-00:00:25,652 --> 00:00:28,321
-No envio manual, abra Enviar lembretes,
+00:00:21,871 --> 00:00:25,720
+A configuração fica em Tabelas Auxiliares, WhatsApp Meta,
 
 8
-00:00:28,321 --> 00:00:32,631
-escolha a data e veja os pacientes agendados com seus horários.
+00:00:25,720 --> 00:00:27,611
+e só o administrador acessa.
 
 9
-00:00:32,631 --> 00:00:36,531
-Clique em Enviar e o WhatsApp abre com a mensagem pronta.
+00:00:28,711 --> 00:00:31,354
+No envio manual, abra Enviar lembretes,
 
 10
-00:00:36,531 --> 00:00:41,047
-O envio é feito por você, e só é liberado para hoje e para amanhã.
+00:00:31,354 --> 00:00:35,624
+escolha a data e veja os pacientes agendados com seus horários.
 
 11
-00:00:41,047 --> 00:00:44,536
-Nas outras datas a tela serve apenas para consulta.
+00:00:35,624 --> 00:00:39,487
+Clique em Enviar e o WhatsApp abre com a mensagem pronta.
 
 12
-00:00:44,536 --> 00:00:48,025
-O texto da mensagem é definido em Definir mensagem.
+00:00:39,487 --> 00:00:43,893
+O envio é feito por você e só é liberado para hoje e para amanhã.
 
 13
-00:00:49,125 --> 00:00:50,670
-Para o envio automático,
+00:00:43,893 --> 00:00:47,350
+O texto da mensagem é definido em Definir mensagem.
 
 14
-00:00:50,670 --> 00:00:55,691
-a clínica precisa ter estrutura na Meta: uma conta e um portfólio empresarial,
+00:00:48,450 --> 00:00:50,031
+Para o envio automático,
 
 15
-00:00:55,691 --> 00:01:00,133
-um aplicativo com o produto WhatsApp, uma conta do WhatsApp Business,
+00:00:50,031 --> 00:00:53,983
+a clínica precisa de uma conta do WhatsApp Business na Meta,
 
 16
-00:01:00,133 --> 00:01:03,738
-um número de telefone comercial, uma forma de pagamento,
+00:00:53,983 --> 00:00:58,397
+com um número comercial, forma de pagamento e um template aprovado.
 
 17
-00:01:03,738 --> 00:01:06,442
-um token de acesso e um template aprovado.
+00:00:58,397 --> 00:01:02,811
+Na aba Configuração, o campo App da Meta define como ligar a conta.
 
 18
-00:01:06,442 --> 00:01:10,883
-Guarde o identificador da conta, o identificador do número e o token,
+00:01:02,811 --> 00:01:05,644
+Com App próprio da clínica, que é o padrão,
 
 19
-00:01:10,883 --> 00:01:13,007
-pois serão informados no ClinSis.
+00:01:05,644 --> 00:01:09,662
+a clínica cria o aplicativo na Meta e informa o segredo dele.
 
 20
-00:01:14,107 --> 00:01:18,243
-O número deve pertencer à clínica, com código do país e DDD,
+00:01:09,662 --> 00:01:10,914
+Com App do Clinsis,
 
 21
-00:01:18,243 --> 00:01:22,516
-e precisar receber o código de verificação por SMS ou ligação.
+00:01:10,914 --> 00:01:17,765
+não é preciso criar conta de desenvolvedor: basta atribuir a conta do WhatsApp ao Clinsis como parceiro,
 
 22
-00:01:22,516 --> 00:01:26,238
-Ele não pode estar ativo no aplicativo WhatsApp comum.
+00:01:17,765 --> 00:01:22,377
+com controle total, e informar o identificador da conta e o do número.
 
 23
-00:01:26,238 --> 00:01:31,959
-O token permanente é criado por um usuário do sistema nas configurações do negócio.
+00:01:23,477 --> 00:01:26,902
+No alto, um quadro mostra o que falta para ativar.
 
 24
-00:01:31,959 --> 00:01:33,545
-As telas da Meta mudam,
-
-25
-00:01:33,545 --> 00:01:37,956
-então siga a documentação oficial deles quando houver diferença.
-
-26
-00:01:39,056 --> 00:01:43,336
-No ClinSis, em Tabelas Aux, WhatsApp Meta, aba Configuração,
-
-27
-00:01:43,336 --> 00:01:46,262
-um quadro mostra o que falta para ativar.
-
-28
-00:01:46,262 --> 00:01:51,042
+00:01:26,902 --> 00:01:31,491
 Informe a conta da Meta e o token, ligue o lembrete de agendamento,
 
-29
-00:01:51,042 --> 00:01:54,038
+25
+00:01:31,491 --> 00:01:34,368
 escolha o horário de geração e o template.
 
-30
-00:01:54,038 --> 00:01:57,891
-Depois clique em Testar conexão e Salvar configuração.
+26
+00:01:34,368 --> 00:01:38,341
+Use Testar conexão, Verificar conexão e Inscrever webhook,
 
-31
-00:01:58,991 --> 00:02:04,682
+27
+00:01:38,341 --> 00:01:40,327
+e depois Salvar configuração.
+
+28
+00:01:40,327 --> 00:01:45,465
+Se o identificador da conta já estiver em uso por outra empresa no ClinSis,
+
+29
+00:01:45,465 --> 00:01:49,712
+o sistema avisa e pergunta se você quer continuar ou cancelar.
+
+30
+00:01:50,812 --> 00:01:56,502
 O botão Ver texto mostra como o paciente recebe a mensagem, com o nome, a clínica,
 
-32
-00:02:04,682 --> 00:02:08,429
+31
+00:01:56,502 --> 00:02:00,250
 a data, os horários e o botão Confirmar meus horários.
 
-33
-00:02:08,429 --> 00:02:14,259
+32
+00:02:00,250 --> 00:02:06,079
 O texto aprovado pela Meta não pode ser alterado; para mudar, crie um novo template.
 
-34
-00:02:15,359 --> 00:02:17,310
+33
+00:02:07,179 --> 00:02:09,178
 Em Não enviar lembrete quando,
 
-35
-00:02:17,310 --> 00:02:21,147
+34
+00:02:09,178 --> 00:02:13,110
 marque os valores dos agendamentos que devem ser ignorados,
 
-36
-00:02:21,147 --> 00:02:25,700
+35
+00:02:13,110 --> 00:02:17,774
 como atendimento particular, plano, especialidade ou tipo de marcação.
 
+36
+00:02:17,774 --> 00:02:18,774
+Antes de ligar,
+
 37
-00:02:26,800 --> 00:02:29,829
-Antes de ligar, use Simular próximos envios.
+00:02:18,774 --> 00:02:25,837
+use Simular próximos envios: ele mostra quem receberia o lembrete e avisa quantos pacientes não receberão.
 
 38
-00:02:29,829 --> 00:02:36,850
-Ele mostra quem receberia o lembrete e avisa quantos pacientes não receberão por falta de autorização.
-
-39
-00:02:36,850 --> 00:02:38,708
+00:02:25,837 --> 00:02:27,636
 A simulação não envia nada.
 
-40
-00:02:39,808 --> 00:02:42,797
+39
+00:02:28,736 --> 00:02:31,674
 Na aba Templates ficam os modelos da conta.
 
-41
-00:02:42,797 --> 00:02:46,134
+40
+00:02:31,674 --> 00:02:34,953
 Sincronize para trazer da Meta a situação atual.
 
-42
-00:02:46,134 --> 00:02:51,208
+41
+00:02:34,953 --> 00:02:39,940
 Só template aprovado envia, e o lembrete deve ser da categoria Utilidade.
 
+42
+00:02:39,940 --> 00:02:45,474
+Na coluna Usar na rotina, vincule o template aprovado ao lembrete de agendamento,
+
 43
-00:02:51,208 --> 00:02:55,657
-Vincule o template aprovado à rotina de lembrete de agendamento.
+00:02:45,474 --> 00:02:50,735
+à mensagem após ausência, ao link de assinatura de documento ou ao marketing.
 
 44
-00:02:56,757 --> 00:02:59,480
-O sistema só envia para quem autorizou.
+00:02:51,835 --> 00:02:55,292
+Para criar um template, clique em Novo template.
 
 45
-00:02:59,480 --> 00:03:04,857
-No cadastro do paciente, em Dados principais, no campo Celular para WhatsApp,
+00:02:55,292 --> 00:03:00,549
+Há modelos prontos, como lembrete com confirmação, contato após ausência,
 
 46
-00:03:04,857 --> 00:03:07,719
-informe o celular e marque a autorização.
+00:03:00,549 --> 00:03:04,870
+link de assinatura e marketing simples: escolha um e ajuste.
 
 47
-00:03:07,719 --> 00:03:11,560
-Sem ela, aparece Autorização pendente e nada é enviado.
+00:03:04,870 --> 00:03:09,407
+Informe nome, idioma, categoria, a rotina do sistema e o texto,
 
 48
-00:03:11,560 --> 00:03:15,959
-Registre a autorização somente com o consentimento do paciente.
+00:03:09,407 --> 00:03:11,135
+com variáveis numeradas.
 
 49
-00:03:17,059 --> 00:03:18,462
-Na lista de pacientes,
+00:03:11,135 --> 00:03:14,304
+Salvar rascunho guarda para terminar depois,
 
 50
-00:03:18,462 --> 00:03:23,948
-a coluna do WhatsApp mostra com um visto quem autorizou e com um X quem não autorizou.
+00:03:14,304 --> 00:03:18,769
+e Enviar para aprovação manda o modelo para a análise da Meta.
 
 51
-00:03:23,948 --> 00:03:27,010
-Há também um filtro para separar os dois grupos.
+00:03:19,869 --> 00:03:23,582
+O botão Excluir remove o template na Meta e no sistema.
 
 52
-00:03:28,110 --> 00:03:32,706
-O paciente recebe um botão que abre uma página de confirmação.
+00:03:23,582 --> 00:03:28,646
+Antes, a janela mostra o que será afetado: se uma rotina usa esse template,
 
 53
-00:03:32,706 --> 00:03:37,599
-Nela ele marca, em cada horário, Vou comparecer ou Não poderei ir.
+00:03:28,646 --> 00:03:32,764
+ela é desvinculada e deixa de enviar até você escolher outro.
 
 54
-00:03:37,599 --> 00:03:39,749
-O link expira em poucos dias.
+00:03:32,764 --> 00:03:38,436
+Depois de excluído, a Meta pode impedir criar outro com o mesmo nome por um período.
 
 55
-00:03:39,749 --> 00:03:43,974
-Para acompanhar, veja Disparos, com o resumo de cada dia.
+00:03:38,436 --> 00:03:40,191
+Como não dá para desfazer,
 
 56
-00:03:45,074 --> 00:03:50,593
-Na Agenda, o botão Respostas WhatsApp abre as respostas dos pacientes de ontem,
+00:03:40,191 --> 00:03:44,512
+é preciso marcar a confirmação antes de excluir definitivamente.
 
 57
-00:03:50,593 --> 00:03:54,434
-hoje e amanhã, com confirmados, não vão e sem resposta.
+00:03:45,612 --> 00:03:48,582
+O consentimento mudou: agora é por exclusão.
 
 58
-00:03:54,434 --> 00:04:00,022
-Se uma mensagem falhar, a linha mostra o motivo em português e o botão Reenviar.
+00:03:48,582 --> 00:03:52,835
+O paciente é considerado autorizado até pedir para não receber.
 
 59
-00:04:00,022 --> 00:04:03,026
-Também há Reenviar falhas, para o dia todo.
+00:03:52,835 --> 00:03:55,062
+No cadastro, em Dados principais,
 
 60
-00:04:03,026 --> 00:04:06,728
-O reenvio vale para hoje e amanhã, gera um link novo,
+00:03:55,062 --> 00:04:00,799
+marque Não autorizo receber lembretes e confirmações por WhatsApp quando ele recusar,
 
 61
-00:04:06,728 --> 00:04:10,221
-e cada mensagem pode ser reenviada até três vezes.
+00:04:00,799 --> 00:04:03,162
+e o selo ao lado mostra a situação.
 
 62
-00:04:11,321 --> 00:04:17,417
-Em Mensagens, cada envio mostra o status: pendente, enviada, entregue,
+00:04:03,162 --> 00:04:07,887
+O envio usa o Celular 1 do cadastro, que precisa ser um número válido.
 
 63
-00:04:17,417 --> 00:04:20,377
-lida ou falha, e o motivo do erro.
+00:04:07,887 --> 00:04:10,654
+Se houver pacientes com celular inválido,
 
 64
-00:04:20,377 --> 00:04:25,602
-O erro 131042 indica problema de pagamento na conta da Meta.
+00:04:10,654 --> 00:04:14,366
+os administradores são avisados pelo sino e por e-mail.
 
 65
-00:04:25,602 --> 00:04:31,263
-O erro 131058 acontece ao usar o template de exemplo hello world.
+00:04:15,466 --> 00:04:16,923
+Na lista de pacientes,
 
 66
-00:04:31,263 --> 00:04:34,224
-Corrija na Meta e tente novamente.
+00:04:16,923 --> 00:04:21,226
+a coluna do WhatsApp mostra quem está autorizado e quem não está.
 
 67
-00:04:35,324 --> 00:04:36,580
-Como boas práticas,
+00:04:21,226 --> 00:04:24,403
+Há também um filtro para separar os dois grupos.
 
 68
-00:04:36,580 --> 00:04:41,074
-faça uma homologação com poucos pacientes antes de ligar para todos,
+00:04:25,503 --> 00:04:30,429
+O paciente recebe um botão que abre uma página de confirmação, onde marca,
 
 69
-00:04:41,074 --> 00:04:42,990
-guarde o token com segurança,
+00:04:30,429 --> 00:04:33,757
+em cada horário, Vou comparecer ou Não poderei ir.
 
 70
-00:04:42,990 --> 00:04:47,286
-monitore os disparos e respeite sempre a autorização do paciente.
+00:04:33,757 --> 00:04:38,417
+Para acompanhar, veja a aba Disparos, que reúne os envios automáticos,
 
 71
-00:04:47,286 --> 00:04:50,723
+00:04:38,417 --> 00:04:43,409
+as campanhas de marketing e os agendamentos futuros, com filtro de período.
+
+72
+00:04:43,409 --> 00:04:45,939
+Ao abrir uma linha, você vê o detalhe.
+
+73
+00:04:45,939 --> 00:04:51,331
+Em um disparo agendado, é possível alterar a data e a hora até dez minutos antes,
+
+74
+00:04:51,331 --> 00:04:54,592
+ou excluir o agendamento até cinco minutos antes.
+
+75
+00:04:55,692 --> 00:04:59,800
+Na Agenda, uma faixa chamada Respostas, logo acima da lista,
+
+76
+00:04:59,800 --> 00:05:04,045
+resume os lembretes de hoje e de amanhã, com o botão Detalhes.
+
+77
+00:05:04,045 --> 00:05:07,674
+A mesma informação aparece na agenda do profissional.
+
+78
+00:05:08,774 --> 00:05:13,566
+Ao abrir, você vê as respostas dos pacientes de ontem, hoje e amanhã,
+
+79
+00:05:13,566 --> 00:05:19,330
+com confirmados, não vão e sem resposta, e a resposta de cada paciente por horário.
+
+80
+00:05:19,330 --> 00:05:24,885
+Se uma mensagem falhar, a linha mostra o motivo em português e o botão Reenviar.
+
+81
+00:05:24,885 --> 00:05:28,566
+O reenvio vale para hoje e amanhã, gera um link novo,
+
+82
+00:05:28,566 --> 00:05:32,038
+e cada mensagem pode ser reenviada até três vezes.
+
+83
+00:05:33,138 --> 00:05:39,088
+Em Mensagens, cada envio mostra o status: pendente, enviada, entregue,
+
+84
+00:05:39,088 --> 00:05:41,979
+lida ou falha, e o motivo do erro.
+
+85
+00:05:41,979 --> 00:05:47,079
+O erro 131042 indica problema de pagamento na conta da Meta,
+
+86
+00:05:47,079 --> 00:05:52,349
+e o 131058 acontece ao usar o template de exemplo hello world.
+
+87
+00:05:52,349 --> 00:05:55,240
+Corrija na Meta e tente novamente.
+
+88
+00:05:56,340 --> 00:05:59,534
+A aba Marketing envia uma campanha, agendada,
+
+89
+00:05:59,534 --> 00:06:02,941
+para contatos que autorizaram receber marketing.
+
+90
+00:06:02,941 --> 00:06:07,270
+Na primeira etapa, baixe o modelo de planilha, preencha nome,
+
+91
+00:06:07,270 --> 00:06:09,968
+WhatsApp e opt-in e importe o arquivo.
+
+92
+00:06:09,968 --> 00:06:15,078
+O sistema mostra quantos contatos são elegíveis e quais ficaram de fora,
+
+93
+00:06:15,078 --> 00:06:18,840
+com o motivo: sem opt-in registrado, sem autorização,
+
+94
+00:06:18,840 --> 00:06:21,467
+número duplicado ou celular inválido.
+
+95
+00:06:21,467 --> 00:06:24,022
+Quem responde sair deixa de receber.
+
+96
+00:06:25,122 --> 00:06:26,253
+Na segunda etapa,
+
+97
+00:06:26,253 --> 00:06:30,979
+informe o nome da campanha e escolha um template de marketing aprovado.
+
+98
+00:06:30,979 --> 00:06:35,838
+Se o template tem imagem no cabeçalho, a mídia da campanha é obrigatória,
+
+99
+00:06:35,838 --> 00:06:38,767
+e se tem botão com link, informe o endereço.
+
+100
+00:06:38,767 --> 00:06:43,958
+Escolha a data e a hora, com pelo menos vinte e cinco minutos de antecedência.
+
+101
+00:06:43,958 --> 00:06:48,884
+Na terceira etapa, o resumo mostra as mensagens previstas e os bloqueados,
+
+102
+00:06:48,884 --> 00:06:52,412
+e só os contatos elegíveis entram na fila ao agendar.
+
+103
+00:06:53,512 --> 00:06:57,509
+A aba Ausentes envia uma mensagem de contato a quem faltou.
+
+104
+00:06:57,509 --> 00:07:06,519
+Entram só os pacientes com a sessão marcada como Ausente na data escolhida; ausência justificada e sessão sem marcação ficam de fora.
+
+105
+00:07:06,519 --> 00:07:10,245
+No envio manual, escolha a data, filtre por particular,
+
+106
+00:07:10,245 --> 00:07:13,158
+plano e método e clique em Buscar ausentes.
+
+107
+00:07:13,158 --> 00:07:17,358
+Marque os pacientes elegíveis e clique em Enviar selecionados.
+
+108
+00:07:17,358 --> 00:07:20,000
+Antes, vincule um template de ausência.
+
+109
+00:07:21,100 --> 00:07:25,170
+No envio automático, ative a programação, escolha o horário,
+
+110
+00:07:25,170 --> 00:07:29,646
+se envia no mesmo dia ou no dia seguinte, o template e os filtros.
+
+111
+00:07:29,646 --> 00:07:33,715
+A rotina envia uma mensagem por paciente e data de ausência.
+
+112
+00:07:33,715 --> 00:07:37,717
+Use Simular para conferir e Salvar programação para gravar.
+
+113
+00:07:37,717 --> 00:07:42,058
+A programação pode ficar desativada para usar só o envio manual.
+
+114
+00:07:43,158 --> 00:07:44,419
+Como boas práticas,
+
+115
+00:07:44,419 --> 00:07:48,931
+faça uma homologação com poucos pacientes antes de ligar para todos,
+
+116
+00:07:48,931 --> 00:07:50,855
+guarde o token com segurança,
+
+117
+00:07:50,855 --> 00:07:55,169
+monitore os disparos e respeite sempre a autorização do paciente.
+
+118
+00:07:55,169 --> 00:07:57,093
+Use marketing com parcimônia.
+
+119
+00:07:57,093 --> 00:08:00,544
 O envio manual continua disponível como alternativa.

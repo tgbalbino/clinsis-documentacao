@@ -1,0 +1,32 @@
+{
+  "config": "Configuração D4Sign Integração Ativa Conexão Não homologada Ativação Pendente Configuração Status Auditoria Integração ativa Integração ativa Ambiente Sandbox Produção Credenciais da conta Token API · salvo Crypt Key · salva Remover Crypt Key salva Cofre de documentos UUID do cofre Cofre da D4Sign para onde os documentos são enviados. UUID da pasta (opcional) Pasta dentro do cofre, se a conta organiza os documentos em pastas. Webhook URL do webhook Endereço público (HTTPS) do Clinsis que recebe os avisos da D4Sign. Deve terminar em /api/integracaod4sign/webhook. Segredo HMAC · salvo Use exatamente a Secret Key MAC da conta D4Sign. Salvar configuração",
+  "abaStatus": "Configuração D4Sign Integração Ativa Conexão Não homologada Ativação Pendente Configuração Status Auditoria Conexão Testar conexão Configuração não homologada Última validação: 17/10/2026 01:03 Prontidão para ativação Verificar Configuração Pendente Armazenamento Disponível Fallback local Retenção da auditoria Disponível Limpeza ativa Ainda não executada Ativação Pendente Proxy externo não informado Monitoramento automático Atualizar Situação Desativado Intervalo 15 min Processados 0 / 0 Falhas ",
+  "abaAuditoria": "Configuração D4Sign Integração Ativa Conexão Não homologada Ativação Pendente Configuração Status Auditoria Chamadas do webhook associadas aos documentos desta clínica. UUID ou Request ID Data inicial Data final Status HTTP Todos 200 - Processado 400 - Payload inválido 401 - HMAC inválido 404 - Não encontrado 429 - Limite excedido 500 - Erro interno Quantidade 25 50 100 200 Buscar Recebimento Status Evento Documento IP Requisição Resultado Motivo 30/09/2026 15:08:13 200 99 (identificador oculto)",
+  "lista": "Nº Contrato Paciente Emissão Vencimento Valor Ativo Plano Responsável Assinado Atualização ",
+  "botoes10": [
+    "Assinar pela D4Sign",
+    "Não assinar",
+    "Dados do Contrato",
+    "Acertos / Pagamentos",
+    "Histórico da assinatura",
+    "Impressão do Contrato",
+    "Compartilhar assinatura",
+    "Fechar Contrato",
+    "Fechar"
+  ],
+  "texto10": "Contrato Nº 10 Aguardando assinaturas Próxima consulta automática em 9:57 (intervalo de 10 minutos). Assinatura eletrônica (D4Sign) Assinar pela D4Sign Não assinar Padrão da clínica. Para não assinar é preciso liberação de um administrador. Dados do Contrato Acertos / Pagamentos Histórico da assinatura Paciente E-mail do paciente Celular do paciente Dt Emissão * Dt Vencimento Pessoa Responsável Plano de Saúde (Operadora) Não é um plano de saúde PROPRIO SulAmerica Observação Serviços Serviço Qtd Valor Sessão Valor Total Jiu Semestral 1 R$ 135,00 R$ 135,00 Total Serviços: R$ 135,00 Total Acertos: R$ 135,00 Falta Acertar: R$ 0,00 A assinatura eletrônica do contrato é obrigatória antes do fecham",
+  "compartilhar": "Contrato Nº 10 Aguardando assinaturas Próxima consulta automática em 9:55 (intervalo de 10 minutos). Assinatura eletrônica (D4Sign) Assinar pela D4Sign Não assinar Padrão da clínica. Para não assinar é preciso liberação de um administrador. Dados do Contrato Acertos / Pagamentos Histórico da assinat",
+  "botoes8": [
+    "Assinar pela D4Sign",
+    "Não assinar",
+    "Dados do Contrato",
+    "Acertos / Pagamentos",
+    "Histórico da assinatura",
+    "Impressão do Contrato",
+    "PDF assinado",
+    "Renovar",
+    "Não vai renovar",
+    "Fechar"
+  ],
+  "historico": "Contrato Nº 8 Assinatura finalizada Contrato fechado em 30/09/2026 Assinatura eletrônica (D4Sign) Assinar pela D4Sign Não assinar Dados do Contrato Acertos / Pagamentos Histórico da assinatura Data Evento Detalhe Situação 21/09/2026 15:53 SYNC_4 Finalizado Processado Impressão do Contrato PDF assinado Renovar Não vai renovar Fechar"
+}

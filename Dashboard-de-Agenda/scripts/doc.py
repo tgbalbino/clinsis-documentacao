@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "3.4"
-DATA = "18/10/2026"
+VERSAO = "4.0"
+DATA = "10/12/2026"
 TITULO = "Dashboard de Agenda"
 SUBTITULO = "O que significa cada informação e como conferir cada uma no sistema"
 VIDEO_NOME = "https://youtu.be/UqmqBCSoWXo"
@@ -21,17 +21,32 @@ INTRO = ('O <b>Dashboard de Agenda</b> reúne, num só lugar, números sobre os 
          'Este manual explica <b>o que cada card, gráfico e tabela representa</b>, <b>como o número é '
          'calculado</b> e, principalmente, <b>como conferir cada valor dentro do sistema</b> — com um '
          'exemplo real passo a passo (Setembro/2026).')
+NOTA_DADOS = None
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
           'homologação, clínica de testes "Homologação" (Clínica 1), usuário administrador de teste. '
           'Nenhum dado de produção foi acessado.')
 
 blocks = [
-    ('h2', 'Onde encontrar e o filtro de período'),
-    ('p', 'Acesso em <b>Agenda → Dashboard Agenda</b> (perfil administrador). Os filtros são '
-          '<b>Período - Início</b> e <b>Período - Fim</b>; ao abrir, vêm com o <b>mês corrente</b>, e o '
-          'botão de borracha volta a esse padrão. O filtro de Profissional existe no sistema, mas não '
-          'aparece na tela: o Dashboard sempre mostra todos os profissionais juntos.'),
-    ('img', '40-dashboard-setembro-cards.png', 'Dashboard filtrado para Setembro/2026 (01/09 a 30/09) — os números deste exemplo serão conferidos abaixo.'),
+    ('h2', 'Onde encontrar e os filtros: competência e método'),
+    ('p', 'Acesso em <b>Agenda → Dashboard Agenda</b> (perfil administrador). O Dashboard trabalha por <b>competência mensal</b>: escolha o <b>Mês</b> e o <b>Ano</b> e, se quiser, o <b>Método</b> '
+          '(todos os métodos ou um específico, como JEDI ou Padrão), e clique em <b>Buscar</b>. O mês inteiro é sempre considerado, o que evita números de um intervalo incompleto. '
+          'O botão de borracha volta ao mês corrente. O filtro de Profissional existe no sistema, mas não aparece na tela: o Dashboard mostra todos os profissionais juntos.'),
+    ('tabelagen', ['Botão ou opção', 'Para que serve'],
+     [['Buscar', 'Calcula o Dashboard para a competência e o método escolhidos.'],
+      ['Ver sessões', 'Abre a lista das sessões registradas da competência (com Inclusão e Antecedência), com o botão <b>Exportar</b>.'],
+      ['Relatório', 'Abre o relatório de Agenda da competência, já com o método escolhido. Só fica disponível para um mês completo com uma única agenda.'],
+      ['Borracha', 'Volta ao mês corrente e a todos os métodos.'],
+      ['Exibir indicadores resumidos', 'Liga ou desliga os cartões do topo (entradas, saídas e taxas). A escolha fica guardada para o usuário.']],
+     [4.5, 13]),
+    ('img', 'N01-topo.png', 'Dashboard filtrado para a competência Setembro/2026: filtros, entradas e saídas de pacientes e cards de sessões e taxas.'),
+    ('aviso', 'Os números dos prints desta versão vêm do banco de demonstração em dezembro/2026 (competência Setembro/2026, em que o fechamento do mês marcou muitas sessões em branco como Ausente). '
+              'Os exemplos passo a passo mais abaixo foram conferidos em 30/09/2026 e podem trazer números diferentes dos prints novos; o raciocínio de conferência é o mesmo.'),
+
+    ('h2', 'Entradas e saídas de pacientes'),
+    ('p', 'No alto, dois cartões comparam o mês com o anterior: <b>Entradas de pacientes</b> (registros de entrada de pacientes, pela <b>data da entrada</b> no mês) e '
+          '<b>Saídas de pacientes</b> (registros de saída, pela <b>data da saída</b>), com a variação em relação ao <b>mês anterior</b>. Clique no cartão para ver a <b>evolução dos últimos 6 meses</b>, com gráfico e tabela '
+          '(registros, pacientes e variação).'),
+    ('img', 'N13-entradas-pacientes.png', 'Evolução das entradas de pacientes nos últimos 6 meses: gráfico e tabela com a variação mês a mês.'),
 
     ('h2', 'Atenção: o que o Dashboard conta como "sessão"'),
     ('aviso', '<b>O Dashboard só enxerga sessões que já têm uma data registrada.</b> O sistema só grava '
@@ -117,7 +132,7 @@ blocks = [
          ['Pacientes Novos', 'Pacientes cuja <b>primeira sessão registrada de toda a história</b> cai dentro do período.', 'Relatórios → Histórico do Paciente (aba Agenda). A lista vem do mais recente para o mais antigo: vá até a <b>última página</b> para ver a primeira sessão.'],
          ['Pacientes Recorrentes', 'Pacientes do período que já tinham sessão registrada <b>antes</b> do início do período.', 'Mesma consulta acima (primeira sessão anterior ao início do período).'],
          ['Dias de Antecedência (média)', 'Média de dias entre a data de inclusão do agendamento e a data da sessão (veja a seção própria acima).', 'O card não abre lista, mas as listas dos cards de sessões e do botão <b>Ver sessões</b> trazem as colunas <b>Inclusão</b> e <b>Antecedência (dias)</b>: some a coluna e divida pelo número de linhas.'],
-         ['Taxa de Ocupação', 'Total de Sessões ÷ Capacidade Total × 100 (o card mostra "7 de 99"). Capacidade = horários configurados para os profissionais no período, descontados os feriados.', 'Agenda → <b>Horários</b> (escolha o profissional) lista os horários semanais/avulsos configurados. A capacidade é a soma desses horários ao longo dos dias do período. Não há tela que já traga o total.'],
+         ['Ocupação de Horários (antes "Taxa de Ocupação")', 'Horários com paciente ÷ horários disponíveis × 100 (o card mostra, por exemplo, "81 de 108"). Quando há mais de um paciente no mesmo horário e profissional (terapia de grupo), o horário conta uma vez. Capacidade = horários configurados para os profissionais, descontados os feriados. Clique no card para ver a <b>evolução da ocupação dos últimos 6 meses</b>.', 'Agenda → <b>Horários</b> (escolha o profissional) lista os horários semanais/avulsos configurados. A capacidade é a soma desses horários ao longo dos dias do período. Não há tela que já traga o total.'],
      ], [3.0, 7.2, 7.3]),
     ('img', '42-prof-horarios.png', 'Agenda → Horários (Profissional 01, Setembro/2026): em Horários cadastrados, cada dia da semana mostra os horários do profissional; a capacidade do card soma esses horários pelos dias do período.'),
     ('aviso', '<b>Taxa de Ocupação</b>: como só as sessões registradas entram no numerador, a taxa fica '
@@ -250,6 +265,17 @@ blocks = [
     ('img', 'E02-evolucao-especialidade.png', 'Mesma evolução agrupada por Especialidade: uma linha por grupo.'),
     ('img', 'E03-evolucao-semanal.png', 'Periodicidade Semanal: uma coluna por semana, útil para acompanhar a rotina de perto.'),
     ('aviso', 'Períodos sem sessões com desfecho aparecem com um traço (-). Isso não significa 0% de presença: significa que não houve dado para calcular.'),
+
+    ('h2', 'Evolução da ocupação de horários'),
+    ('p', 'Ao clicar no card <b>Ocupação de Horários</b>, abre a janela <b>Evolução da ocupação de horários — últimos 6 meses</b>, com o gráfico da ocupação e uma tabela por mês: <b>horários ocupados</b>, '
+          '<b>disponíveis</b>, <b>ocupação</b> e a variação em pontos percentuais (e, entre parênteses, a variação relativa) em relação ao <b>mês anterior</b> e ao <b>primeiro mês</b> da série. '
+          'Serve para ver se a agenda está enchendo ou esvaziando. Meses sem agenda aparecem com 0 horários.'),
+    ('img', 'N05b-ocupacao-historico.png', 'Evolução da ocupação de horários: gráfico e tabela com a variação em pontos percentuais.'),
+
+    ('h2', 'Apurar operadoras (faturamento por convênio)'),
+    ('p', 'No quadro <b>Faturamento por Convênio</b> (por data de recebimento, não por data da sessão), o botão <b>Apurar operadoras</b> abre a apuração do faturamento por operadora da competência. '
+          'O quadro mostra, por operadora, o <b>valor faturado</b> e o <b>valor recebido</b> das guias recebidas no período; sem recebimento de guia, aparece "Nenhum recebimento de guia no período".'),
+    ('img', 'N10-faturamento.png', 'Tabelas do final da tela e o quadro Faturamento por Convênio, com o botão Apurar operadoras.'),
 
     ('h2', 'Quadro resumo: onde conferir cada informação'),
     ('tabelagen', ['Informação do Dashboard', 'Onde conferir', 'Observação'],

@@ -1,0 +1,19 @@
+{
+ "menuStatus": [
+  "✔ Todos",
+  "✖ Limpar",
+  "PAC. DESMARCOU",
+  "PRO. DESMARCOU",
+  "PRESENTE",
+  "AUSENTE",
+  "AUSENTE - JUSTIFICATIVA",
+  "REMARCAÇÃO"
+ ],
+ "marcadosPadrao": 6,
+ "todos": "Detalhes Paciente Sessões ValorReceber \n\n ** ACOLHIMENTO ** 1 R$ 25,00 \n\n Ana Luísa da Silva 3 R$ 75,00 \n\n Bob Singer 1 R$ 25,00 \n\n Daniel Silva da Conceicao Pessanha 1 R$ 25,00 \n\n Paciente 0002 1 R$ 70,00 \n\n Paciente 0009 1 R$ 70,00 \n\n 8 R$ 290,00 \nGerar Conta a Receber",
+ "detalhePlano": "Detalhes Paciente Sessões ValorReceber \n\n ** ACOLHIMENTO ** 1 R$ 25,00 \n\n Ana Luísa da Silva 3 R$ 75,00 \n\n Bob Singer 1 R$ 25,00 \n\n Daniel Silva da Conceicao Pessanha 1 R$ 25,00 \n\n Paciente 0002 1 R$ 70,00 \n\n\nProfissional Especialidade Forma Plano/serviço Sessões Unidades a cobrar Valor unitário Valor a receber\n- JIU Por paciente \nSelecione o plano\nJiu Semestral — R$ 70,00\nJiu Trimestral — R$ 90,00\n 4 1 R$ 70.00 R$ 70,00\nSubtotal analítico 4 1 R$ 70,00\n Divergência: o analítico soma 4 sessões e R$ 70,00, mas a linha do paciente mostra 1 sessões e R$ 70,00.\n\n Paciente 0009 1 R$ 70,00 \n\n 8 R$ 290,00 \nGerar Conta a Receber",
+ "presente": "Detalhes Paciente Sessões ValorReceber \n\n ** ACOLHIMENTO ** 1 R$ 25,00 \n\n Ana Luísa da Silva 1 R$ 25,00 \n\n Bob Singer 1 R$ 25,00 \n\n Paciente 0002 1 R$ 70,00 \n\n Paciente 0009 1 R$ 70,00 \n\n 5 R$ 215,00 \nGerar Conta a Receber",
+ "ausentes": "Detalhes Paciente Sessões ValorReceber \n\n Ana Luísa da Silva 1 R$ 25,00 \n\n Daniel Silva da Conceicao Pessanha 1 R$ 25,00 \n\n Paciente 0002 1 R$ 70,00 \n\n Paciente 0009 1 R$ 70,00 \n\n 4 R$ 190,00 \nGerar Conta a Receber",
+ "desmarcou": "Detalhes Paciente Sessões ValorReceber \n\n Ana Luísa da Silva 1 R$ 25,00 \n\n Paciente 0002 1 R$ 70,00 \n\n Paciente 0009 1 R$ 70,00 \n\n 3 R$ 165,00 \nGerar Conta a Receber",
+ "analitico": "Paciente Profissional Especialidade Forma Plano/serviço Sessões Unidades a cobrar Valor unitário Valor Receber\n** ACOLHIMENTO ** Profissional 01 PSICO Por sessão Não se aplica 3 1 R$ 25.00 R$ 25.00\nAna Luísa da Silva Profissional 01 PSICO Por sessão Não se aplica 5 1 R$ 25.00 R$ 25.00\nAna Luísa da Silva Profissional 01 PSICO Por sessão Não se aplica 4 1 R$ 25.00 R$ 25.00\nAna Luísa da Silva Profissional 01 PSICO Por sessão Não se aplica 4 1 R$ 25.00 R$ 25.00\nBob Singer Profissional 01 PSICO Por sessão Não se aplica 3 1 R$ 25.00 R$ 25.00\nDaniel Silva da Conceicao Pessanha Profissional 01 PSICO Por sessão Não se aplica 4 1 R$ 25.00 R$ 25.00\nPaciente 0002 - JIU Por paciente \nSelecione o plano\nJiu Semestral — R$ 70,00\nJiu Trimestral — R$ 90,00\n 4 1 R$ 70.00 R$ 70.00\nPaciente 0009 - JIU Por paciente \nSelecione o plano\nJiu Semestral — R$ 70,00\nJiu Trimestral — R$ 90,00\n 5 1 R$ 70.00 R$ 70.00\n 32 8 R$ 290,00"
+}

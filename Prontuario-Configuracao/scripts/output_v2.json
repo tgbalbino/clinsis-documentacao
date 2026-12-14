@@ -1,0 +1,16 @@
+{
+  "tipos": [
+    "... Não Modelo",
+    "Anamnese Sim Modelo",
+    "Declaração Sim Modelo",
+    "Evolução diária Sim Modelo",
+    "Rel. Acompanhamento Mensal Sim Modelo",
+    "Relatorio de Evolução Grafica Sim Modelo",
+    "Relatório técnico Não Modelo",
+    "Relatorio total Sim Modelo"
+  ],
+  "alineas": [
+    "1 Texto teste anam "
+  ],
+  "copiar": "Alínea - Copiar Prontuário Tipo Selecione ... Anamnese Declaração Evolução diária Rel. Acompanhamento Mensal Relatorio de Evolução Grafica Relatório técnico Relatorio total Tipo campo Texto Sim ou Não Arquivo - Upload Marcação (lista de opções) Campo de texto livre para o profissional descrever. Alínea Pré-visualizar Salvar Fechar"
+}

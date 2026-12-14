@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.6'
-DATA = '16/10/2026'
+VERSAO = '2.0'
+DATA = '12/12/2026'
 TITULO = "Manual Base do ClinSis"
 SUBTITULO = "O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões"
 VIDEO_NOME = "https://youtu.be/bba5Ib4ly8Q"
@@ -48,6 +48,10 @@ blocos = [
         ['Dar visibilidade', 'Relatórios e dashboards de agenda, presença, produção e faturamento para a gestão decidir com números.'],
         ['Controlar quem faz o quê', 'Perfis de acesso (Administrador, Atendente, Profissional), setores e permissões extras por usuário.'],
     ], [4.2, 13.3]),
+
+    ('p', 'Ao abrir a Home, o administrador pode ver o aviso <b>Profissionais sem agenda</b>: "Existem N profissional(is) ativo(s) sem agenda nas últimas 2 agendas. Deseja visualizar a tela de inativação de profissionais?". '
+          '<b>Sim, visualizar</b> abre a lista de profissionais para inativar quem não atende mais; <b>Não</b> fecha o aviso; e <b>Adiar aviso</b> o esconde pelo tempo escolhido (por exemplo, 1 hora).'),
+    ('img', 'a01b-home-aviso-sem-agenda.png', 'Home com o aviso de profissionais ativos sem agenda nas últimas agendas, com as opções Sim, Não e Adiar aviso.'),
 
     ('h2', 'Funcionalidades base (menu lateral)'),
     ('tabelagen', ['Menu', 'Para que serve'], [
@@ -176,19 +180,24 @@ blocos = [
     ('aviso', 'No <b>primeiro acesso</b> de um usuário, o sistema mostra uma mensagem de boas-vindas curta e uma apresentação guiada que destaca o menu <b>Documentação</b>. Quem ainda não tem <b>data de nascimento</b> cadastrada recebe, ao entrar, um aviso para preencher e salvar (é opcional: "Agora não" adia por 1 dia).'),
 
     ('h2', 'Criando um novo acesso'),
-    ('p', 'Clique em <b>Novo</b> e informe o <b>CPF</b> da pessoa:'),
-    ('img', 'c09b-acesso-novo.png', 'Novo Acesso: o primeiro passo é pesquisar pelo CPF.'),
-    ('tabelagen', ['Situação', 'O que o sistema faz'], [
-        ['A pessoa já tem usuário no ClinSis', 'Pergunta "Deseja permitir acesso a <nome>?". Escolha o <b>Perfil</b> (Atendente ou Profissional) e o <b>Setor</b> e confirme em "Sim, Permitir acesso". O login existente passa a valer também para esta clínica.'],
-        ['A pessoa ainda não tem usuário', 'Abre o formulário de criação: <b>Login</b>, <b>E-mail</b>, <b>Nome</b>, <b>Perfil</b> (Atendente ou Profissional) e <b>Setor</b>. Ao salvar, o usuário é criado com a senha padrão do sistema.'],
+    ('p', 'Clique em <b>Novo</b>. O formulário <b>Novo acesso à clínica</b> é único, tanto para quem já tem usuário quanto para quem ainda não tem. Comece pelo <b>CPF</b> e clique na lupa: '
+          'o sistema carrega ou completa os dados do usuário.'),
+    ('img', 'c09b-acesso-novo.png', 'Novo acesso à clínica: CPF com busca, e-mail, nome, data de nascimento, perfil, perfil secundário, setor e Controla Caixa.'),
+    ('tabelagen', ['Campo', 'Como preencher'], [
+        ['CPF (obrigatório)', 'Informe e clique na lupa. Se a pessoa já tem usuário, os dados vêm preenchidos e o login existente passa a valer também para esta clínica. Se o login já existir em outro cadastro, o sistema avisa que o login está duplicado.'],
+        ['E-mail, Nome e Data de nascimento (obrigatórios)', 'Dados do usuário. O e-mail é usado para os avisos do sistema, e a data de nascimento ajuda a confirmar a identidade.'],
+        ['Perfil (obrigatório)', '<b>Recepção</b>, <b>Profissional</b> ou <b>Administrador</b>. Define o que a pessoa enxerga no menu.'],
+        ['Perfil secundário', 'Opcional: um segundo perfil para quem exerce dois papéis. A pessoa alterna entre eles em Alterar Perfil, na Home.'],
+        ['Setor', 'Setor da clínica a que a pessoa pertence (por exemplo, Recepção, Contabilidade). Em N/I o usuário fica sem setor.'],
+        ['Controla Caixa (exige caixa aberto)', 'Quando ligada, o usuário só consegue lançar baixas com o caixa aberto.'],
     ], [5, 12.5]),
-    ('aviso', 'O perfil <b>Administrador</b> não é escolhido na criação; ele é definido depois, pela opção Editar do usuário.'),
+    ('aviso', 'Ao salvar, o usuário novo recebe a senha padrão do sistema e deve trocá-la. Usuários de perfil Profissional também podem ter o acesso liberado direto na lista de profissionais, pelo ícone azul da coluna Acesso.'),
 
     ('h2', 'Gerenciando um acesso existente'),
     ('p', 'Na coluna de ações (botão de engrenagem) de cada usuário há:'),
     ('img', 'c10-acesso-menu.png', 'Menu de ações do usuário: Editar, Desativar, Permissões, bloquear dias e Resetar para senha padrão.'),
     ('tabelagen', ['Opção', 'Para que serve'], [
-        ['Editar', 'Altera <b>Perfil</b>, <b>Perfil Secundário</b>, <b>Setor</b> e liga/desliga <b>Controla Caixa</b> (exige caixa aberto para o usuário lançar baixas).'],
+        ['Editar', 'Altera <b>Perfil</b>, <b>Perfil Secundário</b>, <b>Setor</b> e liga/desliga <b>Controla Caixa</b> (exige caixa aberto para o usuário lançar baixas). O CPF aparece mascarado.'],
         ['Desativar / Ativar', 'Bloqueia ou libera o acesso do usuário à clínica, sem apagar o histórico.'],
         ['Permissões', 'Permissões extras por usuário. Hoje existe "Permite gerenciar acessos", que libera a tela de Acessos para quem não é administrador.'],
         ['bloquear dias', 'Define em quais dias da semana o usuário pode entrar (marque só os dias permitidos).'],
@@ -338,6 +347,18 @@ blocos = [
       ['Agenda do profissional (consultório)', 'Para consultório de um profissional com agenda por data: calendário do mês com marcação por dia, horários por dia, prévia antes de gravar e bloqueio de feriados e recessos da Inatividade da clínica.'],
       ['Aviso de paciente já agendado', 'Ao marcar, o sistema avisa quando o paciente já tem agendamento na agenda, e a pesquisa da agenda ignora acentos.'],
       ['Responsáveis, Revisão cadastral, Totem e Painel', 'Têm manuais próprios: Responsáveis do Paciente, Revisão Cadastral de Pacientes, Totem de Check-in e Painel de Chegada (TV).']],
+     [5, 13]),
+
+    ('h2', 'Novidades de novembro e dezembro de 2026'),
+    ('tabelagen', ['Novidade', 'Como funciona'],
+     [['Segurança do login', 'O administrador pode proteger o login com um <b>segundo fator</b>: código do aplicativo autenticador (<b>MFA/TOTP</b>, com a opção de confiar no aparelho) ou aviso pelo <b>Telegram</b> no login da Área do Administrador. Também é possível entrar direto com a <b>biometria ou chave de segurança do aparelho</b> (WebAuthn). A configuração é feita pela equipe do ClinSis.'],
+      ['Termos e Consentimentos', 'Menu próprio e modelos em Tabelas Aux. → Modelos de Termos: a clínica cria termos, emite para pacientes e consulta o que foi assinado. O módulo é liberado por clínica.'],
+      ['Atualização automática do sistema', 'O sistema percebe quando há uma versão nova do front, ao abrir, no login e com a aba aberta, e atualiza para você não ficar com tela antiga. O painel de versões mostra o que está em cada aparelho.'],
+      ['Cadastro do paciente', 'Validação de <b>pacientes homônimos</b> no cadastro, calendário na data de nascimento, aba <b>Planos / Cobrança</b> com os planos vinculados ao paciente, e o indicador <b>Ativo</b> na lista de pacientes.'],
+      ['Agenda: feriados e remoção de marcação', 'A agenda avisa <b>feriados pendentes</b> do mês. O administrador pode <b>remover a marcação</b> de uma sessão (presença, ausência ou justificada), com <b>motivo obrigatório</b> escolhido em Motivos, e o sistema guarda o registro do que havia antes.'],
+      ['Divergências de sessão e Fechar mês', 'Tela para ajustar agendamentos com número de sessões diferente do mês e para <b>fechar o mês</b> marcando as sessões vazias como Ausente (com prévia, histórico e desfazer). Têm manual próprio.'],
+      ['Logos da clínica', 'Em Clínica, a área <b>Imagens</b> (Gerenciar) guarda os logotipos usados nos relatórios, nas confirmações e na tela do sistema.'],
+      ['Mais manuais', 'Marketing e mensagem para ausentes no WhatsApp, Dashboard de Agenda com competência mensal e Efetividade do aviso têm manuais próprios.']],
      [5, 13]),
 
     ('h2', 'Ferramentas da tela de agendamento'),
