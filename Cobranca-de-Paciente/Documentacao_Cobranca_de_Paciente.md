@@ -6,7 +6,7 @@ Versão 2.0 — 13/12/2026
 
 Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar e gera a Conta a Receber correspondente, sem lançar uma conta manual por paciente. A especialidade pode cobrar por sessão (valor da Tabela de Valores para Cobrança) ou por paciente (valor do plano escolhido para ele).
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/ViW55USFc6I](https://youtu.be/ViW55USFc6I)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/FNK3Uv_RqAs](https://youtu.be/FNK3Uv_RqAs)
 
 ---
 

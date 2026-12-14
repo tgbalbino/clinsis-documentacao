@@ -15,7 +15,7 @@ VERSAO = '2.0'
 DATA = '12/12/2026'
 TITULO = 'Contrato com Assinatura Digital (D4Sign)'
 SUBTITULO = 'Envio para assinatura eletrônica, acompanhamento e fechamento automático'
-VIDEO_NOME = "https://youtu.be/eg7ABN_eNyo"
+VIDEO_NOME = "https://youtu.be/Xwv05xvsi5U"
 INTRO = 'Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada.'
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
           'homologação, clínica de testes "Homologação" (Clínica 1), usuário administrador de teste. '
