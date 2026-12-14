@@ -15,7 +15,7 @@ VERSAO = '2.0'
 DATA = '12/12/2026'
 TITULO = "Manual Base do ClinSis"
 SUBTITULO = "O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões"
-VIDEO_NOME = "https://youtu.be/bba5Ib4ly8Q"
+VIDEO_NOME = "https://youtu.be/6EkLcDxnevo"
 INTRO = ('Este é o <b>manual de entrada</b> do ClinSis. Ele explica, em linguagem simples, o que o sistema '
          'faz, como as partes se encaixam (Cadastros → Agenda → Atendimento/Prontuário → Financeiro), quais '
          'cadastros precisam existir antes de agendar, como criar a agenda do mês, como configurar os '

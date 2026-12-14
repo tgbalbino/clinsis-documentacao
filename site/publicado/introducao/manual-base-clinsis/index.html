@@ -2094,13 +2094,13 @@
 <li><a href="../../assets/Manual-Base-ClinSis/Documentacao_Manual_Base_ClinSis_Simplificado.pdf">📄 Manual em PDF</a></li>
 </ul>
 <h2 id="video-narrado">Vídeo narrado<a class="headerlink" href="#video-narrado" title="Permanent link">&para;</a></h2>
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/bba5Ib4ly8Q?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/6EkLcDxnevo?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-<p><a href="https://youtu.be/bba5Ib4ly8Q">Abrir no YouTube</a></p>
+<p><a href="https://youtu.be/6EkLcDxnevo">Abrir no YouTube</a></p>
 <h2 id="conteudo-completo-do-manual">Conteúdo completo do manual<a class="headerlink" href="#conteudo-completo-do-manual" title="Permanent link">&para;</a></h2>
 <hr />
 <p><em>O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões</em></p>
-<p>Versão 1.6 — 16/10/2026</p>
+<p>Versão 2.0 — 12/12/2026</p>
 <p>Este é o manual de entrada do ClinSis. Ele explica, em linguagem simples, o que o sistema faz, como as partes se encaixam (Cadastros → Agenda → Atendimento/Prontuário → Financeiro), quais cadastros precisam existir antes de agendar, como criar a agenda do mês, como configurar os horários e agendar pacientes, e para que serve cada impressão da agenda.</p>
 <hr />
 <h1 id="1-o-que-e-o-clinsis">1. O que é o ClinSis<a class="headerlink" href="#1-o-que-e-o-clinsis" title="Permanent link">&para;</a></h1>
@@ -2141,6 +2141,7 @@
 </tr>
 </tbody>
 </table>
+<p>Ao abrir a Home, o administrador pode ver o aviso Profissionais sem agenda: "Existem N profissional(is) ativo(s) sem agenda nas últimas 2 agendas. Deseja visualizar a tela de inativação de profissionais?". Sim, visualizar abre a lista de profissionais para inativar quem não atende mais; Não fecha o aviso; e Adiar aviso o esconde pelo tempo escolhido (por exemplo, 1 hora).</p>
 <h2 id="funcionalidades-base-menu-lateral">Funcionalidades base (menu lateral)<a class="headerlink" href="#funcionalidades-base-menu-lateral" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2356,27 +2357,43 @@
 <p>⚠️ No primeiro acesso de um usuário, o sistema mostra uma mensagem de boas-vindas curta e uma apresentação guiada que destaca o menu Documentação. Quem ainda não tem data de nascimento cadastrada recebe, ao entrar, um aviso para preencher e salvar (é opcional: "Agora não" adia por 1 dia).</p>
 </blockquote>
 <h2 id="criando-um-novo-acesso">Criando um novo acesso<a class="headerlink" href="#criando-um-novo-acesso" title="Permanent link">&para;</a></h2>
-<p>Clique em Novo e informe o CPF da pessoa:</p>
+<p>Clique em Novo. O formulário Novo acesso à clínica é único, tanto para quem já tem usuário quanto para quem ainda não tem. Comece pelo CPF e clique na lupa: o sistema carrega ou completa os dados do usuário.</p>
 <table>
 <thead>
 <tr>
-<th>Situação</th>
-<th>O que o sistema faz</th>
+<th>Campo</th>
+<th>Como preencher</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>A pessoa já tem usuário no ClinSis</td>
-<td>Pergunta "Deseja permitir acesso a ?". Escolha o Perfil (Atendente ou Profissional) e o Setor e confirme em "Sim, Permitir acesso". O login existente passa a valer também para esta clínica.</td>
+<td>CPF (obrigatório)</td>
+<td>Informe e clique na lupa. Se a pessoa já tem usuário, os dados vêm preenchidos e o login existente passa a valer também para esta clínica. Se o login já existir em outro cadastro, o sistema avisa que o login está duplicado.</td>
 </tr>
 <tr>
-<td>A pessoa ainda não tem usuário</td>
-<td>Abre o formulário de criação: Login, E-mail, Nome, Perfil (Atendente ou Profissional) e Setor. Ao salvar, o usuário é criado com a senha padrão do sistema.</td>
+<td>E-mail, Nome e Data de nascimento (obrigatórios)</td>
+<td>Dados do usuário. O e-mail é usado para os avisos do sistema, e a data de nascimento ajuda a confirmar a identidade.</td>
+</tr>
+<tr>
+<td>Perfil (obrigatório)</td>
+<td>Recepção, Profissional ou Administrador. Define o que a pessoa enxerga no menu.</td>
+</tr>
+<tr>
+<td>Perfil secundário</td>
+<td>Opcional: um segundo perfil para quem exerce dois papéis. A pessoa alterna entre eles em Alterar Perfil, na Home.</td>
+</tr>
+<tr>
+<td>Setor</td>
+<td>Setor da clínica a que a pessoa pertence (por exemplo, Recepção, Contabilidade). Em N/I o usuário fica sem setor.</td>
+</tr>
+<tr>
+<td>Controla Caixa (exige caixa aberto)</td>
+<td>Quando ligada, o usuário só consegue lançar baixas com o caixa aberto.</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p>⚠️ O perfil Administrador não é escolhido na criação; ele é definido depois, pela opção Editar do usuário.</p>
+<p>⚠️ Ao salvar, o usuário novo recebe a senha padrão do sistema e deve trocá-la. Usuários de perfil Profissional também podem ter o acesso liberado direto na lista de profissionais, pelo ícone azul da coluna Acesso.</p>
 </blockquote>
 <h2 id="gerenciando-um-acesso-existente">Gerenciando um acesso existente<a class="headerlink" href="#gerenciando-um-acesso-existente" title="Permanent link">&para;</a></h2>
 <p>Na coluna de ações (botão de engrenagem) de cada usuário há:</p>
@@ -2390,7 +2407,7 @@
 <tbody>
 <tr>
 <td>Editar</td>
-<td>Altera Perfil, Perfil Secundário, Setor e liga/desliga Controla Caixa (exige caixa aberto para o usuário lançar baixas).</td>
+<td>Altera Perfil, Perfil Secundário, Setor e liga/desliga Controla Caixa (exige caixa aberto para o usuário lançar baixas). O CPF aparece mascarado.</td>
 </tr>
 <tr>
 <td>Desativar / Ativar</td>
@@ -2705,6 +2722,49 @@
 <tr>
 <td>Responsáveis, Revisão cadastral, Totem e Painel</td>
 <td>Têm manuais próprios: Responsáveis do Paciente, Revisão Cadastral de Pacientes, Totem de Check-in e Painel de Chegada (TV).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="novidades-de-novembro-e-dezembro-de-2026">Novidades de novembro e dezembro de 2026<a class="headerlink" href="#novidades-de-novembro-e-dezembro-de-2026" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Novidade</th>
+<th>Como funciona</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segurança do login</td>
+<td>O administrador pode proteger o login com um segundo fator: código do aplicativo autenticador (MFA/TOTP, com a opção de confiar no aparelho) ou aviso pelo Telegram no login da Área do Administrador. Também é possível entrar direto com a biometria ou chave de segurança do aparelho (WebAuthn). A configuração é feita pela equipe do ClinSis.</td>
+</tr>
+<tr>
+<td>Termos e Consentimentos</td>
+<td>Menu próprio e modelos em Tabelas Aux. → Modelos de Termos: a clínica cria termos, emite para pacientes e consulta o que foi assinado. O módulo é liberado por clínica.</td>
+</tr>
+<tr>
+<td>Atualização automática do sistema</td>
+<td>O sistema percebe quando há uma versão nova do front, ao abrir, no login e com a aba aberta, e atualiza para você não ficar com tela antiga. O painel de versões mostra o que está em cada aparelho.</td>
+</tr>
+<tr>
+<td>Cadastro do paciente</td>
+<td>Validação de pacientes homônimos no cadastro, calendário na data de nascimento, aba Planos / Cobrança com os planos vinculados ao paciente, e o indicador Ativo na lista de pacientes.</td>
+</tr>
+<tr>
+<td>Agenda: feriados e remoção de marcação</td>
+<td>A agenda avisa feriados pendentes do mês. O administrador pode remover a marcação de uma sessão (presença, ausência ou justificada), com motivo obrigatório escolhido em Motivos, e o sistema guarda o registro do que havia antes.</td>
+</tr>
+<tr>
+<td>Divergências de sessão e Fechar mês</td>
+<td>Tela para ajustar agendamentos com número de sessões diferente do mês e para fechar o mês marcando as sessões vazias como Ausente (com prévia, histórico e desfazer). Têm manual próprio.</td>
+</tr>
+<tr>
+<td>Logos da clínica</td>
+<td>Em Clínica, a área Imagens (Gerenciar) guarda os logotipos usados nos relatórios, nas confirmações e na tela do sistema.</td>
+</tr>
+<tr>
+<td>Mais manuais</td>
+<td>Marketing e mensagem para ausentes no WhatsApp, Dashboard de Agenda com competência mensal e Efetividade do aviso têm manuais próprios.</td>
 </tr>
 </tbody>
 </table>

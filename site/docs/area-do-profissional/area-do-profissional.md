@@ -8,9 +8,9 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/TAq1nN4P4DM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/tjQdwfR81KU?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/TAq1nN4P4DM)
+[Abrir no YouTube](https://youtu.be/tjQdwfR81KU)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 _O que o profissional de saúde vê e pode fazer no ClinSis_
 
-Versão 1.5 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 
@@ -42,6 +42,23 @@ O menu do profissional é menor que o do administrador. Algumas opções só apa
 
 > ⚠️ Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. O profissional não vê os menus de Cadastros, Tabelas Auxiliares, Financeiro, Relatórios, Caixa e Doc. Faturamento.
 
+
+## Acesso rápido: evolução por áudio
+
+No alto da Home, o cartão Acesso rápido — Evolução por áudio permite ditar uma evolução em vez de digitar. Toque no microfone e confirme a gravação antes de falar. A janela tem três etapas: 1. Gravar, 2. Conferir dados e 3. Salvar rascunho. A evolução é salva como rascunho: você a revisa e finaliza depois, no prontuário. O link Áudios salvos mostra as gravações já feitas.
+
+
+| Dica | Como funciona |
+|---|---|
+| Como ditar | Diga o paciente, a data e a evolução, por exemplo: "Paciente Maria Silva. Data 23 de outubro de 2026. Evolução: paciente relata melhora...". |
+| Nome do paciente | Pode falar nome e sobrenome, sem os nomes do meio. |
+| Limite | Uma evolução por gravação, de até 2 minutos. |
+| Data | Se não disser a data, o sistema sugere hoje, para você conferir antes de salvar. |
+| Chave de IA | A transcrição usa a sua chave pessoal do provedor, cadastrada em Perfil (veja o capítulo 7), e só funciona quando a clínica libera o recurso. |
+
+> ⚠️ Revise sempre o texto transcrito antes de finalizar: o rascunho é uma sugestão a partir da fala e pode conter erros de nomes ou de termos técnicos.
+
+Ao abrir a Home no dia do aniversário de algum paciente da sua agenda, aparece o aviso Pacientes aniversariantes ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. Na agenda resumida, um pequeno bolo marca o paciente aniversariante.
 
 ## Cartões de atalho
 
@@ -72,7 +89,7 @@ Mostra os seus pacientes agendados no mês. Recursos:
 |---|---|
 | Ver Pacientes / Ver Planilha | Alterna entre a visão por paciente e a visão em tabela. |
 | Pacientes do dia | Marque a caixa, informe a data e clique em Carregar. |
-| Confirmação WhatsApp | Só aparece se o módulo WhatsApp estiver ativo. |
+| Confirmação WhatsApp | Coluna que mostra a resposta de cada paciente ao lembrete (confirmou, não vai ou sem resposta). Só aparece se o módulo WhatsApp Meta estiver ativo; o resumo de hoje e de amanhã também aparece nas telas de agenda do profissional. |
 | Filtros da tabela | Filtre por Dia, Data, Hora e Paciente. |
 | Ícone verde ao lado do paciente | Indica que o prontuário de evolução diária de hoje já foi finalizado. |
 
@@ -187,6 +204,11 @@ Abaixo dos dados da conta, o quadro Últimos acessos, em largura total, mostra e
 |---|---|
 | Alterar Dados | Altere Nome, E-mail e Data de nascimento. Digite sua senha para confirmar. Nome e data de nascimento também atualizam o seu cadastro de profissional. |
 | Alterar Senha | Informe a senha atual, a nova senha e repita a nova senha. |
+
+Autenticação em duas etapas. Em Perfil, o cartão Autenticação em duas etapas protege o acesso com um aplicativo autenticador no celular: depois da senha, o sistema pede o código de seis dígitos do aplicativo. É possível marcar o aparelho como de confiança para não pedir o código a cada entrada.
+
+IA para evolução diária. Ainda em Perfil, o quadro IA para evolução diária guarda a sua chave pessoal do provedor de transcrição (Groq Whisper ou OpenAI Whisper). Ela só é usada para transcrever e revisar a evolução ditada, quando a clínica libera o recurso. Por segurança, a chave nunca é exibida de novo: depois de salvar, o campo fica vazio e o selo mostra Configurada; deixe vazio para manter a chave atual, ou cole outra para substituí-la.
+
 
 # 8. Resumo: o que o profissional não faz
 
