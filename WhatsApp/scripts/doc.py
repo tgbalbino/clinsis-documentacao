@@ -14,7 +14,7 @@ VERSAO = '2.0'
 DATA = '09/12/2026'
 TITULO = 'WhatsApp - lembretes e confirmações'
 SUBTITULO = 'Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento'
-VIDEO_NOME = "https://youtu.be/2lvKkYApZFE"
+VIDEO_NOME = "https://youtu.be/3fuqBFBW-rE"
 INTRO = ('O ClinSis avisa os pacientes de seus agendamentos por <b>WhatsApp</b> de duas formas: o <b>envio manual</b>, '
          'em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o <b>envio automático pela '
          'API oficial da Meta</b> (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte '

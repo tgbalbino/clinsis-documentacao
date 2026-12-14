@@ -15,7 +15,7 @@ VERSAO = '2.0'
 DATA = '12/12/2026'
 TITULO = "Área do Profissional"
 SUBTITULO = "O que o profissional de saúde vê e pode fazer no ClinSis"
-VIDEO_NOME = "https://youtu.be/TAq1nN4P4DM"
+VIDEO_NOME = "https://youtu.be/tjQdwfR81KU"
 INTRO = ('Este manual mostra, passo a passo, o dia a dia do <b>profissional de saúde</b> no ClinSis: '
          'a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos '
          'padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do '

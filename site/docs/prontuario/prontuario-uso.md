@@ -8,9 +8,9 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/KJeRf5yIZXM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/PkMCehXDeJM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/KJeRf5yIZXM)
+[Abrir no YouTube](https://youtu.be/PkMCehXDeJM)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 1.1 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 
@@ -78,6 +78,10 @@ Marque o(s) paciente(s), escolha a Especialidade (obrigatória: ela é gravada n
 | Descrever | Caixa de texto da alínea, com contador de caracteres. Salvar grava só a alínea atual ("Texto Salvo."). |
 | Texto Padrão | Lista dos seus textos padrão do tipo. Ao escolher um, o sistema pergunta se deseja inserir. |
 
+Estagiário assistente. Quando a clínica tem estagiários cadastrados, aparece abaixo das tags o campo Estagiário assistente, que registra quem auxiliou no atendimento. Clique na lupa para pesquisar e escolher um estagiário ativo da clínica, e no X para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).
+
+Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na Home, no cartão Evolução por áudio (veja o manual da Área do Profissional).
+
 
 > ⚠️ Atenção: inserir um texto padrão substitui o que já foi digitado na alínea. Insira o texto padrão primeiro e complemente depois.
 
@@ -118,7 +122,7 @@ Depois de finalizado, o prontuário mostra todas as alíneas em sequência, na m
 
 ## 6. Consultar e imprimir
 
-O olho abre a visualização (só leitura), que também traz o botão Página de impressão / Download.
+O olho abre a visualização (só leitura), que também traz o botão Imprimir / Download. O cabeçalho mostra o número, o paciente, o tipo, a situação (Finalizado), a mãe, o profissional com o seu registro profissional (por exemplo, o número do conselho), a data de emissão e a data e hora da finalização. O registro também sai junto ao nome do profissional na impressão.
 
 
 Para gerar o PDF direto da lista, marque a caixa dos prontuários finalizados e clique no ícone da impressora. Só é possível imprimir de um paciente por vez ("Selecione documentos de apenas 1 paciente"). O arquivo baixa como "pac_&lt;nome do paciente&gt;_&lt;data e hora&gt;.pdf".

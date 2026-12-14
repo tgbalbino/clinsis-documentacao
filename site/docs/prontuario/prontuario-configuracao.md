@@ -8,9 +8,9 @@ Prepara o prontuário eletrônico antes do uso pelos profissionais: Tipos de pro
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/EtH5lRGkhDc?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/UooiBIYoubQ?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/EtH5lRGkhDc)
+[Abrir no YouTube](https://youtu.be/UooiBIYoubQ)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Prepara o prontuário eletrônico antes do uso pelos profissionais: Tipos de pro
 
 _Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem_
 
-Versão 1.1 — 16/10/2026
+Versão 2.0 — 12/12/2026
 
 Antes de um profissional preencher um prontuário, a clínica precisa definir quais tipos de prontuário existem (Anamnese, Evolução, Relatório...) e quais campos cada tipo tem (as alíneas). Este manual explica essas duas configurações, feitas pelo administrador, e os Textos padrão, que cada profissional cria para agilizar o preenchimento. O uso do dia a dia (criar, preencher, finalizar) e a auditoria estão em manuais próprios.
 
@@ -41,16 +41,18 @@ A ordem natural é: 1) criar o Tipo, 2) cadastrar as Alíneas dele, 3) cada prof
 Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Prontuário → Tipos (perfil administrador).
 
 
-Novo: informe apenas o nome do tipo e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.
+Novo: informe o nome do tipo e, se quiser, a Descrição/Instruções (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.
 
 
 Editar (botão amarelo): permite ajustar dois campos.
 
-| Campo / Label na tela | O que é / de onde vem |
+| Campo | Para que serve |
 |---|---|
-| Dias | Número gravado no tipo e copiado para cada prontuário criado. Hoje nenhuma tela usa esse número, então preenchê-lo não muda o comportamento do sistema. |
 | Visível na agenda para preenchimento dos profissionais? | Quando marcado, o tipo aparece na lista de tipos da tela Agenda resumida, permitindo criar o prontuário direto a partir da agenda. Na lista de Tipos aparece como "Sim" ou "Não". |
+| Descrição/Instruções (opcional) | Orientações que o profissional deve consultar durante o preenchimento. O texto aparece num quadro Descrição/Instruções no alto do prontuário, em todas as alíneas (no celular, recolhido, com um botão para abrir). Use para lembrar regras, como o que não pode faltar no relatório. |
 
+
+> ⚠️ O antigo campo Dias não existe mais na tela: ele era gravado no tipo, mas nenhuma tela usava esse número.
 
 Modelo (botão azul ou verde): serve para anexar ao tipo um arquivo de modelo (por exemplo, um formulário em Word) que os profissionais podem baixar na tela Prontuário. O botão fica verde quando o tipo já tem modelo. O arquivo é guardado no armazenamento de arquivos da clínica (S3); nesta demonstração o envio não foi testado, pois o ambiente de teste não tem esse armazenamento configurado.
 
@@ -78,6 +80,9 @@ Ordem: quando um tipo específico está filtrado, aparecem as setas para subir e
 
 
 Excluir uma alínea (botão vermelho) pede confirmação. Se a clínica tiver a configuração auxiliar BLOCK_ADD_PRONT (bloqueio de novos lançamentos de prontuário), os botões Novo e excluir desta tela deixam de aparecer, e o cadastro de alíneas fica somente para consulta.
+
+
+Ações de cada alínea. Na linha de cada alínea ficam três botões: Copiar (cinza), Editar (azul) e Excluir (vermelho). Copiar abre a janela Alínea - Copiar, já preenchida com o tipo de campo e, na Marcação, com as opções; escolha o tipo de prontuário de destino (pode ser o mesmo ou outro), digite o título da nova alínea e clique em Salvar. Nada é gravado antes do Salvar. Serve para reaproveitar um campo, como "Queixa principal", em vários tipos.
 
 
 ## 2.1 Alínea de Marcação (lista de opções)

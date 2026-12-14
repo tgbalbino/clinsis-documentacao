@@ -6,7 +6,7 @@ Versão 2.0 — 12/12/2026
 
 Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/TAq1nN4P4DM](https://youtu.be/TAq1nN4P4DM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/tjQdwfR81KU](https://youtu.be/tjQdwfR81KU)
 
 ---
 
