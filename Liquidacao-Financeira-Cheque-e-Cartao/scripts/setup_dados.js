@@ -1,11 +1,11 @@
 // Prepara (e depois remove) os dados de demonstração da documentação "Controle de Cheques e Liquidação Financeira (Cheque e Cartão)".
 // Uso: node setup_dados.js preparar | limpar     (banco local de teste; nunca produção)
-// Variáveis: E2E_SQL_SERVER / E2E_SQL_DB (default DESKTOP-LI7EROU / a3_cli_hoje)
+// Variáveis: E2E_SQL_SERVER / E2E_SQL_DB (default localhost / a3_cli_hoje)
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-const SQL_SERVER = process.env.E2E_SQL_SERVER || 'DESKTOP-LI7EROU';
+const SQL_SERVER = process.env.E2E_SQL_SERVER || 'localhost';
 const SQL_DB = process.env.E2E_SQL_DB || 'a3_cli_hoje';
 const ID_CLINICA = 1;
 const ESTADO = path.join(__dirname, 'output', 'estado_demo.json');
