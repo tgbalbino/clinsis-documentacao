@@ -14,6 +14,7 @@ Central de manuais (PDF) e vídeos narrados de cada rotina do sistema, organizad
 ## Agenda e Atendimento
 
 - [Checkin de Paciente](agenda/checkin.md)
+- [Recebimento na Agenda](agenda/recebimento-na-agenda.md)
 - [Totem de Check-in](agenda/totem-de-checkin.md)
 - [Painel de Chegada (TV)](agenda/painel-de-chegada.md)
 - [Responsáveis do Paciente](agenda/responsaveis-do-paciente.md)

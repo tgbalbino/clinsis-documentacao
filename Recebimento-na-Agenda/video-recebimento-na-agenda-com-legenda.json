@@ -1,0 +1,9 @@
+{
+  "titulo": "ClinSis | Recebimento na Agenda (com legendas)",
+  "descricao": "Como receber um atendimento particular direto da linha da agenda.\n\nO paciente ou o responsável paga na própria Agenda, o ClinSis gera o título no Contas a Receber já com a baixa e a linha passa a mostrar o que foi pago.\n\nNeste vídeo:\n• Permissão, tabela de cobrança e parâmetros\n• Como receber, com recibo\n• Duas formas de pagamento e pagamento parcial\n• Selos na linha da agenda\n• Atendimento sem valor cadastrado\n• Conferência e estorno\n\nManual em PDF e as demais rotinas do ClinSis:\nhttps://tgbalbino.github.io/clinsis-documentacao/\n\n#ClinSis #GestãoDeClínicas #Tutorial",
+  "tags": [
+    "ClinSis",
+    "Gestão de Clínicas",
+    "Tutorial"
+  ]
+}
