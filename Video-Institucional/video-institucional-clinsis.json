@@ -1,0 +1,9 @@
+{
+  "titulo": "ClinSis | Vídeo institucional ClinSis (aprox. 105 s) - roteiro aprovado em 02/10/2026 (sem legendas)",
+  "descricao": "Público: gestores de clínicas e consultórios (nunca usar o termo \"pequenas\"). Tom: calmo e acolhedor; o nome ClinSis só aparece nos blocos 4 e 6. Voz: Google Cloud TTS pt-BR-Neural2-C (mesma dos outros vídeos). Endereço final: https://www.clinsis.com.br/sobre Personagens fictícias (ilustração, não depoimento): Marina (recepcionista) e Dr. Paulo (gestor). Telas: SOMENTE dados fictícios de demonstração (LGPD). Sem números de ganho/redução (não há dado real). | # | Tempo | Narração (ver scripts/narracoes.json) | Imagem | |---|---|---|---| | 1 | 0:00-0:15 | Segunda-feira, 7h40... | Ilustração...\n\nNeste vídeo:\n• Imagens a produzir\n• Pipeline (igual aos outros vídeos)\n\nManual em PDF (completo e simplificado) e as demais rotinas do ClinSis:\nhttps://tgbalbino.github.io/clinsis-documentacao/\n\n#ClinSis #GestãoDeClínicas #Tutorial",
+  "tags": [
+    "ClinSis",
+    "Gestão de Clínicas",
+    "Tutorial"
+  ]
+}
