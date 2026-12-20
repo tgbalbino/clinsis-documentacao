@@ -17,7 +17,7 @@ DATA = sys.argv[1] if len(sys.argv) > 1 else "lote"
 
 # (pasta da rotina, prefixo do arquivo de vídeo, título curto da miniatura, categoria)
 LOTE = [
-    ("Cobranca-de-Paciente", "video-cobranca-de-paciente", "Cobrança de Paciente (atualizado)", "FINANCEIRO"),
+    ("Recebimento-na-Agenda", "video-recebimento-na-agenda", "Recebimento na Agenda", "AGENDA"),
 ]
 
 # 1) guarda o que já estava na pasta

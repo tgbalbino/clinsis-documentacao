@@ -1,0 +1,53 @@
+﻿TÍTULOS E DESCRIÇÕES PARA O YOUTUBE — Recebimento na Agenda
+======================================================================
+
+ARQUIVO DO VÍDEO: video-recebimento-na-agenda-com-legenda.mp4
+
+TÍTULO:
+ClinSis | Recebimento na Agenda (com legendas)
+
+DESCRIÇÃO:
+Como receber um atendimento particular direto da linha da agenda.
+
+O paciente ou o responsável paga na própria Agenda, o ClinSis gera o título no Contas a Receber já com a baixa e a linha passa a mostrar o que foi pago.
+
+Neste vídeo:
+• Permissão, tabela de cobrança e parâmetros
+• Como receber, com recibo
+• Duas formas de pagamento e pagamento parcial
+• Selos na linha da agenda
+• Atendimento sem valor cadastrado
+• Conferência e estorno
+
+Manual em PDF e as demais rotinas do ClinSis:
+https://tgbalbino.github.io/clinsis-documentacao/
+
+#ClinSis #GestãoDeClínicas #Tutorial
+
+----------------------------------------------------------------------
+
+ARQUIVO DO VÍDEO: video-recebimento-na-agenda-sem-legenda.mp4
+
+TÍTULO:
+ClinSis | Recebimento na Agenda (sem legendas)
+
+DESCRIÇÃO:
+Como receber um atendimento particular direto da linha da agenda.
+
+O paciente ou o responsável paga na própria Agenda, o ClinSis gera o título no Contas a Receber já com a baixa e a linha passa a mostrar o que foi pago.
+
+Neste vídeo:
+• Permissão, tabela de cobrança e parâmetros
+• Como receber, com recibo
+• Duas formas de pagamento e pagamento parcial
+• Selos na linha da agenda
+• Atendimento sem valor cadastrado
+• Conferência e estorno
+
+Manual em PDF e as demais rotinas do ClinSis:
+https://tgbalbino.github.io/clinsis-documentacao/
+
+#ClinSis #GestãoDeClínicas #Tutorial
+
+----------------------------------------------------------------------
+

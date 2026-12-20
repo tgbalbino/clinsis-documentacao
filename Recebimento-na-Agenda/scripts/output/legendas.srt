@@ -1,0 +1,183 @@
+1
+00:00:00,400 --> 00:00:06,461
+Este treinamento mostra como receber um atendimento particular direto da Agenda do ClinSis.
+
+2
+00:00:06,461 --> 00:00:08,792
+O paciente, ou o responsável, paga,
+
+3
+00:00:08,792 --> 00:00:12,721
+o sistema gera o título no Contas a Receber já com a baixa,
+
+4
+00:00:12,721 --> 00:00:16,318
+e a linha da agenda passa a mostrar o que já foi pago.
+
+5
+00:00:17,418 --> 00:00:19,550
+Antes de começar, a permissão.
+
+6
+00:00:19,550 --> 00:00:21,824
+O administrador já pode receber.
+
+7
+00:00:21,824 --> 00:00:26,016
+Para os demais usuários, em Cadastros, Acessos, Permissões,
+
+8
+00:00:26,016 --> 00:00:30,777
+adicione a permissão de receber atendimento particular pela agenda.
+
+9
+00:00:31,877 --> 00:00:36,830
+O valor do atendimento vem da tabela de cobrança, em Tabelas Auxiliares.
+
+10
+00:00:36,830 --> 00:00:41,784
+Vale primeiro o valor do profissional na especialidade e, se não houver,
+
+11
+00:00:41,784 --> 00:00:43,503
+o valor da especialidade.
+
+12
+00:00:44,603 --> 00:00:50,188
+Em Tabelas Auxiliares, Parâmetros, é possível deixar escolhidos o plano de contas,
+
+13
+00:00:50,188 --> 00:00:54,343
+o centro de custo, a conta financeira e a forma de pagamento.
+
+14
+00:00:54,343 --> 00:00:57,272
+Assim o recebimento fica muito mais rápido.
+
+15
+00:00:58,372 --> 00:01:03,087
+Na Agenda, abra o menu de três pontos da linha e clique em Receber.
+
+16
+00:01:03,087 --> 00:01:06,887
+A opção aparece somente nos atendimentos particulares.
+
+17
+00:01:07,987 --> 00:01:10,765
+Marque as sessões que estão sendo pagas.
+
+18
+00:01:10,765 --> 00:01:13,960
+O valor já vem preenchido e pode ser alterado.
+
+19
+00:01:13,960 --> 00:01:18,405
+Confira quem está pagando, o paciente ou um responsável, a data,
+
+20
+00:01:18,405 --> 00:01:21,322
+a forma de pagamento e a conta financeira.
+
+21
+00:01:21,322 --> 00:01:23,059
+Depois clique em Receber.
+
+22
+00:01:24,159 --> 00:01:25,534
+Recebimento gravado.
+
+23
+00:01:25,534 --> 00:01:29,384
+O botão Recibo gera o comprovante em nome de quem pagou.
+
+24
+00:01:30,484 --> 00:01:34,865
+Também é possível dividir o valor em duas formas de pagamento.
+
+25
+00:01:34,865 --> 00:01:39,952
+Aqui, de sessenta e quatro reais, vinte são em dinheiro e trinta em Pix.
+
+26
+00:01:39,952 --> 00:01:44,898
+A janela avisa que quatorze reais ficam em aberto no Contas a Receber.
+
+27
+00:01:45,998 --> 00:01:49,776
+Na linha da agenda aparece um selo ao lado do paciente.
+
+28
+00:01:49,776 --> 00:01:52,661
+Pago, quando todas as sessões foram pagas.
+
+29
+00:01:52,661 --> 00:01:56,508
+Pago um de quatro, quando só parte das sessões foi paga.
+
+30
+00:01:56,508 --> 00:01:59,599
+E Parcial, quando falta pagar parte do valor.
+
+31
+00:02:00,699 --> 00:02:03,837
+Quando não há valor cadastrado, a janela avisa.
+
+32
+00:02:03,837 --> 00:02:05,507
+Digite o valor na sessão,
+
+33
+00:02:05,507 --> 00:02:10,783
+ou cadastre na tabela de cobrança para que venha preenchido nas próximas vezes.
+
+34
+00:02:10,783 --> 00:02:15,123
+Nesta tela aparece também o aviso de paciente com contrato ativo.
+
+35
+00:02:16,223 --> 00:02:20,067
+No Contas a Receber, o título aparece em nome do paciente,
+
+36
+00:02:20,067 --> 00:02:22,917
+com o documento começando pelas letras A G,
+
+37
+00:02:22,917 --> 00:02:25,767
+baixado ou em aberto com o saldo que falta.
+
+38
+00:02:26,867 --> 00:02:31,981
+No relatório de Recebimentos, cada forma de pagamento aparece em uma linha.
+
+39
+00:02:33,081 --> 00:02:37,205
+Se recebeu errado, o estorno é feito no Contas a Receber.
+
+40
+00:02:37,205 --> 00:02:39,303
+Abra o botão verde do título,
+
+41
+00:02:39,303 --> 00:02:43,354
+vá em Histórico e Estornos e clique na lixeira vermelha.
+
+42
+00:02:44,454 --> 00:02:49,146
+Informe o motivo, que é obrigatório, e confirme o cancelamento.
+
+43
+00:02:49,146 --> 00:02:51,753
+O lançamento continua no histórico.
+
+44
+00:02:52,853 --> 00:02:55,750
+A linha da agenda passa a mostrar Em aberto.
+
+45
+00:02:55,750 --> 00:02:59,437
+Você pode lançar a baixa correta no Contas a Receber ou,
+
+46
+00:02:59,437 --> 00:03:04,704
+para receber de novo pela agenda, cancelar o documento, o que libera as sessões.

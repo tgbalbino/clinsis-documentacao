@@ -16,6 +16,7 @@ ROTINAS = [
     ("Cadastro-de-Servicos", "Cadastros Gerais", "cadastros", "Cadastro de Serviços"),
 
     ("Checkin", "Agenda e Atendimento", "agenda", "Checkin de Paciente"),
+    ("Recebimento-na-Agenda", "Agenda e Atendimento", "agenda", "Recebimento na Agenda"),
     ("Totem-de-Checkin", "Agenda e Atendimento", "agenda", "Totem de Check-in"),
     ("Painel-de-Chegada", "Agenda e Atendimento", "agenda", "Painel de Chegada (TV)"),
     ("Responsaveis-do-Paciente", "Agenda e Atendimento", "agenda", "Responsáveis do Paciente"),
@@ -58,6 +59,7 @@ ROTINAS = [
 # Chave = pasta de origem; valor = url do vídeo com legenda (str) ou (url_com_legenda, url_sem_legenda)
 YOUTUBE_LINKS = {
     "Manual-Base-ClinSis": "https://youtu.be/6EkLcDxnevo",
+    "Recebimento-na-Agenda": "https://youtu.be/XA8oCtDjmZ4",
     "Cadastro-Plano-de-Contas": "https://youtu.be/KJhezxjX10w",
     "Cadastro-Centro-de-Custo": "https://youtu.be/TGcyxaZc2QY",
     "Conta-Financeira": "https://youtu.be/m-j4pqukoHg",
@@ -128,6 +130,7 @@ INTRO_SITE = {
     "Responsaveis-do-Paciente": "Cada paciente pode ter quantos responsáveis forem necessários, com parentesco e situação. Explica como cadastrar, a opção de exigir responsável para menores de 18 anos e o uso do responsável no totem.",
     "Revisao-Cadastral": "Mantém endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda, no check-in e no cadastro, e o prazo de revisão como parâmetro da clínica.",
     "Efetividade-WhatsApp": "Mostra se o lembrete por WhatsApp vale a pena: taxa de falta de quem recebeu e de quem não recebeu o aviso, respostas, faltas evitadas e custo por falta evitada.",
+    "Recebimento-na-Agenda": "Nos atendimentos particulares, o pagamento do paciente ou do responsável pode ser recebido direto na linha da agenda. O sistema gera a Conta a Receber já com a baixa, emite o recibo e marca na agenda o que foi pago. Rotina diária da recepção.",
     "Estorno-de-Baixas": "Como desfazer uma baixa de Contas a Receber ou a Pagar, com motivo e histórico, e como conferir o efeito no dashboard financeiro, nos relatórios e nos movimentos financeiros.",
     "Liquidacao-Financeira-Cheque-e-Cartao": "Controle de cheques (recebidos e emitidos) e de cartão: o título é quitado na baixa, mas o dinheiro só entra na conta quando o cheque é compensado ou a parcela do cartão é repassada. Um cheque pode pagar vários títulos; a devolução gera estorno e nova cobrança.",
     "Conciliacao-Bancaria-OFX": "Confere o extrato do banco com os Movimentos Financeiros do ClinSis a partir de um arquivo OFX exportado do banco. O sistema sugere os pares e aponta divergências, garantindo que o saldo do sistema reflita o saldo real da conta.",
