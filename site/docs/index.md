@@ -2,9 +2,20 @@
 
 Central de manuais (PDF) e vídeos narrados de cada rotina do sistema, organizados por área.
 
+**Qual é o seu caso?**
+
+[Consultório](consultorio/index.md){ .md-button .md-button--primary } [Clínica com especialidades](agenda/checkin.md){ .md-button }
+
 ## Base
 
 - [Manual Base do ClinSis](introducao/manual-base-clinsis.md)
+
+## Consultório
+
+- [Guia do Consultório](consultorio/index.md)
+- [1. Preparar a Agenda](consultorio/1-preparar-a-agenda.md)
+- [2. Agendar e Marcar Presença](consultorio/2-agendar-e-marcar-presenca.md)
+- [3. Receber o Pagamento](consultorio/3-receber-o-pagamento.md)
 
 ## Cadastros Gerais
 
