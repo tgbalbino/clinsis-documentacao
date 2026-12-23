@@ -63,8 +63,8 @@ ROTINAS = [
 # Chave = pasta de origem; valor = url do vídeo com legenda (str) ou (url_com_legenda, url_sem_legenda)
 YOUTUBE_LINKS = {
     "Consultorio/1-Preparar-a-Agenda": "https://youtu.be/2uRIcCq8UAM",
-    "Consultorio/2-Agendar-e-Marcar-Presenca": "https://youtu.be/_-0x3XWgAz8",
-    "Consultorio/3-Receber-o-Pagamento": "https://youtu.be/_YKAvjQQfkM",
+    "Consultorio/2-Agendar-e-Marcar-Presenca": "https://youtu.be/0m2NHl_XXLw",
+    "Consultorio/3-Receber-o-Pagamento": "https://youtu.be/TixlAJQDYMU",
     "Manual-Base-ClinSis": "https://youtu.be/6EkLcDxnevo",
     "Recebimento-na-Agenda": "https://youtu.be/XA8oCtDjmZ4",
     "Cadastro-Plano-de-Contas": "https://youtu.be/KJhezxjX10w",
@@ -165,6 +165,8 @@ Crie a agenda do mês e defina os horários de cada profissional. Com mais de um
 ## Passo 2 — Agendar a consulta e marcar a presença
 
 Escolha o profissional, o dia e o horário, o paciente e o serviço (consulta). No dia, marque a presença do paciente.
+
+Para marcar outro paciente no mesmo horário, use **Encaixar outro paciente**, nas Opções da linha.
 
 [Ver o passo a passo e o vídeo](2-agendar-e-marcar-presenca.md){ .md-button }
 

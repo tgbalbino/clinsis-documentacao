@@ -1,0 +1,67 @@
+1
+00:00:00,400 --> 00:00:04,490
+Este treinamento mostra como receber o pagamento da consulta.
+
+2
+00:00:04,490 --> 00:00:09,386
+Na recepção, clique nas Opções da linha do atendimento e escolha Receber.
+
+3
+00:00:09,386 --> 00:00:12,940
+Essa opção aparece somente em atendimento particular.
+
+4
+00:00:14,040 --> 00:00:16,730
+Confira o paciente, a data e o valor.
+
+5
+00:00:16,730 --> 00:00:21,673
+Escolha o plano de contas, o centro de custo e a forma de pagamento,
+
+6
+00:00:21,673 --> 00:00:23,854
+e confirme a conta financeira.
+
+7
+00:00:23,854 --> 00:00:26,035
+Em seguida, clique em Receber.
+
+8
+00:00:27,135 --> 00:00:30,562
+O sistema confirma que o recebimento foi registrado,
+
+9
+00:00:30,562 --> 00:00:34,318
+e o botão Recibo permite emitir o recibo para o paciente.
+
+10
+00:00:35,418 --> 00:00:38,707
+O médico também pode receber, sem usar a agenda.
+
+11
+00:00:38,707 --> 00:00:41,311
+Em Atendimento, abra Pacientes do dia.
+
+12
+00:00:41,311 --> 00:00:44,532
+A tela mostra somente os pacientes dele no dia.
+
+13
+00:00:44,532 --> 00:00:50,288
+Para isso, ele precisa da permissão para receber atendimento particular pela agenda,
+
+14
+00:00:50,288 --> 00:00:53,303
+e o módulo Receituário precisa estar ligado.
+
+15
+00:00:54,403 --> 00:00:58,931
+Clique em Receber, na linha do paciente, escolha o plano de contas,
+
+16
+00:00:58,931 --> 00:01:02,512
+o centro de custo e a forma de pagamento, e confirme.
+
+17
+00:01:03,612 --> 00:01:08,024
+Depois de recebido, o paciente fica com o selo Pago na lista.

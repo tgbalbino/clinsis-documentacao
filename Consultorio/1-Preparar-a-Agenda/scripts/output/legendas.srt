@@ -1,0 +1,51 @@
+1
+00:00:00,400 --> 00:00:06,590
+Este treinamento mostra como preparar a agenda do mês no ClinSis, para consultórios.
+
+2
+00:00:06,590 --> 00:00:09,979
+Em Agenda, no menu, ficam os meses já criados,
+
+3
+00:00:09,979 --> 00:00:12,853
+e o mês atual aparece com o selo Atual.
+
+4
+00:00:12,853 --> 00:00:18,011
+Para criar um mês novo, clique em Novo, escolha o mês e o ano e salve.
+
+5
+00:00:18,011 --> 00:00:21,033
+Se quiser, marque Copiar agenda anterior.
+
+6
+00:00:21,033 --> 00:00:24,275
+Para trabalhar em um mês, clique em Acessar.
+
+7
+00:00:25,375 --> 00:00:28,714
+Depois, defina os horários de cada profissional.
+
+8
+00:00:28,714 --> 00:00:31,845
+Em Mais ações, ao lado do mês, abra Horários.
+
+9
+00:00:31,845 --> 00:00:36,576
+Escolha o profissional: o painel mostra quantos horários ele já tem.
+
+10
+00:00:36,576 --> 00:00:42,142
+Marque a data e os horários da manhã, da tarde ou da noite, e clique em Incluir.
+
+11
+00:00:42,142 --> 00:00:45,760
+Os horários já cadastrados aparecem do lado direito.
+
+12
+00:00:45,760 --> 00:00:50,352
+Se o consultório tem mais de um profissional, repita para cada um.
+
+13
+00:00:50,352 --> 00:00:54,666
+Pronto: a agenda do mês está preparada para receber consultas.

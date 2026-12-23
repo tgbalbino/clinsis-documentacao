@@ -1,0 +1,32 @@
+[
+ {
+  "audio": "01.wav",
+  "imagem": "03-agenda-grade.png",
+  "texto": "Este treinamento mostra como agendar uma consulta e marcar a presença do paciente. Em Agenda, clique em Acessar no mês. A grade lista os horários de todos os profissionais, e o botão verde com o sinal de mais marca os horários vagos."
+ },
+ {
+  "audio": "02.wav",
+  "imagem": "04-buscar-paciente.png",
+  "texto": "Clique no sinal de mais do horário que você quer. A janela mostra o profissional, o dia e a hora. Digite o nome do paciente e clique na lupa. Depois, clique no nome do paciente, na lista, para selecioná-lo."
+ },
+ {
+  "audio": "03.wav",
+  "imagem": "05-dados-agendamento.png",
+  "texto": "Informe se o atendimento é particular, a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar."
+ },
+ {
+  "audio": "04.wav",
+  "imagem": "06-agendado.png",
+  "texto": "O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha."
+ },
+ {
+  "audio": "05.wav",
+  "imagem": "07-presenca.png",
+  "texto": "No dia da consulta, clique nas Opções da linha e escolha Presença. Em Situação, escolha Presente e salve."
+ },
+ {
+  "audio": "06.wav",
+  "imagem": "08-presente.png",
+  "texto": "A presença fica registrada na coluna Presença da agenda. Agora o atendimento está pronto para receber o pagamento."
+ }
+]
