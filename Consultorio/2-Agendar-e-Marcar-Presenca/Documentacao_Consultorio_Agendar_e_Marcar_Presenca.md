@@ -26,7 +26,7 @@ Passo 3. Informe se o atendimento é particular, a forma de atendimento, a espec
 
 _Passo 3_
 
-Passo 4. O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha.
+Passo 4. O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha. O sistema avisa que o horário já está ocupado e pede a sua confirmação.
 
 ![Passo 4](06-agendado.png)
 

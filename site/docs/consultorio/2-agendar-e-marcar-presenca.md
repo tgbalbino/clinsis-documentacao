@@ -33,7 +33,7 @@ Passo 2. Clique no sinal de mais do horário que você quer. A janela mostra o p
 Passo 3. Informe se o atendimento é particular, a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar.
 
 
-Passo 4. O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha.
+Passo 4. O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha. O sistema avisa que o horário já está ocupado e pede a sua confirmação.
 
 
 Passo 5. No dia da consulta, clique nas Opções da linha e escolha Presença. Em Situação, escolha Presente e salve.

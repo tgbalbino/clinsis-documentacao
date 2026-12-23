@@ -17,7 +17,7 @@
  {
   "audio": "04.wav",
   "imagem": "06-agendado.png",
-  "texto": "O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha."
+  "texto": "O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha. O sistema avisa que o horário já está ocupado e pede a sua confirmação."
  },
  {
   "audio": "05.wav",
