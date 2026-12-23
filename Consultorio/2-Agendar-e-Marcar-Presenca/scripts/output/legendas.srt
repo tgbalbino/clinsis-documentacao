@@ -1,0 +1,71 @@
+1
+00:00:00,400 --> 00:00:05,779
+Este treinamento mostra como agendar uma consulta e marcar a presença do paciente.
+
+2
+00:00:05,779 --> 00:00:08,141
+Em Agenda, clique em Acessar no mês.
+
+3
+00:00:08,141 --> 00:00:11,552
+A grade lista os horários de todos os profissionais,
+
+4
+00:00:11,552 --> 00:00:15,488
+e o botão verde com o sinal de mais marca os horários vagos.
+
+5
+00:00:16,588 --> 00:00:20,088
+Clique no sinal de mais do horário que você quer.
+
+6
+00:00:20,088 --> 00:00:23,444
+A janela mostra o profissional, o dia e a hora.
+
+7
+00:00:23,444 --> 00:00:26,515
+Digite o nome do paciente e clique na lupa.
+
+8
+00:00:26,515 --> 00:00:31,086
+Depois, clique no nome do paciente, na lista, para selecioná-lo.
+
+9
+00:00:32,186 --> 00:00:36,267
+Informe se o atendimento é particular, a forma de atendimento,
+
+10
+00:00:36,267 --> 00:00:40,019
+a especialidade e o tipo de marcação, e clique em Salvar.
+
+11
+00:00:41,119 --> 00:00:43,016
+O paciente aparece na linha do horário, com o profissional,
+
+12
+00:00:43,016 --> 00:00:43,916
+a especialidade e o celular.
+
+13
+00:00:43,916 --> 00:00:46,488
+Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente,
+
+14
+00:00:46,488 --> 00:00:47,131
+nas Opções da linha.
+
+15
+00:00:48,231 --> 00:00:53,125
+No dia da consulta, clique nas Opções da linha e escolha Presença.
+
+16
+00:00:53,125 --> 00:00:55,942
+Em Situação, escolha Presente e salve.
+
+17
+00:00:57,042 --> 00:01:00,768
+A presença fica registrada na coluna Presença da agenda.
+
+18
+00:01:00,768 --> 00:01:04,560
+Agora o atendimento está pronto para receber o pagamento.

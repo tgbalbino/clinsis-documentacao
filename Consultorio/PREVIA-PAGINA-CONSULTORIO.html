@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prévia — Manual de agenda para consultório</title>
+<style>
+  :root { --azul:#1f5f8b; --claro:#eef5fa; --texto:#222; --borda:#d6e2ec; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, Arial, sans-serif; color:var(--texto); background:#f6f8fa; line-height:1.55; }
+  .aviso { background:#fff3cd; color:#664d03; padding:8px 16px; font-size:13px; text-align:center; }
+  header { background:var(--azul); color:#fff; padding:28px 16px; }
+  header .in, main { max-width:860px; margin:0 auto; }
+  header h1 { margin:0 0 4px; font-size:26px; }
+  header p { margin:0; opacity:.9; }
+  main { padding:24px 16px 48px; }
+  .card { background:#fff; border:1px solid var(--borda); border-radius:10px; padding:20px 22px; margin-bottom:18px; }
+  h2 { margin:0 0 10px; color:var(--azul); font-size:20px; }
+  h3 { margin:0 0 6px; font-size:16px; }
+  ul { margin:6px 0 0; padding-left:22px; }
+  .passo { display:flex; gap:14px; }
+  .num { flex:0 0 36px; height:36px; border-radius:50%; background:var(--azul); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .video { margin-top:12px; border:1px dashed #9db8cc; background:var(--claro); border-radius:8px; height:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#4a6a82; font-size:14px; }
+  .video b { font-size:30px; }
+  .nota { background:var(--claro); border-left:4px solid var(--azul); padding:10px 14px; border-radius:4px; margin-top:10px; }
+  footer { text-align:center; color:#667; font-size:12px; padding:16px; }
+  .botoes { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+  .botoes span { background:#fff; color:var(--azul); border:1px solid var(--azul); padding:8px 14px; border-radius:6px; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="aviso">Prévia do rascunho (CLI-000101). O visual final seguirá o site de documentação; vídeos ainda não gravados.</div>
+<header><div class="in">
+  <h1>Agenda para consultório</h1>
+  <p>Agendar a consulta e receber o pagamento, em 3 passos.</p>
+</div></header>
+<main>
+
+  <div class="card">
+    <h2>Para quem é</h2>
+    <p>Consultórios e clínicas que só fazem consulta, com um ou mais profissionais. A agenda é mais simples: não tem as colunas de sessões. Convênio não faz parte deste guia.</p>
+  </div>
+
+  <div class="card">
+    <h2>Antes de começar: quem agenda e quem recebe</h2>
+    <ul>
+      <li>Quem agenda e recebe é a recepção ou quem atende (perfil <b>Atendente</b> ou <b>Administrador</b>).</li>
+      <li>O perfil <b>Profissional</b>, sozinho, não abre a tela de agendamento.</li>
+      <li><b>Se o médico mesmo agenda:</b> no cadastro de acessos, dê a ele um segundo perfil, Atendente. Para receber pela agenda, ligue também a permissão “Permite receber atendimento particular pela agenda”.</li>
+      <li><b>Se o médico só quer receber:</b> não precisa trocar de perfil. Com a permissão acima e o módulo Receituário ligado, ele recebe em Atendimento → Pacientes do dia, no botão Receber.</li>
+    </ul>
+    <div class="nota">Depois de mudar perfis ou permissões, quem está logado precisa sair e entrar de novo.</div>
+  </div>
+
+  <div class="card passo">
+    <div class="num">1</div>
+    <div style="flex:1">
+      <h3>Preparar a agenda do mês</h3>
+      <p>Crie a agenda do mês e defina os horários de cada profissional. Com mais de um profissional, repita para cada um.</p>
+      <div class="video"><b>▶</b>Vídeo 1 — Preparar a agenda do mês (cerca de 1 min)</div>
+    </div>
+  </div>
+
+  <div class="card passo">
+    <div class="num">2</div>
+    <div style="flex:1">
+      <h3>Agendar a consulta e marcar a presença</h3>
+      <p>Escolha o profissional, o dia e o horário, o paciente e o serviço (consulta). No dia, marque a presença do paciente.</p>
+      <div class="video"><b>▶</b>Vídeo 2 — Agendar e marcar presença (cerca de 1 min 30)</div>
+    </div>
+  </div>
+
+  <div class="card passo">
+    <div class="num">3</div>
+    <div style="flex:1">
+      <h3>Receber o pagamento</h3>
+      <ul>
+        <li><b>Pela recepção:</b> na linha do atendimento na agenda, use Receber, escolha a forma de pagamento e emita o recibo. A opção só aparece em atendimento particular.</li>
+        <li><b>Pelo médico:</b> em Pacientes do dia (lista só os pacientes dele no dia), botão Receber. Depois de pago aparece o selo <b>Pago</b>.</li>
+      </ul>
+      <div class="video"><b>▶</b>Vídeo 3 — Receber com recibo (cerca de 1 min 30)</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Observações</h2>
+    <ul>
+      <li>Convênio fica fora deste guia.</li>
+      <li>Quem não é administrador precisa da permissão de receber pela agenda.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Na página inicial da documentação (quando aberta fora do sistema)</h2>
+    <div class="botoes"><span>Consultório</span><span>Clínica com especialidades</span></div>
+  </div>
+
+</main>
+<footer>Documentação ClinSis — prévia</footer>
+</body>
+</html>

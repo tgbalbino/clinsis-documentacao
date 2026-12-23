@@ -1,0 +1,32 @@
+[
+ {
+  "audio": "01.wav",
+  "imagem": "09-menu-opcoes.png",
+  "texto": "Este treinamento mostra como receber o pagamento da consulta. Na recepção, clique nas Opções da linha do atendimento e escolha Receber. Essa opção aparece somente em atendimento particular."
+ },
+ {
+  "audio": "02.wav",
+  "imagem": "10-receber-preenchido.png",
+  "texto": "Confira o paciente, a data e o valor. Escolha o plano de contas, o centro de custo e a forma de pagamento, e confirme a conta financeira. Em seguida, clique em Receber."
+ },
+ {
+  "audio": "03.wav",
+  "imagem": "11-recebido.png",
+  "texto": "O sistema confirma que o recebimento foi registrado, e o botão Recibo permite emitir o recibo para o paciente."
+ },
+ {
+  "audio": "04.wav",
+  "imagem": "12-pacientes-do-dia.png",
+  "texto": "O médico também pode receber, sem usar a agenda. Em Atendimento, abra Pacientes do dia. A tela mostra somente os pacientes dele no dia. Para isso, ele precisa da permissão para receber atendimento particular pela agenda, e o módulo Receituário precisa estar ligado."
+ },
+ {
+  "audio": "05.wav",
+  "imagem": "13-medico-receber.png",
+  "texto": "Clique em Receber, na linha do paciente, escolha o plano de contas, o centro de custo e a forma de pagamento, e confirme."
+ },
+ {
+  "audio": "06.wav",
+  "imagem": "15-medico-pago.png",
+  "texto": "Depois de recebido, o paciente fica com o selo Pago na lista."
+ }
+]
