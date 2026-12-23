@@ -4,7 +4,7 @@ _Consultório: como abrir a agenda do mês e definir os horários dos profission
 
 Versão 1.0 — 23/12/2026
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/2uRIcCq8UAM](https://youtu.be/2uRIcCq8UAM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/0dhH4M8lZu8](https://youtu.be/0dhH4M8lZu8)
 
 ---
 
