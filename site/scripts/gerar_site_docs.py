@@ -12,6 +12,10 @@ DOCS = os.path.join(SITE, "docs")
 ROTINAS = [
     ("Manual-Base-ClinSis", "Base", "introducao", "Manual Base do ClinSis"),
 
+    ("Consultorio/1-Preparar-a-Agenda", "Consultório", "consultorio", "1. Preparar a Agenda"),
+    ("Consultorio/2-Agendar-e-Marcar-Presenca", "Consultório", "consultorio", "2. Agendar e Marcar Presença"),
+    ("Consultorio/3-Receber-o-Pagamento", "Consultório", "consultorio", "3. Receber o Pagamento"),
+
     ("Cadastro-de-Especialidades", "Cadastros Gerais", "cadastros", "Cadastro de Especialidades"),
     ("Cadastro-de-Servicos", "Cadastros Gerais", "cadastros", "Cadastro de Serviços"),
 
@@ -58,6 +62,9 @@ ROTINAS = [
 # Links do YouTube: preencha aqui quando os vídeos forem publicados.
 # Chave = pasta de origem; valor = url do vídeo com legenda (str) ou (url_com_legenda, url_sem_legenda)
 YOUTUBE_LINKS = {
+    "Consultorio/1-Preparar-a-Agenda": "https://youtu.be/2uRIcCq8UAM",
+    "Consultorio/2-Agendar-e-Marcar-Presenca": "https://youtu.be/_-0x3XWgAz8",
+    "Consultorio/3-Receber-o-Pagamento": "https://youtu.be/_YKAvjQQfkM",
     "Manual-Base-ClinSis": "https://youtu.be/6EkLcDxnevo",
     "Recebimento-na-Agenda": "https://youtu.be/XA8oCtDjmZ4",
     "Cadastro-Plano-de-Contas": "https://youtu.be/KJhezxjX10w",
@@ -136,6 +143,44 @@ INTRO_SITE = {
     "Conciliacao-Bancaria-OFX": "Confere o extrato do banco com os Movimentos Financeiros do ClinSis a partir de um arquivo OFX exportado do banco. O sistema sugere os pares e aponta divergências, garantindo que o saldo do sistema reflita o saldo real da conta.",
     "Dashboard-Financeiro-e-Fluxo-Caixa": "O Dashboard é um painel que reúne, numa única tela, os principais números de um período em indicadores, tabelas e gráficos, para que o gestor entenda a situação sem montar relatórios manualmente. O Dashboard Financeiro resume o que entrou, o que saiu, o resultado e o saldo de cada conta, com rankings e comparativo mensal. O Fluxo de Caixa mostra a movimentação por dia, semana ou mês e projeta o saldo futuro com base nas contas a pagar e a receber em aberto. Servem para acompanhar a saúde financeira, antecipar faltas de caixa e apoiar decisões. O manual explica cada indicador e de onde ele vem no sistema.",
 }
+
+GUIA_CONSULTORIO = """# Guia do Consultório
+
+Para consultórios e clínicas que só fazem consulta, com um ou mais profissionais. A agenda é mais simples: não tem as colunas de sessões. Convênio não faz parte deste guia.
+
+## Antes de começar: quem agenda e quem recebe
+
+- Quem agenda e recebe é a recepção ou quem atende (perfil Atendente ou Administrador).
+- O perfil Profissional, sozinho, não abre a tela de agendamento.
+- Se o médico mesmo agenda: no cadastro de acessos, dê a ele um segundo perfil, Atendente. Para receber pela agenda, ligue também a permissão "Permite receber atendimento particular pela agenda".
+- Se o médico só quer receber: não precisa trocar de perfil. Com a permissão acima e o módulo Receituário ligado, ele recebe em Atendimento → Pacientes do dia, no botão Receber.
+- Depois de mudar perfis ou permissões, quem está logado precisa sair e entrar de novo.
+
+## Passo 1 — Preparar a agenda do mês
+
+Crie a agenda do mês e defina os horários de cada profissional. Com mais de um profissional, repita para cada um.
+
+[Ver o passo a passo e o vídeo](1-preparar-a-agenda.md){ .md-button }
+
+## Passo 2 — Agendar a consulta e marcar a presença
+
+Escolha o profissional, o dia e o horário, o paciente e o serviço (consulta). No dia, marque a presença do paciente.
+
+[Ver o passo a passo e o vídeo](2-agendar-e-marcar-presenca.md){ .md-button }
+
+## Passo 3 — Receber o pagamento
+
+- Pela recepção: na linha do atendimento na agenda, use Receber, escolha a forma de pagamento e emita o recibo. A opção só aparece em atendimento particular.
+- Pelo médico: em Pacientes do dia (lista só os pacientes dele no dia), botão Receber. Depois de pago aparece o selo Pago.
+
+[Ver o passo a passo e o vídeo](3-receber-o-pagamento.md){ .md-button }
+
+## Observações
+
+- Convênio fica fora deste guia.
+- Quem não é administrador precisa da permissão de receber pela agenda.
+"""
+
 
 def slugify(nome):
     s = nome.lower()
@@ -248,7 +293,12 @@ def main():
                 continue  # o completo tem coluna técnica (banco/código): não é publicado para o usuário final
             shutil.copy2(os.path.join(origem, pdf), os.path.join(dest_assets, pdf))
 
-        pagina_slug = slugify(pasta)
+        pagina_slug = slugify(pasta.split("/")[-1])
+        if cat_slug == "consultorio" and cat_slug not in categorias:
+            os.makedirs(os.path.join(DOCS, cat_slug), exist_ok=True)
+            with open(os.path.join(DOCS, cat_slug, "index.md"), "w", encoding="utf-8") as f:
+                f.write(GUIA_CONSULTORIO)
+            categorias[cat_slug] = [categoria, [(f"{cat_slug}/index.md", "Guia do Consultório")]]
         pagina_dir = os.path.join(DOCS, cat_slug)
         os.makedirs(pagina_dir, exist_ok=True)
         pagina_path = os.path.join(pagina_dir, pagina_slug + ".md")
@@ -304,6 +354,9 @@ def main():
     with open(os.path.join(DOCS, "index.md"), "w", encoding="utf-8") as f:
         f.write("# Documentação de Rotinas do ClinSis\n\n")
         f.write("Central de manuais (PDF) e vídeos narrados de cada rotina do sistema, organizados por área.\n\n")
+        f.write("**Qual é o seu caso?**\n\n")
+        f.write("[Consultório](consultorio/index.md){ .md-button .md-button--primary } ")
+        f.write("[Clínica com especialidades](agenda/checkin.md){ .md-button }\n\n")
         for cat_slug, (nome, paginas) in categorias.items():
             f.write(f"## {nome}\n\n")
             for caminho, titulo_menu in paginas:
@@ -341,6 +394,7 @@ theme:
     - content.action.edit
 markdown_extensions:
   - admonition
+  - attr_list
   - tables
   - toc:
       permalink: true
