@@ -39,33 +39,37 @@ Informe se o atendimento é particular, a forma de atendimento,
 a especialidade e o tipo de marcação, e clique em Salvar.
 
 11
-00:00:41,119 --> 00:00:43,016
+00:00:41,119 --> 00:00:45,135
 O paciente aparece na linha do horário, com o profissional,
 
 12
-00:00:43,016 --> 00:00:43,916
+00:00:45,135 --> 00:00:47,041
 a especialidade e o celular.
 
 13
-00:00:43,916 --> 00:00:46,488
+00:00:47,041 --> 00:00:52,487
 Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente,
 
 14
-00:00:46,488 --> 00:00:47,131
+00:00:52,487 --> 00:00:53,849
 nas Opções da linha.
 
 15
-00:00:48,231 --> 00:00:53,125
-No dia da consulta, clique nas Opções da linha e escolha Presença.
+00:00:53,849 --> 00:00:58,682
+O sistema avisa que o horário já está ocupado e pede a sua confirmação.
 
 16
-00:00:53,125 --> 00:00:55,942
-Em Situação, escolha Presente e salve.
+00:00:59,782 --> 00:01:04,675
+No dia da consulta, clique nas Opções da linha e escolha Presença.
 
 17
-00:00:57,042 --> 00:01:00,768
-A presença fica registrada na coluna Presença da agenda.
+00:01:04,675 --> 00:01:07,493
+Em Situação, escolha Presente e salve.
 
 18
-00:01:00,768 --> 00:01:04,560
+00:01:08,593 --> 00:01:12,318
+A presença fica registrada na coluna Presença da agenda.
+
+19
+00:01:12,318 --> 00:01:16,110
 Agora o atendimento está pronto para receber o pagamento.

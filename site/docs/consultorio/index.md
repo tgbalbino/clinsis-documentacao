@@ -20,7 +20,7 @@ Crie a agenda do mês e defina os horários de cada profissional. Com mais de um
 
 Escolha o profissional, o dia e o horário, o paciente e o serviço (consulta). No dia, marque a presença do paciente.
 
-Para marcar outro paciente no mesmo horário, use **Encaixar outro paciente**, nas Opções da linha.
+Para marcar outro paciente no mesmo horário, use **Encaixar outro paciente**, nas Opções da linha. O sistema avisa que o horário já está ocupado e pede a sua confirmação.
 
 [Ver o passo a passo e o vídeo](2-agendar-e-marcar-presenca.md){ .md-button }
 
