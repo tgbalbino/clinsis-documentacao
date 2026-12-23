@@ -4,7 +4,7 @@ _Consultório: como agendar o paciente e marcar a presença_
 
 Versão 1.0 — 23/12/2026
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/0m2NHl_XXLw](https://youtu.be/0m2NHl_XXLw)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/8rVgMXTJW8U](https://youtu.be/8rVgMXTJW8U)
 
 ---
 
