@@ -31,6 +31,16 @@ Para marcar outro paciente no mesmo horário, use **Encaixar outro paciente**, n
 
 [Ver o passo a passo e o vídeo](3-receber-o-pagamento.md){ .md-button }
 
+## Quando um profissional vai se ausentar
+
+Para férias, congresso ou licença, cadastre a ausência em Tabelas Aux. → **Ausência do profissional**.
+
+- Clique em Novo, escolha o profissional, informe as datas de início e fim e, se quiser, o motivo.
+- Ao salvar, o sistema mostra os pacientes que já estavam marcados nesse período. Eles continuam marcados: remarque ou avise cada um.
+- Nesses dias o sistema não deixa marcar paciente nem criar horários para esse profissional.
+- Na agenda, o dia mostra o aviso "Ausente neste dia" com o nome do profissional.
+- Para cancelar a ausência, use a lixeira na mesma tela.
+
 ## Observações
 
 - Convênio fica fora deste guia.
