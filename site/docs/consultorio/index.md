@@ -41,6 +41,16 @@ Para férias, congresso ou licença, cadastre a ausência em Tabelas Aux. → **
 - Na agenda, o dia mostra o aviso "Ausente neste dia" com o nome do profissional.
 - Para cancelar a ausência, use a lixeira na mesma tela.
 
+## Fila de espera
+
+Para anotar quem quer uma vaga e ainda não tem horário, use Tabelas Aux. → **Fila de espera**.
+
+- Clique em Novo e informe o nome, o celular, o profissional (ou "qualquer profissional"), a prioridade e uma observação.
+- A lista mostra primeiro quem tem prioridade alta e, depois, quem espera há mais tempo.
+- Quando abrir uma vaga, use o botão do WhatsApp: ele abre a conversa com a mensagem pronta. O envio é sempre feito por você.
+- Se a pessoa for marcada, use "Agendado" para tirá-la da fila. Para apagar, use a lixeira.
+- Na agenda, uma faixa mostra quantas pessoas aguardam e com qual profissional, com o link "Abrir a fila".
+
 ## Observações
 
 - Convênio fica fora deste guia.
