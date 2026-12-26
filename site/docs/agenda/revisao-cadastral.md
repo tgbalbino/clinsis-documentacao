@@ -19,7 +19,7 @@ Mantém endereço e contato dos pacientes atualizados: lista de pendentes, aviso
 
 _Como manter endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda e no check-in_
 
-Versão 1.0 — 16/10/2026
+Versão 1.0 — 26/12/2026
 
 Cadastro desatualizado atrapalha a clínica: telefone que não atende, lembrete que não chega, cobrança enviada para o endereço errado. O módulo Revisão cadastral ajuda a manter o cadastro do paciente em dia, com foco em endereço e contato. Ele mostra, numa lista, quem precisa de revisão, e avisa na agenda do dia, no check-in e no próprio cadastro do paciente. O prazo para sugerir uma nova revisão (em dias) é um parâmetro da clínica. O módulo vem desligado e é liberado por clínica pela Área do Administrador.
 
@@ -46,12 +46,12 @@ O módulo é liberado por clínica, como os demais módulos do ClinSis. Na Área
 
 ## Como definir o prazo (parâmetro)
 
-Em Tabelas Aux. → Parâmetros existe o parâmetro RevisaoCadastralDias, que define de quantos em quantos dias o cadastro deve ser revisado. O padrão é 365 dias. Aceita de 30 a 1.825 dias; um valor vazio, inválido ou fora dessa faixa volta ao padrão. Clique no lápis amarelo para alterar.
+Em Configurações → Parâmetros existe o parâmetro RevisaoCadastralDias, que define de quantos em quantos dias o cadastro deve ser revisado. O padrão é 365 dias. Aceita de 30 a 1.825 dias; um valor vazio, inválido ou fora dessa faixa volta ao padrão. Clique no lápis amarelo para alterar.
 
 
 ## Lista de pacientes para revisar
 
-Com o módulo ligado, aparece o menu Paciente → Revisão cadastral (para atendente e administrador). A lista mostra os pacientes ativos pendentes, dos mais antigos para os mais recentes, com nome, CPF, contato, data da última revisão (e quantos dias faz) e o motivo. No canto direito ficam o prazo em vigor e o total de pacientes.
+Com o módulo ligado, aparece o botão Revisão cadastral no alto de Cadastros → Pacientes (para atendente e administrador). A lista mostra os pacientes ativos pendentes, dos mais antigos para os mais recentes, com nome, CPF, contato, data da última revisão (e quantos dias faz) e o motivo. No canto direito ficam o prazo em vigor e o total de pacientes.
 
 
 Para trabalhar um grupo de cada vez, use o filtro Motivo: Revisão vencida ou nunca feita, Endereço incompleto ou Sem celular, telefone ou e-mail. Também dá para buscar pelo nome.

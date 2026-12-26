@@ -19,7 +19,7 @@ Prepara o prontuário eletrônico antes do uso pelos profissionais: Tipos de pro
 
 _Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem_
 
-Versão 2.0 — 12/12/2026
+Versão 2.0 — 26/12/2026
 
 Antes de um profissional preencher um prontuário, a clínica precisa definir quais tipos de prontuário existem (Anamnese, Evolução, Relatório...) e quais campos cada tipo tem (as alíneas). Este manual explica essas duas configurações, feitas pelo administrador, e os Textos padrão, que cada profissional cria para agilizar o preenchimento. O uso do dia a dia (criar, preencher, finalizar) e a auditoria estão em manuais próprios.
 
@@ -30,15 +30,15 @@ Antes de um profissional preencher um prontuário, a clínica precisa definir qu
 
 | Configuração | Quem faz | Onde |
 |---|---|---|
-| Tipo de prontuário | Administrador | Menu Prontuário → Tipos |
-| Alíneas do tipo (os campos) | Administrador | Menu Prontuário → Alíneas |
+| Tipo de prontuário | Administrador | Configurações → Tipos de Prontuário |
+| Alíneas do tipo (os campos) | Administrador | Configurações → Alíneas do Prontuário |
 | Texto padrão | Cada profissional (são pessoais) | Menu Prontuário → Textos padrão (área do profissional) |
 
 A ordem natural é: 1) criar o Tipo, 2) cadastrar as Alíneas dele, 3) cada profissional cria seus Textos padrão. Só depois o profissional consegue criar e preencher prontuários daquele tipo. As telas só aparecem se o módulo Prontuário estiver ligado para a clínica.
 
 ## 1. Tipos de prontuário
 
-Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Prontuário → Tipos (perfil administrador).
+Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Configurações → Tipos de Prontuário (perfil administrador).
 
 
 Novo: informe o nome do tipo e, se quiser, a Descrição/Instruções (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.
@@ -62,7 +62,7 @@ Excluir (botão vermelho): pede confirmação. Não é possível excluir um tipo
 
 ## 2. Alíneas
 
-A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Prontuário → Alíneas (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.
+A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Configurações → Alíneas do Prontuário (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.
 
 
 | Tipo de campo | Como o profissional preenche |
@@ -107,7 +107,7 @@ Com um tipo filtrado, o botão Pré-visualizar prontuário (acima da lista) most
 
 ## 2.2 Clonar um tipo de prontuário
 
-Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Prontuário → Tipos. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.
+Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Configurações → Tipos de Prontuário. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.
 
 
 
@@ -116,7 +116,7 @@ Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone d
 
 Excluir uma alínea que já tem respostas apenas a desativa: ela deixa de aparecer em prontuários novos e os já preenchidos continuam como estavam. Renomear o título de uma alínea não altera os prontuários já finalizados: ao finalizar, o sistema grava o título e a descrição das opções marcadas daquele momento.
 
-Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Tabelas Aux. → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.
+Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Configurações → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.
 
 ## 3. Textos padrão
 

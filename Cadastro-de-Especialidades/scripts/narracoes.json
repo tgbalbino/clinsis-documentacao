@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-lista-especialidades.png",
-  "texto": "O cadastro de Especialidade tem duas configurações que mudam o comportamento de outras telas do sistema: Tipo de Cobrança e Relatório Compartilhado de Prontuários. Fica em Tabelas Auxiliares, Especialidade. No alto da lista ficam o botão azul Novo, o botão Filtros, com contador e X para limpar, e o botão de atualizar. Só a lista rola."
+  "texto": "O cadastro de Especialidade tem duas configurações que mudam o comportamento de outras telas do sistema: Tipo de Cobrança e Relatório Compartilhado de Prontuários. Fica em Configurações, Especialidade. No alto da lista ficam o botão azul Novo, o botão Filtros, com contador e X para limpar, e o botão de atualizar. Só a lista rola."
  },
  {
   "audio": "02.wav",

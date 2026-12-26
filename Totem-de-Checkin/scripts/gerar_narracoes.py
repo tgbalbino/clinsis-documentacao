@@ -11,7 +11,7 @@ itens = [
      "ele, registra a chegada sozinho, sem usuário e senha, informando o CPF e a data de nascimento. A recepção vê o aviso "
      "na agenda. O totem só avisa a chegada: o check-in com pagamento continua sendo feito pela recepção."),
     ("01-configuracao.png",
-     "O recurso vem desligado. O administrador abre Tabelas Auxiliares, Totem de check-in, marca Ativar o totem nesta "
+     "O recurso vem desligado. O administrador abre Configurações, Totem de check-in, marca Ativar o totem nesta "
      "clínica e ajusta, se precisar, a janela de horário: por padrão, o paciente pode registrar a chegada até sessenta "
      "minutos antes e até trinta minutos depois do horário marcado. Também dá para definir a inatividade, a validade da "
      "autorização, as tentativas erradas antes do bloqueio e a mensagem para Plano Próprio. Depois, é só salvar."),

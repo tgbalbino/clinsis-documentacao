@@ -14,10 +14,10 @@ itens = [
      "Antes de começar, a permissão. O administrador já pode receber. Para os demais usuários, em Cadastros, Acessos, "
      "Permissões, adicione a permissão de receber atendimento particular pela agenda."),
     ("02-tab-cobranca.png",
-     "O valor do atendimento vem da tabela de cobrança, em Tabelas Auxiliares. Vale primeiro o valor do profissional na "
+     "O valor do atendimento vem da tabela de cobrança, em Configurações. Vale primeiro o valor do profissional na "
      "especialidade e, se não houver, o valor da especialidade."),
     ("01-parametros.png",
-     "Em Tabelas Auxiliares, Parâmetros, é possível deixar escolhidos o plano de contas, o centro de custo, a conta "
+     "Em Configurações, Parâmetros, é possível deixar escolhidos o plano de contas, o centro de custo, a conta "
      "financeira e a forma de pagamento. Assim o recebimento fica muito mais rápido."),
     ("04-menu-receber.png",
      "Na Agenda, abra o menu de três pontos da linha e clique em Receber. A opção aparece somente nos atendimentos "

@@ -19,7 +19,7 @@ As especialidades definem a área de atuação de cada profissional e influencia
 
 _"Tipo de Cobrança" e "Relatório Compartilhado(Prontuários)" explicados com exemplos_
 
-Versão 1.1 — 29/09/2026
+Versão 1.1 — 26/12/2026
 
 O cadastro de Especialidade (Psicologia, Fisioterapia, Fonoaudiologia, etc.) tem duas configurações que mudam o comportamento de outras partes do sistema, mas cujo efeito nem sempre é óbvio pelo nome: Tipo de Cobrança (usada só no Pagamento de Profissionais) e Relatório Compartilhado(Prontuários) (usada só no Prontuário). Este manual explica as duas em detalhe, com exemplos.
 
@@ -32,7 +32,7 @@ A lista de Especialidades tem, no alto, o botão azul Novo (em destaque), o bot�
 
 ## Onde fica o cadastro
 
-Acesso em Tabelas Aux. → Especialidade (rota aux/especialidade). Além de Descrição, Abreviação e Ativo, cada especialidade tem os dois campos explicados abaixo — que não afetam o cadastro em si, e sim como outras telas do sistema se comportam para os atendimentos daquela especialidade.
+Acesso em Configurações → Especialidade (rota aux/especialidade). Além de Descrição, Abreviação e Ativo, cada especialidade tem os dois campos explicados abaixo — que não afetam o cadastro em si, e sim como outras telas do sistema se comportam para os atendimentos daquela especialidade.
 
 
 

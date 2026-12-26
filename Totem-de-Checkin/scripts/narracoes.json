@@ -7,7 +7,7 @@
  {
   "audio": "02.wav",
   "imagem": "01-configuracao.png",
-  "texto": "O recurso vem desligado. O administrador abre Tabelas Auxiliares, Totem de check-in, marca Ativar o totem nesta clínica e ajusta, se precisar, a janela de horário: por padrão, o paciente pode registrar a chegada até sessenta minutos antes e até trinta minutos depois do horário marcado. Também dá para definir a inatividade, a validade da autorização, as tentativas erradas antes do bloqueio e a mensagem para Plano Próprio. Depois, é só salvar."
+  "texto": "O recurso vem desligado. O administrador abre Configurações, Totem de check-in, marca Ativar o totem nesta clínica e ajusta, se precisar, a janela de horário: por padrão, o paciente pode registrar a chegada até sessenta minutos antes e até trinta minutos depois do horário marcado. Também dá para definir a inatividade, a validade da autorização, as tentativas erradas antes do bloqueio e a mensagem para Plano Próprio. Depois, é só salvar."
  },
  {
   "audio": "03.wav",

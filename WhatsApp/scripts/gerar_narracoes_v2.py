@@ -9,8 +9,8 @@ itens = [
     ("00-painel-whatsapp.png",
      "O ClinSis avisa os pacientes por WhatsApp de várias formas. No envio manual, a recepção abre o WhatsApp com a mensagem "
      "pronta e envia com um clique. No envio automático, o sistema usa a API oficial da Meta para enviar o lembrete do dia "
-     "seguinte, uma mensagem para quem faltou e, se a clínica quiser, campanhas de marketing. A configuração fica em Tabelas "
-     "Auxiliares, WhatsApp Meta, e só o administrador acessa."),
+     "seguinte, uma mensagem para quem faltou e, se a clínica quiser, campanhas de marketing. A configuração fica em "
+     "Configurações, WhatsApp Meta, e só o administrador acessa."),
     ("01-manual-lembretes-do-dia.png",
      "No envio manual, abra Enviar lembretes, escolha a data e veja os pacientes agendados com seus horários. Clique em Enviar "
      "e o WhatsApp abre com a mensagem pronta. O envio é feito por você e só é liberado para hoje e para amanhã. O texto da "

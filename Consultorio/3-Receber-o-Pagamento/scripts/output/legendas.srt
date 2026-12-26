@@ -35,33 +35,33 @@ O sistema confirma que o recebimento foi registrado,
 e o botão Recibo permite emitir o recibo para o paciente.
 
 10
-00:00:35,418 --> 00:00:38,707
+00:00:35,418 --> 00:00:38,729
 O médico também pode receber, sem usar a agenda.
 
 11
-00:00:38,707 --> 00:00:41,311
-Em Atendimento, abra Pacientes do dia.
+00:00:38,729 --> 00:00:40,868
+No menu, abra Pacientes do dia.
 
 12
-00:00:41,311 --> 00:00:44,532
+00:00:40,868 --> 00:00:44,110
 A tela mostra somente os pacientes dele no dia.
 
 13
-00:00:44,532 --> 00:00:50,288
+00:00:44,110 --> 00:00:49,906
 Para isso, ele precisa da permissão para receber atendimento particular pela agenda,
 
 14
-00:00:50,288 --> 00:00:53,303
+00:00:49,906 --> 00:00:52,941
 e o módulo Receituário precisa estar ligado.
 
 15
-00:00:54,403 --> 00:00:58,931
+00:00:54,041 --> 00:00:58,569
 Clique em Receber, na linha do paciente, escolha o plano de contas,
 
 16
-00:00:58,931 --> 00:01:02,512
+00:00:58,569 --> 00:01:02,151
 o centro de custo e a forma de pagamento, e confirme.
 
 17
-00:01:03,612 --> 00:01:08,024
+00:01:03,251 --> 00:01:07,662
 Depois de recebido, o paciente fica com o selo Pago na lista.

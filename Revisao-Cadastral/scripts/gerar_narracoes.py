@@ -6,13 +6,10 @@ import os
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 itens = [
+    ("00-pacientes-botao-revisao.png",
+     "Este treinamento mostra a Revisão cadastral de pacientes do ClinSis. O objetivo é manter o endereço e o contato dos pacientes atualizados. Primeiro, o administrador do sistema libera o módulo para a clínica, na Área do Administrador, no cadastro da clínica, e os usuários entram de novo no sistema. Com o módulo ligado, aparece o botão Revisão cadastral no alto da lista de pacientes, em Cadastros, Pacientes."),
     ("02-lista.png",
-     "Este treinamento mostra a Revisão cadastral de pacientes do ClinSis. O objetivo é manter o endereço e o contato "
-     "dos pacientes atualizados. Primeiro, o administrador do sistema libera o módulo para a clínica, na Área do "
-     "Administrador, no cadastro da clínica, e os usuários entram de novo no sistema. Com o módulo ligado, aparece no "
-     "menu Paciente a opção Revisão cadastral. A lista mostra os pacientes ativos que precisam de revisão, do mais "
-     "antigo para o mais recente, com o motivo de cada um. No canto, o prazo em vigor: trezentos e sessenta e cinco "
-     "dias, e o total de pacientes pendentes."),
+     "A lista de revisão mostra os pacientes ativos que precisam de revisão, do mais antigo para o mais recente, com o motivo de cada um. No canto, o prazo em vigor: trezentos e sessenta e cinco dias, e o total de pacientes pendentes."),
     ("03-filtro-endereco.png",
      "Um paciente precisa de revisão em três situações: quando a última revisão passou do prazo ou nunca foi feita, "
      "selo amarelo; quando o endereço está incompleto, selo vermelho; ou quando não tem nenhum celular, telefone ou "
@@ -22,7 +19,7 @@ itens = [
      "E aqui, os pacientes sem celular, telefone ou e-mail. Também é possível buscar pelo nome. O botão com o lápis, em "
      "cada linha, abre o cadastro do paciente."),
     ("05-parametro.png",
-     "O prazo é um parâmetro da clínica. Em Tabelas Auxiliares, Parâmetros, o parâmetro Revisão Cadastral Dias define de "
+     "O prazo é um parâmetro da clínica. Em Configurações, Parâmetros, o parâmetro Revisão Cadastral Dias define de "
      "quantos em quantos dias o cadastro deve ser revisado. O padrão é trezentos e sessenta e cinco dias, e aceita de "
      "trinta a mil oitocentos e vinte e cinco. Clique no lápis amarelo para alterar."),
     ("06-agenda-selo.png",
@@ -47,7 +44,7 @@ itens = [
      "revisão, e só aparecem na lista os pacientes ativos."),
 ]
 
-saida = [{"audio": f"{i:02d}.wav", "imagem": img, "texto": txt} for i, (img, txt) in enumerate(itens, 1)]
+saida = [{"audio": f"{i:02d}.wav", "imagem": img, "texto": txt} for i, (img, txt) in enumerate(itens)]
 with open(os.path.join(BASE, "narracoes.json"), "w", encoding="utf-8") as f:
     json.dump(saida, f, ensure_ascii=False, indent=1)
 print(len(saida), "trechos")

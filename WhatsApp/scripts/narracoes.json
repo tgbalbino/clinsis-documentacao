@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-painel-whatsapp.png",
-  "texto": "O ClinSis avisa os pacientes por WhatsApp de várias formas. No envio manual, a recepção abre o WhatsApp com a mensagem pronta e envia com um clique. No envio automático, o sistema usa a API oficial da Meta para enviar o lembrete do dia seguinte, uma mensagem para quem faltou e, se a clínica quiser, campanhas de marketing. A configuração fica em Tabelas Auxiliares, WhatsApp Meta, e só o administrador acessa."
+  "texto": "O ClinSis avisa os pacientes por WhatsApp de várias formas. No envio manual, a recepção abre o WhatsApp com a mensagem pronta e envia com um clique. No envio automático, o sistema usa a API oficial da Meta para enviar o lembrete do dia seguinte, uma mensagem para quem faltou e, se a clínica quiser, campanhas de marketing. A configuração fica em Configurações, WhatsApp Meta, e só o administrador acessa."
  },
  {
   "audio": "02.wav",

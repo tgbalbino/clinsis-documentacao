@@ -19,7 +19,7 @@ Tela da portaria onde o paciente, ou o responsável, registra a chegada sozinho 
 
 _O paciente (ou o responsável) registra a chegada sozinho na portaria, com CPF e data de nascimento_
 
-Versão 1.0 — 16/10/2026
+Versão 1.0 — 26/12/2026
 
 O Totem de check-in é a tela da portaria onde o paciente, ou o responsável por ele, registra a chegada sem usuário e senha: basta informar o CPF e a data de nascimento. A recepção vê um selo verde com o horário da chegada ao lado do nome do paciente na Agenda do dia. O totem apenas avisa a chegada: o Check-in da recepção (pagamento, Plano Próprio) continua sendo feito normalmente. O recurso vem desligado e é ativado pelo administrador da clínica.
 
@@ -30,7 +30,7 @@ O Totem de check-in é a tela da portaria onde o paciente, ou o responsável por
 
 | O que | Onde | Quem acessa |
 |---|---|---|
-| Ativar e configurar o totem | Menu Tabelas Aux. → Totem de check-in (/totem/configuracao) | Somente Administrador |
+| Ativar e configurar o totem | Menu Configurações → Totem de check-in (/totem/configuracao) | Somente Administrador |
 | Tela do totem (a que o paciente usa) | /totem, aberta no equipamento da portaria | Sem login (precisa ser autorizada uma vez) |
 | Autorizar um totem | /totem/autorizar, aberta pelo QR code lido no celular do administrador | Somente Administrador logado |
 | Ver quem chegou | Selo verde com o horário, antes do nome do paciente, na Agenda do dia | Recepção e demais usuários da agenda |
@@ -46,7 +46,7 @@ O Totem de check-in é a tela da portaria onde o paciente, ou o responsável por
 
 ## Passo 1: ativar e configurar (administrador)
 
-Entre com um usuário Administrador, abra Tabelas Aux. → Totem de check-in, marque Ativar o totem nesta clínica, ajuste os valores se precisar e clique em Salvar.
+Entre com um usuário Administrador, abra Configurações → Totem de check-in, marque Ativar o totem nesta clínica, ajuste os valores se precisar e clique em Salvar.
 
 
 | Campo | Para que serve | Padrão |

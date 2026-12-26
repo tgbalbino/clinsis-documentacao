@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "01-config-formas.png",
-  "texto": "Quando o paciente paga com cheque ou com cartão de crédito, o título é quitado na hora, mas o dinheiro só chega à conta da clínica dias depois. O ClinSis controla esse intervalo. Em Tabelas Auxiliares, Formas de Pagamento, cada forma escolhe o seu comportamento: o dinheiro entra na hora, o cheque aguarda a compensação, e o cartão é repassado em parcelas pelo banco."
+  "texto": "Quando o paciente paga com cheque ou com cartão de crédito, o título é quitado na hora, mas o dinheiro só chega à conta da clínica dias depois. O ClinSis controla esse intervalo. Em Configurações, Formas de Pagamento, cada forma escolhe o seu comportamento: o dinheiro entra na hora, o cheque aguarda a compensação, e o cartão é repassado em parcelas pelo banco."
  },
  {
   "audio": "02.wav",

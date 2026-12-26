@@ -15,6 +15,11 @@
   "texto": "O fluxo segue uma ordem natural: primeiro os cadastros, depois a agenda, em seguida o atendimento e o prontuário, e por fim o financeiro, com Contas a Receber e Contas a Pagar."
  },
  {
+  "audio": "03b.wav",
+  "imagem": "a02-configuracoes.png",
+  "texto": "As telas de configuração, como Especialidade, Horários, Formas de Pagamento e Plano de Contas, ficam juntas na página Configurações, que só o administrador acessa. Use a busca no alto para encontrar a que você precisa."
+ },
+ {
   "audio": "04.wav",
   "imagem": "f05-contas-receber.png",
   "texto": "O atendimento gera cobranças, que viram Contas a Receber. Já as despesas e o pagamento dos profissionais viram Contas a Pagar."
@@ -27,7 +32,7 @@
  {
   "audio": "06.wav",
   "imagem": "c04-profissional-lista.png",
-  "texto": "Em Cadastros, Profissional, Listar, você vê todos os profissionais. Os inativos aparecem em vermelho, e o filtro Ativo pode mostrar ativos, inativos ou ambos. O botão Novo abre o cadastro, que pede CPF, nome, locação e o nome que aparecerá na agenda. Os campos com asterisco são obrigatórios. Na coluna Acesso, o ícone azul libera o login do profissional com um clique."
+  "texto": "Em Cadastros, Profissionais, você vê todos os profissionais. Os inativos aparecem em vermelho, e o filtro Ativo pode mostrar ativos, inativos ou ambos. O botão Novo abre o cadastro, que pede CPF, nome, locação e o nome que aparecerá na agenda. Os campos com asterisco são obrigatórios. Na coluna Acesso, o ícone azul libera o login do profissional com um clique."
  },
  {
   "audio": "07.wav",
@@ -62,7 +67,7 @@
  {
   "audio": "13.wav",
   "imagem": "b03-gerar-horarios.png",
-  "texto": "Em Tabelas Auxiliares, Horários, cadastre os horários da clínica. Use Gerar Horários para criar tudo de uma vez, informando início, fim e intervalo."
+  "texto": "Em Configurações, Horários, cadastre os horários da clínica. Use Gerar Horários para criar tudo de uma vez, informando início, fim e intervalo."
  },
  {
   "audio": "14.wav",
