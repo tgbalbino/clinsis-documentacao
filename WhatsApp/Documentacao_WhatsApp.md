@@ -6,7 +6,7 @@ Versão 2.0 — 26/12/2026
 
 O ClinSis avisa os pacientes de seus agendamentos por WhatsApp de duas formas: o envio manual, em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o envio automático pela API oficial da Meta (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte e o paciente confirma ou avisa que não poderá ir por um link. Este documento explica as duas formas, o que a clínica precisa ter na Meta, como configurar, como acompanhar e os erros mais comuns.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/3fuqBFBW-rE](https://youtu.be/3fuqBFBW-rE)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/bOUC9NmIjUU](https://youtu.be/bOUC9NmIjUU)
 
 ---
 

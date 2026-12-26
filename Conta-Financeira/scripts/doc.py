@@ -15,7 +15,7 @@ VERSAO = '1.2'
 DATA = '26/12/2026'
 TITULO = "Cadastro de Conta Financeira"
 SUBTITULO = "O que é, onde é usada e a validação Conta Financeira x Forma de Pagamento"
-VIDEO_NOME = "https://youtu.be/m-j4pqukoHg"
+VIDEO_NOME = "https://youtu.be/ZREoGP_8RwU"
 INTRO = ('A <b>Conta Financeira</b> é o "cofre" onde o dinheiro da clínica realmente entra e sai: '
          'uma conta bancária (Banco do Brasil, Sicoob, etc.) ou o próprio caixa em dinheiro. '
          'Toda baixa (recebimento ou pagamento) informa em qual conta o valor caiu ou de qual conta '

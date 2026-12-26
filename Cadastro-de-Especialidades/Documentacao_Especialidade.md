@@ -6,7 +6,7 @@ Versão 1.1 — 26/12/2026
 
 O cadastro de Especialidade (Psicologia, Fisioterapia, Fonoaudiologia, etc.) tem duas configurações que mudam o comportamento de outras partes do sistema, mas cujo efeito nem sempre é óbvio pelo nome: Tipo de Cobrança (usada só no Pagamento de Profissionais) e Relatório Compartilhado(Prontuários) (usada só no Prontuário). Este manual explica as duas em detalhe, com exemplos.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/mtXmqvbPCkM](https://youtu.be/mtXmqvbPCkM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/lJr1UtTedVs](https://youtu.be/lJr1UtTedVs)
 
 ---
 

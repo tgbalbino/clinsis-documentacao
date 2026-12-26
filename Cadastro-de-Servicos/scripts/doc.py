@@ -14,7 +14,7 @@ VERSAO = '1.2'
 DATA = '26/12/2026'
 TITULO = "Cadastro de Serviços"
 SUBTITULO = "Para que serve e onde é utilizado (Configurações → Serviços)"
-VIDEO_NOME = "https://youtu.be/Zk-GdESYkls"
+VIDEO_NOME = "https://youtu.be/wgygSlWW4OM"
 INTRO = ('Um <b>Serviço</b> é um item simples de "nome + valor" — como um item de tabela de valores — '
          'usado como base para montar os itens de um <b>Contrato</b>. Este manual explica o cadastro e, '
          'principalmente, onde ele entra em uso dentro do sistema.')

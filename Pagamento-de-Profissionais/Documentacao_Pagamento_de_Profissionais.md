@@ -6,7 +6,7 @@ Versão 1.2 — 26/12/2026
 
 Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Configurações → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/PkvsWwKU2nM](https://youtu.be/PkvsWwKU2nM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/H0T2N9hpmhQ](https://youtu.be/H0T2N9hpmhQ)
 
 ---
 

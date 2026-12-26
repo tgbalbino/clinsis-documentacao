@@ -4,7 +4,7 @@ _Consultório: como receber o pagamento da consulta pela recepção ou pelo méd
 
 Versão 1.0 — 23/12/2026
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/TixlAJQDYMU](https://youtu.be/TixlAJQDYMU)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/Mm7l_k6n0GE](https://youtu.be/Mm7l_k6n0GE)
 
 ---
 

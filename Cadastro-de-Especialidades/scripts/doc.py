@@ -15,7 +15,7 @@ VERSAO = '1.1'
 DATA = '26/12/2026'
 TITULO = "Cadastro de Especialidades"
 SUBTITULO = '"Tipo de Cobrança" e "Relatório Compartilhado(Prontuários)" explicados com exemplos'
-VIDEO_NOME = "https://youtu.be/mtXmqvbPCkM"
+VIDEO_NOME = "https://youtu.be/lJr1UtTedVs"
 INTRO = ('O cadastro de <b>Especialidade</b> (Psicologia, Fisioterapia, Fonoaudiologia, etc.) tem duas '
          'configurações que mudam o comportamento de outras partes do sistema, mas cujo efeito nem '
          'sempre é óbvio pelo nome: <b>Tipo de Cobrança</b> (usada só no Pagamento de Profissionais) e '

@@ -6,7 +6,7 @@ Versão 2.0 — 26/12/2026
 
 Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/Xwv05xvsi5U](https://youtu.be/Xwv05xvsi5U)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/sHyju8s_TtU](https://youtu.be/sHyju8s_TtU)
 
 ---
 
