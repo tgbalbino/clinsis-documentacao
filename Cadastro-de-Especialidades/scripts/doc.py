@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.1'
-DATA = '29/09/2026'
+DATA = '26/12/2026'
 TITULO = "Cadastro de Especialidades"
 SUBTITULO = '"Tipo de Cobrança" e "Relatório Compartilhado(Prontuários)" explicados com exemplos'
 VIDEO_NOME = "https://youtu.be/mtXmqvbPCkM"
@@ -29,7 +29,7 @@ blocks = [
     ('h2', 'Barra de ações'),
  ('p', 'A lista de Especialidades tem, no alto, o botão azul <b>Novo</b> (em destaque), o botão <b>Filtros</b> — com contador de filtros aplicados e um <b>✕</b> para limpar tudo — e o botão de <b>Atualizar</b>, só com o ícone. Só a lista rola; o título e a barra de ações ficam sempre visíveis. A coluna "Relatório Compartilhado" mostra o nível configurado em cada especialidade.'),
  ('h2', 'Onde fica o cadastro'),
-    ('p', 'Acesso em <b>Tabelas Aux. → Especialidade</b> (rota <i>aux/especialidade</i>). Além de '
+    ('p', 'Acesso em <b>Configurações → Especialidade</b> (rota <i>aux/especialidade</i>). Além de '
           'Descrição, Abreviação e Ativo, cada especialidade tem os dois campos explicados abaixo — '
           'que <b>não afetam o cadastro em si</b>, e sim como outras telas do sistema se comportam para '
           'os atendimentos daquela especialidade.'),

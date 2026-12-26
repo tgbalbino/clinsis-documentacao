@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '12/12/2026'
+DATA = '26/12/2026'
 TITULO = 'Contrato com Assinatura Digital (D4Sign)'
 SUBTITULO = 'Envio para assinatura eletrônica, acompanhamento e fechamento automático'
 VIDEO_NOME = "https://youtu.be/Xwv05xvsi5U"
@@ -23,7 +23,7 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
 
 blocks = [('aviso', 'Para o contrato poder ser fechado/enviado para assinatura, a clínica também precisa ter um Layout de Contrato ativo configurado (o modelo/template que vira o PDF enviado à D4Sign) — veja o manual separado "Layout de Contrato" para essa configuração.'),
  ('h2', 'Configuração prévia (feita uma vez pela equipe técnica)'),
- ('p', 'Antes de qualquer contrato poder ser enviado para assinatura, a integração precisa estar configurada em Tabelas Aux. → D4Sign (rota /aux/d4sign): token de acesso da conta D4Sign, UUID do cofre onde os documentos são guardados, ambiente (Sandbox para testes ou Produção) e a URL pública do webhook — o endereço que a D4Sign chama de volta para avisar o ClinSis quando algo acontece com a assinatura (documento visualizado, assinado, finalizado, cancelado).'),
+ ('p', 'Antes de qualquer contrato poder ser enviado para assinatura, a integração precisa estar configurada em Configurações → D4Sign (rota /aux/d4sign): token de acesso da conta D4Sign, UUID do cofre onde os documentos são guardados, ambiente (Sandbox para testes ou Produção) e a URL pública do webhook — o endereço que a D4Sign chama de volta para avisar o ClinSis quando algo acontece com a assinatura (documento visualizado, assinado, finalizado, cancelado).'),
  ('img', '00-config-d4sign.png', 'Tela de Configuração D4Sign: no topo o resumo (Integração Ativa, Conexão Homologada, Ativação Pronta), abas Configuração/Status/Auditoria e, na aba Configuração, ambiente Sandbox/Produção, credenciais salvas (campos em branco mantêm o valor salvo), cofre de documentos e webhook.'),
  ('p', 'A tela tem três abas. <b>Configuração</b> traz os dados acima. <b>Status</b> mostra a <b>Conexão</b> (botão <b>Testar conexão</b> e a data da última validação), a <b>Prontidão para ativação</b> (configuração, armazenamento, retenção da auditoria e ativação, com o botão Verificar) '
         'e o <b>Monitoramento automático</b> (situação, intervalo em minutos, quantos documentos foram processados e falhas). <b>Auditoria</b> lista as chamadas do webhook recebidas, com filtros por documento, datas, status HTTP (200 processado, 400 payload inválido, 401 HMAC inválido, 404 não encontrado, 429 limite excedido, 500 erro interno) e quantidade.'),

@@ -2,7 +2,7 @@
 
 _Envio para assinatura eletrônica, acompanhamento e fechamento automático_
 
-Versão 2.0 — 12/12/2026
+Versão 2.0 — 26/12/2026
 
 Este manual complementa o de Contrato (sem assinatura digital), cobrindo o que muda quando a clínica usa a integração com a D4Sign para colher a assinatura do paciente eletronicamente, em vez de assinar manualmente no sistema. O ciclo de vida do contrato (Criado → Assinado → Fechado, com geração automática de Conta a Receber) continua o mesmo — o que muda é como a assinatura acontece: em vez de um clique interno, o paciente assina de verdade, remotamente, e o próprio sistema fecha o contrato sozinho assim que a assinatura é confirmada.
 
@@ -14,7 +14,7 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/Xwv05xvsi5U](https://y
 
 ## Configuração prévia (feita uma vez pela equipe técnica)
 
-Antes de qualquer contrato poder ser enviado para assinatura, a integração precisa estar configurada em Tabelas Aux. → D4Sign (rota /aux/d4sign): token de acesso da conta D4Sign, UUID do cofre onde os documentos são guardados, ambiente (Sandbox para testes ou Produção) e a URL pública do webhook — o endereço que a D4Sign chama de volta para avisar o ClinSis quando algo acontece com a assinatura (documento visualizado, assinado, finalizado, cancelado).
+Antes de qualquer contrato poder ser enviado para assinatura, a integração precisa estar configurada em Configurações → D4Sign (rota /aux/d4sign): token de acesso da conta D4Sign, UUID do cofre onde os documentos são guardados, ambiente (Sandbox para testes ou Produção) e a URL pública do webhook — o endereço que a D4Sign chama de volta para avisar o ClinSis quando algo acontece com a assinatura (documento visualizado, assinado, finalizado, cancelado).
 
 ![Tela de Configuração D4Sign: no topo o resumo (Integração Ativa, Conexão Homologada, Ativação Pronta), abas Configuração/Status/Auditoria e, na aba Configuração, ambiente Sandbox/Produção, credenciais salvas (campos em branco mantêm o valor salvo), cofre de documentos e webhook.](00-config-d4sign.png)
 

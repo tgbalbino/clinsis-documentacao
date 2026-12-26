@@ -2,7 +2,7 @@
 
 _Registrar a chegada do paciente e, se houver cobrança, já receber na hora_
 
-Versão 2.1 — 16/10/2026
+Versão 2.1 — 26/12/2026
 
 O Checkin registra a chegada do paciente na clínica no dia da consulta ou sessão. Quando o paciente tem um horário agendado para hoje que é cobrado na hora (por exemplo, atendimento particular), o Checkin também mostra a cobrança e permite lançar o pagamento: nesse caso, o sistema gera automaticamente uma Conta a Receber já paga. Para o pagamento funcionar, a clínica precisa ter configurado, em Parâmetros, o Plano de Conta, o Centro de Custo e a Conta Financeira do Checkin, e o usuário precisa ter o caixa aberto.
 
@@ -22,7 +22,7 @@ _Paciente Check-In: check-ins do dia e o botão Realizar Check-In._
 
 | O que precisa existir | Onde configurar / como conferir |
 |---|---|
-| Parâmetros do Checkin | Em Tabelas Aux. → Parâmetros, configure IdPlanoContaCheckin (Plano de Conta), IdCentroCustoCheckin (Centro de Custo) e IdContaFinanceiraCheckin (Conta Financeira que recebe o valor). Cada um deve apontar para um cadastro que exista e esteja ativo; se o cadastro for excluído depois, o Checkin com pagamento passa a falhar até o parâmetro ser corrigido. A mensagem de erro diz qual dos três está errado. |
+| Parâmetros do Checkin | Em Configurações → Parâmetros, configure IdPlanoContaCheckin (Plano de Conta), IdCentroCustoCheckin (Centro de Custo) e IdContaFinanceiraCheckin (Conta Financeira que recebe o valor). Cada um deve apontar para um cadastro que exista e esteja ativo; se o cadastro for excluído depois, o Checkin com pagamento passa a falhar até o parâmetro ser corrigido. A mensagem de erro diz qual dos três está errado. |
 | Caixa aberto | Se o usuário controla caixa, é preciso abrir o caixa antes (menu Caixa). Sem isso, o sistema avisa: "Nenhum caixa aberto para o usuário. Abra o caixa antes de registrar o recebimento." |
 | Plano Próprio | O Checkin trabalha com pacientes de Plano Próprio (por exemplo, operadora PROPRIO). Se nem o cadastro do paciente nem o agendamento forem de plano próprio, o sistema avisa e não confirma. Se só o agendamento for, ele pergunta se deseja atualizar o cadastro do paciente. |
 | Horário de hoje e valor | O paciente precisa ter um horário marcado hoje, com uma especialidade que tenha valor em Config → Cobrança. |
@@ -120,4 +120,4 @@ _Agenda: selo verde com o horário da chegada registrada no totem._
 | Selecione ao menos um horário e informe o valor | Nenhum horário marcado ou sem valor a receber. | Marque o horário e confira o Tipo de preço. |
 | Nenhum caixa aberto para o usuário... | O usuário controla caixa e ainda não abriu. | Abra o caixa e confirme de novo. |
 | Paciente não está vinculado a um Plano Próprio... | Nem o cadastro nem o agendamento são de plano próprio. | Ajuste a operadora do agendamento ou do cadastro do paciente. |
-| Erro citando Plano de Conta, Centro de Custo ou Conta Financeira | Parâmetro do Checkin vazio ou apontando para cadastro excluído. | Corrija em Tabelas Aux. → Parâmetros. |
+| Erro citando Plano de Conta, Centro de Custo ou Conta Financeira | Parâmetro do Checkin vazio ou apontando para cadastro excluído. | Corrija em Configurações → Parâmetros. |

@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = "1.0"
-DATA = "18/09/2026"
+DATA = "26/12/2026"
 TITULO = "Layout de Contrato"
 SUBTITULO = "O modelo (template) usado para gerar o PDF de todos os contratos da clínica"
 VIDEO_NOME = "https://youtu.be/xh1Ja1kJ0Vo"
@@ -26,7 +26,7 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
 
 blocks = [
     ('h2', 'Onde fica e o que é'),
-    ('p', 'Em <b>Tabelas Aux. → Layout Contrato</b> (rota <font face="Courier">/aux/contratolaiout</font>), '
+    ('p', 'Em <b>Configurações → Layout Contrato</b> (rota <font face="Courier">/aux/contratolaiout</font>), '
           'a clínica escreve o texto do contrato em <b>Markdown</b> (um formato de texto simples com '
           'marcações como <font face="Courier">**negrito**</font> e <font face="Courier"># Título</font>), '
           'usando "variáveis" entre chaves duplas que o sistema troca automaticamente pelos dados reais '

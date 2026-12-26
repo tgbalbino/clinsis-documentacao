@@ -2,7 +2,7 @@
 
 _O que é, onde é usada e a validação Conta Financeira x Forma de Pagamento_
 
-Versão 1.2 — 16/10/2026
+Versão 1.2 — 26/12/2026
 
 A Conta Financeira é o "cofre" onde o dinheiro da clínica realmente entra e sai: uma conta bancária (Banco do Brasil, Sicoob, etc.) ou o próprio caixa em dinheiro. Toda baixa (recebimento ou pagamento) informa em qual conta o valor caiu ou de qual conta ele saiu — é isso que permite conferir o extrato do banco, saber o saldo de cada conta e montar o Fluxo de Caixa. Este manual explica o cadastro, onde ele é usado e, principalmente, a regra que amarra cada Conta Financeira às Formas de Pagamento permitidas nela.
 
@@ -22,7 +22,7 @@ _Lista de Contas Financeiras com a barra de ações (Novo, Filtros, Atualizar)._
 
 Cada Conta Financeira representa um lugar onde existe saldo. Exemplos: "BANCO BRASIL" (conta corrente da clínica), "SICOOB CONTA CORRENTE" ou "CAIXA" (o dinheiro em espécie na recepção). Sem Conta Financeira o sistema não sabe onde o dinheiro foi parar, e por isso ela é obrigatória em toda baixa de Conta a Pagar e de Conta a Receber, e também na baixa automática do Checkin.
 
-O cadastro fica em Financeiro → Cadastros → Contas Financeiras (acesso do administrador).
+O cadastro fica em Configurações → Contas Financeiras (acesso do administrador).
 
 ![Lista de Contas Financeiras. A coluna "Tipo" mostra "Banco" quando a conta tem dados bancários e "Caixa" quando é uma conta sem banco (dinheiro em espécie).](00-lista-contas-financeiras.png)
 
@@ -82,7 +82,7 @@ Essa regra vale em três lugares: baixa de Conta a Receber, baixa de Conta a Pag
 
 ## Como configurar (passo a passo)
 
-Passo 1 — Formas de pagamento da clínica. Em Tabelas Aux. → Formas de Pagamento ficam as formas com as quais a clínica trabalha (Cartão de Crédito, Débito, Cheque, Dinheiro, Pix). Só as formas ativas aqui são oferecidas nas telas de baixa e servem de sugestão inicial para as contas novas.
+Passo 1 — Formas de pagamento da clínica. Em Configurações → Formas de Pagamento ficam as formas com as quais a clínica trabalha (Cartão de Crédito, Débito, Cheque, Dinheiro, Pix). Só as formas ativas aqui são oferecidas nas telas de baixa e servem de sugestão inicial para as contas novas.
 
 ![Formas de Pagamento da clínica: neste exemplo Cartão de Crédito, Dinheiro e Pix estão ativos; Cartão de Débito e Cheque estão desativados.](23-formas-pagamento-clinica.png)
 
@@ -133,7 +133,7 @@ _Conta a Pagar: Cartão de Crédito na conta CAIXA recusado com a mensagem de fo
 
 ## Conta Financeira do Checkin
 
-O pagamento feito no Checkin do paciente gera uma Conta a Receber e sua baixa automática. Como não existe um campo para o recepcionista escolher a conta, o sistema usa a definida no parâmetro IdContaFinanceiraCheckin (Tabelas Aux. → Parâmetros). A forma de pagamento escolhida no Checkin também é validada contra essa conta.
+O pagamento feito no Checkin do paciente gera uma Conta a Receber e sua baixa automática. Como não existe um campo para o recepcionista escolher a conta, o sistema usa a definida no parâmetro IdContaFinanceiraCheckin (Configurações → Parâmetros). A forma de pagamento escolhida no Checkin também é validada contra essa conta.
 
 ![Tela de Parâmetros: a linha "Conta financeira usada na baixa automática do ContaReceber gerado pelo Checkin" aponta para "BANCO BRASIL".](24-parametro-conta-financeira-checkin.png)
 

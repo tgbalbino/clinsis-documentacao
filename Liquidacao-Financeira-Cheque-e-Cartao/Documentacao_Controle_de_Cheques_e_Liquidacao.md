@@ -2,7 +2,7 @@
 
 _Cheque e cartão: o dinheiro só entra na conta quando é compensado ou repassado_
 
-Versão 1.0 — 06/10/2026
+Versão 1.0 — 26/12/2026
 
 Quando o paciente paga com cheque ou com cartão de crédito, o título é quitado na hora, mas o dinheiro só chega à conta da clínica dias depois. Este manual mostra como o ClinSis controla esse intervalo: cada cheque é cadastrado com seus dados (banco, agência, conta, série, número e emitente), pode pagar mais de um título, e a conta só é movimentada quando o cheque é compensado. No cartão, cada parcela repassada pelo banco é confirmada separadamente. Também explica a devolução do cheque com nova cobrança e o cheque emitido pela clínica nos pagamentos.
 
@@ -14,7 +14,7 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/HwchLf2HIFE](https://y
 
 Com dinheiro, PIX ou débito, a baixa do título já lança o valor na conta financeira. Com cheque e cartão de crédito é diferente: o título é quitado na baixa, mas o saldo da conta só muda quando o banco de fato compensa o cheque ou repassa a parcela do cartão. Até lá, o valor aparece como a receber (ou a pagar), sem inflar o saldo da conta.
 
-Cada forma de pagamento escolhe o seu comportamento em Tabelas Aux. → Formas de Pagamento:
+Cada forma de pagamento escolhe o seu comportamento em Configurações → Formas de Pagamento:
 
 | Política | O que acontece na baixa | Exemplo |
 |---|---|---|

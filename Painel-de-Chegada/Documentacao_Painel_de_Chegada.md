@@ -2,7 +2,7 @@
 
 _Avisar o profissional, na TV e no celular, que o paciente chegou_
 
-Versão 1.0 — 16/10/2026
+Versão 1.0 — 26/12/2026
 
 O Painel de chegada mostra, numa TV da clínica, o nome do profissional e do paciente que acabou de chegar, com um aviso sonoro. Ao mesmo tempo, o profissional recebe o chamado no sistema (e no celular, se ativar as notificações). O aviso sai do Check-in ("Notificar profissional") ou do botão Avisar chegada da Agenda. Quando não há chegada, a TV mostra a data, a hora, o clima e os aniversariantes do dia. O módulo é liberado por clínica pela Área do Administrador e vem desligado.
 
@@ -15,13 +15,13 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/CX3IduHG7Kg](https://y
 | Peça | Para que serve |
 |---|---|
 | TV (/painel-chegada) | Tela cheia que fica ligada na recepção ou no corredor. Mostra a chegada, o som e os aniversariantes. Não tem login: é autorizada uma vez por QR code. |
-| Configuração (Tabelas Aux. → Painel de chegada) | Ativa o painel e define duração do aviso, tempo de cada cartão, som, volume, forma de mostrar o nome do paciente e limite de TVs. Somente Administrador. |
+| Configuração (Configurações → Painel de chegada) | Ativa o painel e define duração do aviso, tempo de cada cartão, som, volume, forma de mostrar o nome do paciente e limite de TVs. Somente Administrador. |
 | Aviso de chegada | Criado pelo Check-in (modal "Notificar profissional") ou pelo botão Avisar chegada na Agenda. |
 | Chamado ao profissional | O profissional vê "Fulano foi chamado" na tela do sistema e, com as notificações ativas, recebe o aviso também no celular ou no computador. |
 
 ## Passo 1: liberar e configurar
 
-Na Área do Administrador (/area), no cadastro da clínica, marque Painel de chegada na TV. Depois, com um usuário Administrador, abra Tabelas Aux. → Painel de chegada, marque Ativar módulo de painel de chegada, ajuste os campos e clique em Salvar. Quem já estava logado precisa sair e entrar de novo para o menu aparecer.
+Na Área do Administrador (/area), no cadastro da clínica, marque Painel de chegada na TV. Depois, com um usuário Administrador, abra Configurações → Painel de chegada, marque Ativar módulo de painel de chegada, ajuste os campos e clique em Salvar. Quem já estava logado precisa sair e entrar de novo para o menu aparecer.
 
 ![Configuração do painel: ativação, tempos, som, volume, nome do paciente e TVs autorizadas. Embaixo, a presença da TV.](01-configuracao.png)
 

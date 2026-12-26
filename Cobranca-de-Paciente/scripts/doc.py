@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = "2.0"
-DATA = "13/12/2026"
+DATA = "26/12/2026"
 TITULO = "Cobrança de Paciente"
 SUBTITULO = "Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano"
 VIDEO_NOME = "https://youtu.be/FNK3Uv_RqAs"
@@ -25,16 +25,16 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
 
 blocks = [
     ('h2', 'Por sessão ou por paciente'),
-    ('p', 'Em <b>Tabelas Aux. → Especialidade</b>, o campo <b>Forma de cálculo</b> define como cada especialidade '
+    ('p', 'Em <b>Configurações → Especialidade</b>, o campo <b>Forma de cálculo</b> define como cada especialidade '
           'é cobrada. A mesma forma vale para o pagamento do profissional.'),
     ('tabelagen', ['Forma de cálculo', 'Como o valor é calculado', 'De onde vem o valor'], [
-        ('Por sessão', 'Cada sessão do mês que entra no filtro é uma unidade a cobrar.', 'Tabelas Aux. → Tab. Cobrança'),
+        ('Por sessão', 'Cada sessão do mês que entra no filtro é uma unidade a cobrar.', 'Configurações → Tab. Cobrança'),
         ('Por paciente', 'O paciente é cobrado uma única vez no mês, independentemente do número de sessões.', 'Plano (serviço) escolhido para o paciente'),
     ], [3.4, 8.4, 5.2]),
     ('img', '21-especialidade-forma-calculo.png', 'Lista de especialidades com a coluna Forma de cálculo. No exemplo, Jiu Jitsu é "Por paciente".'),
 
     ('h2', 'Configuração para cobrança por sessão: Tab. Cobrança'),
-    ('p', 'Em <b>Tabelas Aux. → Tab. Cobrança</b> ficam os valores por sessão, em três abas:'),
+    ('p', 'Em <b>Configurações → Tab. Cobrança</b> ficam os valores por sessão, em três abas:'),
     ('tabela', [
         ('Aba Especialidade', 'Valor padrão por sessão de cada especialidade, para quem não tem valor específico.', 'ConfigCobrancaEspecPagtoController.cs'),
         ('Aba Profissional', 'Valor específico por Profissional e Especialidade, que sobrepõe o padrão.', 'ConfigCobrancaProfEspecPagtoController.cs'),
@@ -51,7 +51,7 @@ blocks = [
               'o relatório sempre soma pelo campo "Valor".'),
 
     ('h2', 'Configuração para cobrança por paciente: planos'),
-    ('p', 'Cada plano é um <b>serviço</b> em <b>Tabelas Aux. → Serviços</b> (ex.: Jiu Trimestral, Jiu Semestral), com '
+    ('p', 'Cada plano é um <b>serviço</b> em <b>Configurações → Serviços</b> (ex.: Jiu Trimestral, Jiu Semestral), com '
           'o seu preço. Em <b>Especialidades relacionadas</b>, marque as especialidades que usam o plano. Sem esse '
           'vínculo, o serviço não é oferecido como plano no relatório.'),
     ('img', '22-servicos-lista.png', 'Serviços com o preço e as especialidades relacionadas.'),

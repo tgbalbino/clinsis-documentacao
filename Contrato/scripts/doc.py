@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.2'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 TITULO = 'Contrato (sem assinatura digital)'
 SUBTITULO = 'Ciclo de vida completo: criação, fechamento, geração de Conta a Receber, renovação e aviso de vencimento'
 VIDEO_NOME = "https://youtu.be/szRnAwHrqI4"
@@ -74,7 +74,7 @@ blocks = [('aviso', 'Para o contrato poder ser fechado/impresso, a clínica prec
  ('p', 'Uma vez por dia (de madrugada), o sistema verifica todos os contratos já fechados e ainda não renovados, e gera um aviso para a equipe administrativa quando a última parcela cadastrada estiver perto de vencer (por padrão, até 30 dias antes). Esse aviso aparece como uma notificação no sino no canto superior direito do sistema, com um balão mostrando o contrato e o paciente — clicar nele leva direto para a lista de contratos vencendo.'),
  ('img', '17-contratos-vencendo.png', 'Tela de Contratos filtrada em "modo vencendo" (acessível também diretamente pelo link /contrato?vencendo=1).'),
  ('h2', 'Configurando quantos dias de antecedência do aviso'),
- ('p', 'O prazo de antecedência do aviso é configurável por clínica, em Tabelas Aux. → Parâmetros, no parâmetro DiasAvisoVencContrato ("Quantos dias antes do vencimento do plano o sistema avisa o financeiro que o Contrato está vencendo") — se não for configurado, o sistema usa 30 dias como padrão. No exemplo abaixo, está configurado para 30 dias.'),
+ ('p', 'O prazo de antecedência do aviso é configurável por clínica, em Configurações → Parâmetros, no parâmetro DiasAvisoVencContrato ("Quantos dias antes do vencimento do plano o sistema avisa o financeiro que o Contrato está vencendo") — se não for configurado, o sistema usa 30 dias como padrão. No exemplo abaixo, está configurado para 30 dias.'),
  ('img', '24-parametros-lista.png', 'Tela de Parâmetros: o parâmetro de dias de aviso aparece na lista, junto com os demais parâmetros do Contrato (Plano de Conta, Centro de Custo, exigência de assinatura D4Sign).'),
  ('img', '25-parametro-dias-aviso-editar.png', 'Editando o parâmetro DiasAvisoVencContrato: valor atual 30 dias.'),
  ('aviso', 'Este é um aviso interno, para a equipe agir — ligar para o paciente, mandar mensagem por fora do sistema, negociar a renovação. Nesta versão sem D4Sign, o sistema não envia nenhuma notificação automática (e-mail/WhatsApp) diretamente ao paciente ou responsável sobre o contrato.'),

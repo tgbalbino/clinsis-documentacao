@@ -179,7 +179,7 @@ Para marcar outro paciente no mesmo horário, use **Encaixar outro paciente**, n
 
 ## Quando um profissional vai se ausentar
 
-Para férias, congresso ou licença, cadastre a ausência em Tabelas Aux. → **Ausência do profissional**.
+Para férias, congresso ou licença, cadastre a ausência em Configurações → **Ausência do profissional**.
 
 - Clique em Novo, escolha o profissional, informe as datas de início e fim e, se quiser, o motivo.
 - Ao salvar, o sistema mostra os pacientes que já estavam marcados nesse período. Eles continuam marcados: remarque ou avise cada um.
@@ -189,7 +189,7 @@ Para férias, congresso ou licença, cadastre a ausência em Tabelas Aux. → **
 
 ## Fila de espera
 
-Para anotar quem quer uma vaga e ainda não tem horário, use Tabelas Aux. → **Fila de espera**.
+Para anotar quem quer uma vaga e ainda não tem horário, use Configurações → **Fila de espera**.
 
 - Clique em Novo e informe o nome, o celular, o profissional (ou "qualquer profissional"), a prioridade e uma observação.
 - A lista mostra primeiro quem tem prioridade alta e, depois, quem espera há mais tempo.

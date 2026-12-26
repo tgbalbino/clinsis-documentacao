@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '30/09/2026'
+DATA = '26/12/2026'
 TITULO = 'Conciliação Bancária (OFX)'
 SUBTITULO = 'Como conferir o extrato do banco com os Movimentos Financeiros do ClinSis usando o arquivo OFX'
 VIDEO_NOME = "https://youtu.be/17EE36VWZHM"
@@ -37,7 +37,7 @@ blocks = [
 
     ('h2', 'Antes de começar'),
     ('tabelagen', ['Item', 'O que conferir'], [
-        ['Conta Financeira', 'A conta precisa estar cadastrada em Cadastros → Conta Financeira. Se possível, preencha banco, agência e conta: o sistema usa esses dados para avisar quando o arquivo é de outra conta.'],
+        ['Conta Financeira', 'A conta precisa estar cadastrada em Configurações → Contas Financeiras. Se possível, preencha banco, agência e conta: o sistema usa esses dados para avisar quando o arquivo é de outra conta.'],
         ['Arquivo OFX', 'No internet banking, procure por Extrato → Exportar (ou Salvar) e escolha o formato <b>OFX</b> (às vezes chamado de "Money" ou "Quicken"). Tamanho máximo: 2 MB.'],
         ['Lançamentos no sistema', 'Os pagamentos e recebimentos já devem estar registrados no ClinSis (baixas de Contas a Pagar e a Receber e transferências). A conciliação só liga o que já existe; ela não cria lançamentos.'],
     ], [4, 13.5]),
@@ -82,7 +82,7 @@ blocks = [
 
     ('h2', 'Avisos e erros'),
     ('tabelagen', ['Mensagem', 'Causa', 'O que fazer'], [
-        ['A agência (ou conta, ou banco) do arquivo é diferente da conta selecionada', 'O OFX é de outra conta bancária, ou o cadastro da Conta Financeira está com agência/conta diferente da real.', 'Confirme se escolheu a conta certa. Se o cadastro estiver errado, corrija em Cadastros → Conta Financeira. O sistema tolera o dígito verificador.'],
+        ['A agência (ou conta, ou banco) do arquivo é diferente da conta selecionada', 'O OFX é de outra conta bancária, ou o cadastro da Conta Financeira está com agência/conta diferente da real.', 'Confirme se escolheu a conta certa. Se o cadastro estiver errado, corrija em Configurações → Contas Financeiras. O sistema tolera o dígito verificador.'],
         ['Arquivo não é um OFX válido', 'O arquivo escolhido não é um extrato OFX (por exemplo, é um PDF ou CSV renomeado).', 'Baixe novamente no banco escolhendo o formato OFX.'],
         ['O arquivo não possui transações', 'O período do extrato está vazio.', 'Gere o extrato de um período com movimentação.'],
         ['Arquivo OFX muito grande', 'Mais de 2 MB.', 'Gere o extrato por período menor (por exemplo, mês a mês).'],

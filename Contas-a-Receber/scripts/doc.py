@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.2'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 TITULO = 'Contas a Receber'
 SUBTITULO = 'Cadastrar e receber os valores que os pacientes/convênios devem à clínica'
 VIDEO_NOME = "https://youtu.be/4zDcmijBoJY"
@@ -55,7 +55,7 @@ blocks = [('h2', 'Barra de ações'),
  ('img', 'R03-relatorio-recebimentos.png', 'Relatório de recebimentos: parcelas que venceram em setembro, recebidas em outubro, com os dias de atraso (36 e 16 dias).'),
  ('p', 'O <b>Dashboard Financeiro</b> resume isso nos cartões <b>Recebido em atraso</b>, <b>Atraso médio</b> e <b>Recebido em mês posterior ao vencimento</b> (veja o manual do Dashboard Financeiro e Fluxo de Caixa). Baixas estornadas não entram nesses totais.'),
  ('h2', 'Cancelar um documento'),
- ('p', 'Um título lançado errado (valor incorreto, duplicado, cobrança que não deve ser feita) pode ser <b>cancelado</b> em vez de excluído. Só o <b>Administrador</b> vê o botão <b>Cancelar documento</b>, dentro do cadastro do título (lápis amarelo), e apenas enquanto o título está <b>em aberto</b> (situação Aberto). A janela pede o <b>motivo do cancelamento</b> (obrigatório), escolhido na lista de motivos de <b>Cancelamento de Conta a Receber</b> (cadastro de Motivos, em Tabelas Aux.).'),
+ ('p', 'Um título lançado errado (valor incorreto, duplicado, cobrança que não deve ser feita) pode ser <b>cancelado</b> em vez de excluído. Só o <b>Administrador</b> vê o botão <b>Cancelar documento</b>, dentro do cadastro do título (lápis amarelo), e apenas enquanto o título está <b>em aberto</b> (situação Aberto). A janela pede o <b>motivo do cancelamento</b> (obrigatório), escolhido na lista de motivos de <b>Cancelamento de Conta a Receber</b> (cadastro de Motivos, em Configurações).'),
  ('img', 'C01-cadastro-cancelar.png', 'Cadastro do título em aberto, com o botão vermelho Cancelar documento.'),
  ('img', 'C02-modal-cancelar.png', 'Cancelar Conta a Receber: motivo obrigatório. A conta não é excluída e fica registrada como cancelada.'),
  ('p', 'Depois de confirmar, o sistema avisa <b>"Conta a receber cancelada"</b>, o título passa à situação <b>Cancelado</b> e o cadastro mostra a faixa <b>Documento cancelado</b>, com data, usuário e motivo. Título cancelado não entra mais nos valores a receber.'),

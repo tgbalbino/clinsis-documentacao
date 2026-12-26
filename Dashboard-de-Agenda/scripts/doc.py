@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = "4.0"
-DATA = "10/12/2026"
+DATA = "26/12/2026"
 TITULO = "Dashboard de Agenda"
 SUBTITULO = "O que significa cada informação e como conferir cada uma no sistema"
 VIDEO_NOME = "https://youtu.be/YqlpWYxrUGE"
@@ -138,7 +138,7 @@ blocks = [
     ('aviso', '<b>Taxa de Ocupação</b>: como só as sessões registradas entram no numerador, a taxa fica '
               'baixa em meses em andamento (7,1% em Setembro, com muitas sessões ainda pendentes). '
               'Férias ou bloqueios de um profissional específico não são descontados da capacidade — só '
-              'feriados cadastrados em Tabelas Aux. → Feriados (isso já aparece no tooltip do card).'),
+              'feriados cadastrados em Configurações → Feriados (isso já aparece no tooltip do card).'),
 
     ('h2', 'Gráficos'),
     ('tabelagen', ['Gráfico', 'O que mostra', 'Como conferir'],

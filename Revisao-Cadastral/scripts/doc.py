@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 NOME = 'Revisao_Cadastral'
 TITULO = "Revisão Cadastral de Pacientes"
 SUBTITULO = "Como manter endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda e no check-in"
@@ -48,13 +48,13 @@ blocks = [
               'chega junto com o login. Desligado, nada do que está neste manual aparece.'),
 
     ('h2', 'Como definir o prazo (parâmetro)'),
-    ('p', 'Em <b>Tabelas Aux. → Parâmetros</b> existe o parâmetro <b>RevisaoCadastralDias</b>, que define de quantos em '
+    ('p', 'Em <b>Configurações → Parâmetros</b> existe o parâmetro <b>RevisaoCadastralDias</b>, que define de quantos em '
           'quantos dias o cadastro deve ser revisado. O padrão é <b>365 dias</b>. Aceita de <b>30 a 1.825 dias</b>; '
           'um valor vazio, inválido ou fora dessa faixa volta ao padrão. Clique no lápis amarelo para alterar.'),
     ('img', '05-parametro.png', 'Tela de Parâmetros: o parâmetro de revisão cadastral, com valor 365.'),
 
     ('h2', 'Lista de pacientes para revisar'),
-    ('p', 'Com o módulo ligado, aparece o menu <b>Paciente → Revisão cadastral</b> (para atendente e administrador). '
+    ('p', 'Com o módulo ligado, aparece o botão <b>Revisão cadastral</b> no alto de <b>Cadastros → Pacientes</b> (para atendente e administrador). '
           'A lista mostra os pacientes ativos pendentes, dos mais antigos para os mais recentes, com nome, CPF, contato, '
           'data da última revisão (e quantos dias faz) e o motivo. No canto direito ficam o prazo em vigor e o total de pacientes.'),
     ('img', '02-lista.png', 'Lista de pendentes: prazo de 365 dias e 11 pacientes. Os selos mostram o motivo de cada um.'),

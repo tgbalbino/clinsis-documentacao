@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 NOME = 'Painel_de_Chegada'
 TITULO = "Painel de Chegada (TV)"
 SUBTITULO = "Avisar o profissional, na TV e no celular, que o paciente chegou"
@@ -30,14 +30,14 @@ blocks = [
     ('h2', 'Como funciona'),
     ('tabelagen', ['Peça', 'Para que serve'],
      [['TV (<b>/painel-chegada</b>)', 'Tela cheia que fica ligada na recepção ou no corredor. Mostra a chegada, o som e os aniversariantes. Não tem login: é autorizada uma vez por QR code.'],
-      ['Configuração (<b>Tabelas Aux. → Painel de chegada</b>)', 'Ativa o painel e define duração do aviso, tempo de cada cartão, som, volume, forma de mostrar o nome do paciente e limite de TVs. Somente <b>Administrador</b>.'],
+      ['Configuração (<b>Configurações → Painel de chegada</b>)', 'Ativa o painel e define duração do aviso, tempo de cada cartão, som, volume, forma de mostrar o nome do paciente e limite de TVs. Somente <b>Administrador</b>.'],
       ['Aviso de chegada', 'Criado pelo <b>Check-in</b> (modal "Notificar profissional") ou pelo botão <b>Avisar chegada</b> na Agenda.'],
       ['Chamado ao profissional', 'O profissional vê "<b>Fulano foi chamado</b>" na tela do sistema e, com as notificações ativas, recebe o aviso também no celular ou no computador.']],
      [6, 12]),
 
     ('h2', 'Passo 1: liberar e configurar'),
     ('p', 'Na <b>Área do Administrador</b> (<b>/area</b>), no cadastro da clínica, marque <b>Painel de chegada na TV</b>. Depois, com um usuário '
-          '<b>Administrador</b>, abra <b>Tabelas Aux. → Painel de chegada</b>, marque <b>Ativar módulo de painel de chegada</b>, ajuste os campos e clique em <b>Salvar</b>. '
+          '<b>Administrador</b>, abra <b>Configurações → Painel de chegada</b>, marque <b>Ativar módulo de painel de chegada</b>, ajuste os campos e clique em <b>Salvar</b>. '
           'Quem já estava logado precisa sair e entrar de novo para o menu aparecer.'),
     ('img', '01-configuracao.png', 'Configuração do painel: ativação, tempos, som, volume, nome do paciente e TVs autorizadas. Embaixo, a presença da TV.'),
     ('tabelagen', ['Campo', 'Para que serve'],

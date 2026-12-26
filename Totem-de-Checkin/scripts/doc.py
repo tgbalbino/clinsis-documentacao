@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 NOME = 'Totem_de_Checkin'
 TITULO = "Totem de Check-in"
 SUBTITULO = "O paciente (ou o responsável) registra a chegada sozinho na portaria, com CPF e data de nascimento"
@@ -29,7 +29,7 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
 blocks = [
     ('h2', 'Onde fica cada coisa'),
     ('tabelagen', ['O que', 'Onde', 'Quem acessa'],
-     [['Ativar e configurar o totem', 'Menu <b>Tabelas Aux. → Totem de check-in</b> (<b>/totem/configuracao</b>)', 'Somente <b>Administrador</b>'],
+     [['Ativar e configurar o totem', 'Menu <b>Configurações → Totem de check-in</b> (<b>/totem/configuracao</b>)', 'Somente <b>Administrador</b>'],
       ['Tela do totem (a que o paciente usa)', '<b>/totem</b>, aberta no equipamento da portaria', 'Sem login (precisa ser autorizada uma vez)'],
       ['Autorizar um totem', '<b>/totem/autorizar</b>, aberta pelo QR code lido no celular do administrador', 'Somente <b>Administrador</b> logado'],
       ['Ver quem chegou', 'Selo verde com o horário, antes do nome do paciente, na <b>Agenda</b> do dia', 'Recepção e demais usuários da agenda']],
@@ -44,7 +44,7 @@ blocks = [
      [6, 12]),
 
     ('h2', 'Passo 1: ativar e configurar (administrador)'),
-    ('p', 'Entre com um usuário <b>Administrador</b>, abra <b>Tabelas Aux. → Totem de check-in</b>, marque <b>Ativar o totem nesta clínica</b>, '
+    ('p', 'Entre com um usuário <b>Administrador</b>, abra <b>Configurações → Totem de check-in</b>, marque <b>Ativar o totem nesta clínica</b>, '
           'ajuste os valores se precisar e clique em <b>Salvar</b>.'),
     ('img', '01-configuracao.png', 'Configuração do totem: ativar, janela de horário, inatividade, validade, bloqueio e mensagem de Plano Próprio.'),
     ('tabelagen', ['Campo', 'Para que serve', 'Padrão'],

@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '12/12/2026'
+DATA = '26/12/2026'
 TITULO = "Prontuário — Uso pelo Profissional"
 SUBTITULO = "Criar, preencher, finalizar, consultar e imprimir prontuários"
 VIDEO_NOME = "https://youtu.be/PkMCehXDeJM"
@@ -155,8 +155,8 @@ blocks = [
           '"Relatório Compartilhado(Prontuários)" e o paciente já tiver prontuário com ele. Nível 1: só quem atende a mesma especialidade. '
           'Nível 2: qualquer profissional com paciente em comum. O compartilhamento é sempre <b>somente leitura</b>. '
           'Detalhes no manual "Cadastro de Especialidades".'),
-    ('p', 'A tela <b>Prontuários por paciente</b> (menu Prontuário do administrador e do profissional) reúne o histórico de um paciente: escolha o '
-          'paciente (só aparecem pacientes ativos), o tipo e, se quiser, o profissional, e pesquise. Esta consulta não foi demonstrada em vídeo.'),
+    ('p', 'A tela <b>Prontuários por paciente</b> reúne o histórico de um paciente. O administrador abre em <b>Prontuário</b>, no botão <b>Por paciente</b>: escolha o '
+          'paciente (só aparecem pacientes ativos), o tipo e, se quiser, o profissional, e pesquise. Só aparecem prontuários finalizados. Para voltar, clique em <b>Ver em lista</b>. Esta consulta não foi demonstrada em vídeo.'),
 
     ('h2', 'Mensagens e cuidados'),
     ('tabelagen', ['Mensagem', 'O que significa'],

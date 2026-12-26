@@ -1,8 +1,8 @@
 # Cadastro de Serviços
 
-_Para que serve e onde é utilizado (Tabelas Aux. → Serviços)_
+_Para que serve e onde é utilizado (Configurações → Serviços)_
 
-Versão 1.2 — 30/09/2026
+Versão 1.2 — 26/12/2026
 
 Um Serviço é um item simples de "nome + valor" — como um item de tabela de valores — usado como base para montar os itens de um Contrato. Este manual explica o cadastro e, principalmente, onde ele entra em uso dentro do sistema.
 
@@ -16,9 +16,9 @@ Pense num Serviço como um item de catálogo: um nome ("Sessão de Fisioterapia"
 
 O cadastro é bem enxuto: só Descrição e Preço. Não existe ativo/inativo, categoria, nem vínculo com convênio — e não há como excluir um Serviço já cadastrado pela tela, ele permanece disponível permanentemente na lista.
 
-![Lista de Serviços (Tabelas Aux. → Serviços), com Nome e Preço de cada um.](00-lista-servicos.png)
+![Lista de Serviços (Configurações → Serviços), com Nome e Preço de cada um.](00-lista-servicos.png)
 
-_Lista de Serviços (Tabelas Aux. → Serviços), com Nome e Preço de cada um._
+_Lista de Serviços (Configurações → Serviços), com Nome e Preço de cada um._
 
 ![Tela de cadastro: só dois campos, Serviço (nome) e Preço, com máscara de moeda (0,00). O botão Novo fica no cabeçalho da tela, ao lado do título.](01-cadastro-servico-vazio.png)
 
@@ -72,6 +72,6 @@ _Serviço adicionado: a linha aparece na tabela do contrato, e o "Total Serviço
 |---|---|---|
 | Cálculo do Valor Total do Contrato | A soma de todas as linhas de serviço do contrato define o valor total dele, usado depois para comparar com os pagamentos/acertos lançados ("Falta Acertar"). | ContratoServicoRepository.cs |
 | Renovação de Contrato | Ao renovar um contrato, o sistema copia automaticamente os mesmos Serviços/quantidades/valores para o contrato novo. Se o contrato antigo não tiver nenhum serviço, a renovação é bloqueada. | ContratoRenovacaoService.cs |
-| Impressão do Contrato | No layout de impressão do contrato (Tabelas Aux. → Layout Contrato), existe um placeholder "TabelaServicos" que renderiza a lista de serviços contratados no PDF/documento impresso. | contrato-laiout-config.component.ts |
+| Impressão do Contrato | No layout de impressão do contrato (Configurações → Layout Contrato), existe um placeholder "TabelaServicos" que renderiza a lista de serviços contratados no PDF/documento impresso. | contrato-laiout-config.component.ts |
 
 > ⚠️ Um Serviço só pode ser adicionado, alterado ou removido de um contrato enquanto ele estiver ativo e ainda não assinado (nem com uma solicitação de assinatura eletrônica em andamento) — depois de assinado, o contrato fica travado.

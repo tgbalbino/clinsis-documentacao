@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '19/12/2026'
+DATA = '26/12/2026'
 NOME = 'Recebimento_na_Agenda'
 TITULO = "Recebimento na Agenda"
 VIDEO_NOME = "https://youtu.be/XA8oCtDjmZ4"
@@ -28,11 +28,11 @@ blocks = [
           'clique em <b>Adicionar</b> na linha <i>Permite receber atendimento particular pela agenda</i>. O usuário precisa '
           'reabrir a agenda para o botão aparecer.'),
     ('img', '03-permissao.png', 'Permissões do usuário: a linha do recebimento pela agenda.'),
-    ('p', '<b>Valor do atendimento.</b> A janela já traz o valor cadastrado em <b>Tabelas Aux. → Tab. Cobrança</b>. Vale primeiro o '
+    ('p', '<b>Valor do atendimento.</b> A janela já traz o valor cadastrado em <b>Configurações → Tab. Cobrança</b>. Vale primeiro o '
           'valor do profissional na especialidade e, se não houver, o da especialidade. Um valor cadastrado para o tipo de '
           'marcação tem prioridade sobre "Todos os tipos".'),
     ('img', '02-tab-cobranca.png', 'Tabela de valores para cobrança, por especialidade.'),
-    ('p', '<b>Campos já preenchidos (opcional, recomendado).</b> Em <b>Tabelas Aux. → Parâmetros</b> é possível definir o plano de '
+    ('p', '<b>Campos já preenchidos (opcional, recomendado).</b> Em <b>Configurações → Parâmetros</b> é possível definir o plano de '
           'contas, o centro de custo, a conta financeira e a forma de pagamento que já vêm escolhidos. Sem eles, o sistema '
           'usa os do Check-in, quando existirem, e o usuário escolhe o restante a cada recebimento.'),
     ('img', '01-parametros.png', 'Parâmetros do recebimento pela agenda.'),
@@ -71,7 +71,7 @@ blocks = [
 
     ('h2', 'Quando não há valor cadastrado'),
     ('p', 'Se não houver valor para o atendimento, a janela avisa. Digite o valor na sessão ou cadastre-o em '
-          '<b>Tabelas Aux. → Tab. Cobrança</b> para que venha preenchido nas próximas vezes.'),
+          '<b>Configurações → Tab. Cobrança</b> para que venha preenchido nas próximas vezes.'),
     ('img', '09-sem-valor.png', 'Aviso de atendimento sem valor cadastrado (aqui também há o aviso de contrato ativo).'),
 
     ('h2', 'Como conferir'),

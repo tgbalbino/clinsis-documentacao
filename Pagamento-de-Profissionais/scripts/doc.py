@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.2'
-DATA = '29/09/2026'
+DATA = '26/12/2026'
 TITULO = "Pagamento de Profissionais"
 SUBTITULO = "Calcular e gerar, de uma vez, o repasse de todos os profissionais do mês"
 VIDEO_NOME = "https://youtu.be/PkvsWwKU2nM"
@@ -20,7 +20,7 @@ INTRO = ('Pagamento de Profissionais calcula, a partir dos atendimentos realizad
          'a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente '
          'com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso '
          'funcionar, é preciso configurar ANTES uma <b>Tabela de Valores para Pagamento</b> '
-         '(Tabelas Aux. → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando '
+         '(Configurações → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando '
          'o mês (Agenda) que vai usar essa tabela.')
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
           'homologação, clínica de testes "Homologação" (Clínica 1), usuário administrador de teste. '
@@ -28,7 +28,7 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
 
 blocks = [
     ('h2', 'Configuração prévia: Tabela de Valores para Pagamento'),
-    ('p', 'Em <b>Tabelas Aux. → Tab. Pagamento</b> '
+    ('p', 'Em <b>Configurações → Tab. Pagamento</b> '
           'fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para '
           'calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), '
           'três abas organizam a configuração:'),
@@ -73,11 +73,11 @@ blocks = [
 
     ('h2', '"Tipo de Cobrança" da Especialidade: por sessão ou por paciente'),
     ('p', 'Esse campo <b>não fica na Tabela de Valores</b> — ele é configurado no cadastro da própria '
-          '<b>Especialidade</b> (Cadastros → Especialidades), no campo <b>Tipo de Cobrança</b>, com duas '
+          '<b>Especialidade</b> (Configurações → Especialidade), no campo <b>Tipo de Cobrança</b>, com duas '
           'opções: <b>Por Sessão</b> ou <b>Paciente</b>. Mesmo estando em outra tela, ele afeta diretamente '
           'como o Pagamento de Profissionais conta as sessões:'),
     ('img', '15-especialidade-lista-tipocobranca.png',
-     'Cadastros → Especialidades: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no '
+     'Configurações → Especialidade: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no '
      'ambiente de testes, todas estão configuradas como "Por Sessão".'),
     ('img', '16-especialidade-cadastro-tipocobranca.png',
      'Abrindo "Editar" numa especialidade (ex.: Fisioterapeuta), o campo Tipo de Cobrança aparece no cadastro, '
@@ -233,7 +233,7 @@ blocks = [
     ('h2', 'Quando o mês não está vinculado a nenhuma tabela de valores'),
     ('p', 'Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de '
           'Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso '
-          '<b>"Agenda não vinculada a uma conf. Pagamento"</b> — é preciso voltar em Tabelas Aux. → '
+          '<b>"Agenda não vinculada a uma conf. Pagamento"</b> — é preciso voltar em Configurações → '
           'Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.'),
     ('img', '09-agenda-nao-vinculada-sem-linhas.png',
      'Exemplo real: ao filtrar por um mês (Abril/2026) que não está vinculado a nenhuma tabela, o relatório vem vazio e aparece o aviso de erro.'),

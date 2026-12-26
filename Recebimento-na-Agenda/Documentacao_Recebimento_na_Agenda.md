@@ -2,7 +2,7 @@
 
 _Como receber um atendimento particular direto da linha da agenda_
 
-Versão 1.0 — 19/12/2026
+Versão 1.0 — 26/12/2026
 
 Nos atendimentos particulares, o pagamento do paciente ou do responsável pode ser recebido na própria Agenda. O ClinSis gera o título no Contas a Receber já com a baixa, lança o valor na conta financeira e marca na linha da agenda o que já foi pago.
 
@@ -18,13 +18,13 @@ Permissão. O administrador já pode receber. Para os demais usuários, em Cadas
 
 _Permissões do usuário: a linha do recebimento pela agenda._
 
-Valor do atendimento. A janela já traz o valor cadastrado em Tabelas Aux. → Tab. Cobrança. Vale primeiro o valor do profissional na especialidade e, se não houver, o da especialidade. Um valor cadastrado para o tipo de marcação tem prioridade sobre "Todos os tipos".
+Valor do atendimento. A janela já traz o valor cadastrado em Configurações → Tab. Cobrança. Vale primeiro o valor do profissional na especialidade e, se não houver, o da especialidade. Um valor cadastrado para o tipo de marcação tem prioridade sobre "Todos os tipos".
 
 ![Tabela de valores para cobrança, por especialidade.](02-tab-cobranca.png)
 
 _Tabela de valores para cobrança, por especialidade._
 
-Campos já preenchidos (opcional, recomendado). Em Tabelas Aux. → Parâmetros é possível definir o plano de contas, o centro de custo, a conta financeira e a forma de pagamento que já vêm escolhidos. Sem eles, o sistema usa os do Check-in, quando existirem, e o usuário escolhe o restante a cada recebimento.
+Campos já preenchidos (opcional, recomendado). Em Configurações → Parâmetros é possível definir o plano de contas, o centro de custo, a conta financeira e a forma de pagamento que já vêm escolhidos. Sem eles, o sistema usa os do Check-in, quando existirem, e o usuário escolhe o restante a cada recebimento.
 
 ![Parâmetros do recebimento pela agenda.](01-parametros.png)
 
@@ -82,7 +82,7 @@ _Selos na linha da agenda, ao lado do nome do paciente._
 
 ## Quando não há valor cadastrado
 
-Se não houver valor para o atendimento, a janela avisa. Digite o valor na sessão ou cadastre-o em Tabelas Aux. → Tab. Cobrança para que venha preenchido nas próximas vezes.
+Se não houver valor para o atendimento, a janela avisa. Digite o valor na sessão ou cadastre-o em Configurações → Tab. Cobrança para que venha preenchido nas próximas vezes.
 
 ![Aviso de atendimento sem valor cadastrado (aqui também há o aviso de contrato ativo).](09-sem-valor.png)
 
