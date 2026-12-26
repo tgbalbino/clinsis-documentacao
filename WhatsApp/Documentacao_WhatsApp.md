@@ -2,7 +2,7 @@
 
 _Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento_
 
-Versão 2.0 — 09/12/2026
+Versão 2.0 — 26/12/2026
 
 O ClinSis avisa os pacientes de seus agendamentos por WhatsApp de duas formas: o envio manual, em que a recepção abre o WhatsApp com a mensagem pronta e envia com um clique, e o envio automático pela API oficial da Meta (WhatsApp Business Platform), em que o sistema envia sozinho o lembrete do dia seguinte e o paciente confirma ou avisa que não poderá ir por um link. Este documento explica as duas formas, o que a clínica precisa ter na Meta, como configurar, como acompanhar e os erros mais comuns.
 
@@ -23,10 +23,10 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/3fuqBFBW-rE](https://y
 
 | Campo / Label na tela | Origem no banco de dados (fórmula) | Onde é calculado |
 |---|---|---|
-| Tabelas Aux. → WhatsApp | Painel com o resumo de mensagens, a definição da mensagem, o envio manual de lembretes e o telefone/chave da integração antiga (WhatsGW). | Administrador |
+| Configurações → WhatsApp | Painel com o resumo de mensagens, a definição da mensagem, o envio manual de lembretes e o telefone/chave da integração antiga (WhatsGW). | Administrador |
 | Agenda → Enviar lembretes | Atalho para a tela de envio manual dos lembretes de hoje e de amanhã. | Recepção / Administrador |
-| Tabelas Aux. → WhatsApp Meta | Seis abas: Configuração (conta da Meta, lembrete e filtros), Templates, Disparos, Mensagens, Marketing e Ausentes. | Administrador |
-| Cadastros → Paciente → Dados principais | A opção Não autorizo receber lembretes e confirmações por WhatsApp, logo abaixo dos telefones. O envio usa o Celular 1. | Recepção / Administrador |
+| Configurações → WhatsApp Meta | Seis abas: Configuração (conta da Meta, lembrete e filtros), Templates, Disparos, Mensagens, Marketing e Ausentes. | Administrador |
+| Cadastros → Pacientes → Dados principais | A opção Não autorizo receber lembretes e confirmações por WhatsApp, logo abaixo dos telefones. O envio usa o Celular 1. | Recepção / Administrador |
 | Agenda → faixa Respostas (e Mais opções → Respostas WhatsApp) | Resumo do dia na própria Agenda e, ao abrir, as respostas dos pacientes de ontem, hoje e amanhã, com o botão Reenviar para as mensagens que falharam. | Recepção / Administrador |
 
 ![Painel WhatsApp: cartões de resumo, mensagem de aviso, lembretes do dia (envio manual) e integração antiga.](00-painel-whatsapp.png)
@@ -107,7 +107,7 @@ Escolhendo App do Clinsis em App da Meta, a tela mostra o passo a passo e dispen
 
 ## 3. Configuração no ClinSis
 
-Em Tabelas Aux. → WhatsApp Meta, aba Configuração. No alto, um quadro de ativação mostra o que ainda falta: WABA ID e Phone Number ID, token salvo, link público de confirmação, template aprovado vinculado ao lembrete, integração ativa e lembrete de agendamento ativo. As etiquetas API e Envio automático indicam se o servidor está pronto e se o envio está ligado.
+Em Configurações → WhatsApp Meta, aba Configuração. No alto, um quadro de ativação mostra o que ainda falta: WABA ID e Phone Number ID, token salvo, link público de confirmação, template aprovado vinculado ao lembrete, integração ativa e lembrete de agendamento ativo. As etiquetas API e Envio automático indicam se o servidor está pronto e se o envio está ligado.
 
 ![Configuração: lista de verificação da ativação, dados da conta da Meta e ajustes do lembrete.](03-meta-configuracao.png)
 

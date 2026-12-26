@@ -2,7 +2,7 @@
 
 _Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano_
 
-Versão 2.0 — 13/12/2026
+Versão 2.0 — 26/12/2026
 
 Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar e gera a Conta a Receber correspondente, sem lançar uma conta manual por paciente. A especialidade pode cobrar por sessão (valor da Tabela de Valores para Cobrança) ou por paciente (valor do plano escolhido para ele).
 
@@ -12,11 +12,11 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/FNK3Uv_RqAs](https://y
 
 ## Por sessão ou por paciente
 
-Em Tabelas Aux. → Especialidade, o campo Forma de cálculo define como cada especialidade é cobrada. A mesma forma vale para o pagamento do profissional.
+Em Configurações → Especialidade, o campo Forma de cálculo define como cada especialidade é cobrada. A mesma forma vale para o pagamento do profissional.
 
 | Forma de cálculo | Como o valor é calculado | De onde vem o valor |
 |---|---|---|
-| Por sessão | Cada sessão do mês que entra no filtro é uma unidade a cobrar. | Tabelas Aux. → Tab. Cobrança |
+| Por sessão | Cada sessão do mês que entra no filtro é uma unidade a cobrar. | Configurações → Tab. Cobrança |
 | Por paciente | O paciente é cobrado uma única vez no mês, independentemente do número de sessões. | Plano (serviço) escolhido para o paciente |
 
 ![Lista de especialidades com a coluna Forma de cálculo. No exemplo, Jiu Jitsu é "Por paciente".](21-especialidade-forma-calculo.png)
@@ -25,7 +25,7 @@ _Lista de especialidades com a coluna Forma de cálculo. No exemplo, Jiu Jitsu �
 
 ## Configuração para cobrança por sessão: Tab. Cobrança
 
-Em Tabelas Aux. → Tab. Cobrança ficam os valores por sessão, em três abas:
+Em Configurações → Tab. Cobrança ficam os valores por sessão, em três abas:
 
 | Campo / Label na tela | Origem no banco de dados (fórmula) | Onde é calculado |
 |---|---|---|
@@ -55,7 +55,7 @@ _Aba Operadora: valores por convênio._
 
 ## Configuração para cobrança por paciente: planos
 
-Cada plano é um serviço em Tabelas Aux. → Serviços (ex.: Jiu Trimestral, Jiu Semestral), com o seu preço. Em Especialidades relacionadas, marque as especialidades que usam o plano. Sem esse vínculo, o serviço não é oferecido como plano no relatório.
+Cada plano é um serviço em Configurações → Serviços (ex.: Jiu Trimestral, Jiu Semestral), com o seu preço. Em Especialidades relacionadas, marque as especialidades que usam o plano. Sem esse vínculo, o serviço não é oferecido como plano no relatório.
 
 ![Serviços com o preço e as especialidades relacionadas.](22-servicos-lista.png)
 

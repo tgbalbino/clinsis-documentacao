@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.2'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 TITULO = "Cadastro de Conta Financeira"
 SUBTITULO = "O que é, onde é usada e a validação Conta Financeira x Forma de Pagamento"
 VIDEO_NOME = "https://youtu.be/m-j4pqukoHg"
@@ -35,7 +35,7 @@ blocks = [
           '(conta corrente da clínica), "SICOOB CONTA CORRENTE" ou "CAIXA" (o dinheiro em espécie na '
           'recepção). Sem Conta Financeira o sistema não sabe <b>onde</b> o dinheiro foi parar, e por '
           'isso ela é obrigatória em toda baixa de Conta a Pagar e de Conta a Receber, e também na baixa automática do Checkin.'),
-    ('p', 'O cadastro fica em <b>Financeiro → Cadastros → Contas Financeiras</b> (acesso do administrador).'),
+    ('p', 'O cadastro fica em <b>Configurações → Contas Financeiras</b> (acesso do administrador).'),
     ('img', '00-lista-contas-financeiras.png',
      'Lista de Contas Financeiras. A coluna "Tipo" mostra "Banco" quando a conta tem dados bancários '
      'e "Caixa" quando é uma conta sem banco (dinheiro em espécie).'),
@@ -85,7 +85,7 @@ blocks = [
           'pagamento do Checkin.'),
 
     ('h2', 'Como configurar (passo a passo)'),
-    ('p', '<b>Passo 1 — Formas de pagamento da clínica.</b> Em <b>Tabelas Aux. → Formas de Pagamento</b> '
+    ('p', '<b>Passo 1 — Formas de pagamento da clínica.</b> Em <b>Configurações → Formas de Pagamento</b> '
           'ficam as formas com as quais a clínica trabalha (Cartão de Crédito, Débito, Cheque, Dinheiro, Pix). '
           'Só as formas <b>ativas</b> aqui são oferecidas nas telas de baixa e servem de sugestão inicial '
           'para as contas novas.'),
@@ -135,7 +135,7 @@ blocks = [
     ('h2', 'Conta Financeira do Checkin'),
     ('p', 'O pagamento feito no Checkin do paciente gera uma Conta a Receber e sua baixa automática. '
           'Como não existe um campo para o recepcionista escolher a conta, o sistema usa a definida no '
-          'parâmetro <b>IdContaFinanceiraCheckin</b> (<b>Tabelas Aux. → Parâmetros</b>). '
+          'parâmetro <b>IdContaFinanceiraCheckin</b> (<b>Configurações → Parâmetros</b>). '
           'A forma de pagamento escolhida no Checkin também é validada contra essa conta.'),
     ('img', '24-parametro-conta-financeira-checkin.png',
      'Tela de Parâmetros: a linha "Conta financeira usada na baixa automática do ContaReceber gerado '

@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '12/12/2026'
+DATA = '26/12/2026'
 TITULO = "Prontuário — Configuração"
 SUBTITULO = "Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem"
 VIDEO_NOME = "https://youtu.be/UooiBIYoubQ"
@@ -27,8 +27,8 @@ blocks = [
     ('h2', 'Visão geral: o que configurar e quem faz'),
     ('tabelagen', ['Configuração', 'Quem faz', 'Onde'],
      [
-         ['Tipo de prontuário', 'Administrador', 'Menu Prontuário → Tipos'],
-         ['Alíneas do tipo (os campos)', 'Administrador', 'Menu Prontuário → Alíneas'],
+         ['Tipo de prontuário', 'Administrador', 'Configurações → Tipos de Prontuário'],
+         ['Alíneas do tipo (os campos)', 'Administrador', 'Configurações → Alíneas do Prontuário'],
          ['Texto padrão', 'Cada profissional (são pessoais)', 'Menu Prontuário → Textos padrão (área do profissional)'],
      ], [5.0, 5.0, 7.5]),
     ('p', 'A ordem natural é: <b>1)</b> criar o Tipo, <b>2)</b> cadastrar as Alíneas dele, <b>3)</b> cada profissional cria '
@@ -123,7 +123,7 @@ blocks = [
     ('h2', '2.3 Excluir ou renomear uma alínea que já tem respostas'),
     ('p', 'Excluir uma alínea que <b>já tem respostas</b> apenas a <b>desativa</b>: ela deixa de aparecer em prontuários novos e os já preenchidos continuam como estavam. '
           'Renomear o título de uma alínea <b>não altera os prontuários já finalizados</b>: ao finalizar, o sistema grava o título e a descrição das opções marcadas daquele momento.'),
-    ('p', 'Para o profissional poder <b>cancelar</b> prontuários, a clínica precisa habilitar o parâmetro <b>ProntuarioCancelarProprio</b> (valor 1) em <b>Tabelas Aux. → Parâmetros</b> e ter motivos em '
+    ('p', 'Para o profissional poder <b>cancelar</b> prontuários, a clínica precisa habilitar o parâmetro <b>ProntuarioCancelarProprio</b> (valor 1) em <b>Configurações → Parâmetros</b> e ter motivos em '
           '<b>Cancelamento de Prontuário</b> no cadastro de Motivos. Veja o manual de Uso do Prontuário.'),
 
     ('h2', '3. Textos padrão'),

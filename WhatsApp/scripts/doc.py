@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '09/12/2026'
+DATA = '26/12/2026'
 TITULO = 'WhatsApp - lembretes e confirmações'
 SUBTITULO = 'Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento'
 VIDEO_NOME = "https://youtu.be/3fuqBFBW-rE"
@@ -35,10 +35,10 @@ blocks = [
 
     ('h2', 'Onde fica no sistema'),
     ('tabela', [
-        ('Tabelas Aux. → WhatsApp', 'Painel com o resumo de mensagens, a definição da mensagem, o envio manual de lembretes e o telefone/chave da integração antiga (WhatsGW).', 'Administrador'),
+        ('Configurações → WhatsApp', 'Painel com o resumo de mensagens, a definição da mensagem, o envio manual de lembretes e o telefone/chave da integração antiga (WhatsGW).', 'Administrador'),
         ('Agenda → Enviar lembretes', 'Atalho para a tela de envio manual dos lembretes de hoje e de amanhã.', 'Recepção / Administrador'),
-        ('Tabelas Aux. → WhatsApp Meta', 'Seis abas: <b>Configuração</b> (conta da Meta, lembrete e filtros), <b>Templates</b>, <b>Disparos</b>, <b>Mensagens</b>, <b>Marketing</b> e <b>Ausentes</b>.', 'Administrador'),
-        ('Cadastros → Paciente → Dados principais', 'A opção <b>Não autorizo receber lembretes e confirmações por WhatsApp</b>, logo abaixo dos telefones. O envio usa o <b>Celular 1</b>.', 'Recepção / Administrador'),
+        ('Configurações → WhatsApp Meta', 'Seis abas: <b>Configuração</b> (conta da Meta, lembrete e filtros), <b>Templates</b>, <b>Disparos</b>, <b>Mensagens</b>, <b>Marketing</b> e <b>Ausentes</b>.', 'Administrador'),
+        ('Cadastros → Pacientes → Dados principais', 'A opção <b>Não autorizo receber lembretes e confirmações por WhatsApp</b>, logo abaixo dos telefones. O envio usa o <b>Celular 1</b>.', 'Recepção / Administrador'),
         ('Agenda → faixa Respostas (e Mais opções → Respostas WhatsApp)', 'Resumo do dia na própria Agenda e, ao abrir, as respostas dos pacientes de ontem, hoje e amanhã, com o botão Reenviar para as mensagens que falharam.', 'Recepção / Administrador'),
     ]),
     ('img', '00-painel-whatsapp.png', 'Painel WhatsApp: cartões de resumo, mensagem de aviso, lembretes do dia (envio manual) e integração antiga.'),
@@ -108,7 +108,7 @@ blocks = [
     ], [1.6, 15.9]),
 
     ('h2', '3. Configuração no ClinSis'),
-    ('p', 'Em <b>Tabelas Aux. → WhatsApp Meta</b>, aba <b>Configuração</b>. No alto, um quadro de <b>ativação</b> mostra o que ainda falta: '
+    ('p', 'Em <b>Configurações → WhatsApp Meta</b>, aba <b>Configuração</b>. No alto, um quadro de <b>ativação</b> mostra o que ainda falta: '
           'WABA ID e Phone Number ID, token salvo, link público de confirmação, template aprovado vinculado ao lembrete, integração ativa e '
           'lembrete de agendamento ativo. As etiquetas <b>API</b> e <b>Envio automático</b> indicam se o servidor está pronto e se o envio está ligado.'),
     ('img', '03-meta-configuracao.png', 'Configuração: lista de verificação da ativação, dados da conta da Meta e ajustes do lembrete.'),

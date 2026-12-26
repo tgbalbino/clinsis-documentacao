@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '18/10/2026'
+DATA = '26/12/2026'
 NOME = 'Divergencias_e_Fechamento_do_Mes'
 TITULO = "Divergências de Sessão e Fechar Mês da Agenda"
 SUBTITULO = "Como acertar a quantidade de sessões de cada mês e como marcar como Ausente o que ficou em branco"
@@ -42,7 +42,7 @@ blocks = [
               'Agendamentos com <b>apenas 1 sessão</b> costumam ser marcações pontuais de propósito: confira antes de ajustar.'),
 
     ('h2', 'Aviso de feriados do mês'),
-    ('p', 'No alto da tela, quando o mês tem feriados cadastrados em <b>Tabelas Aux. → Feriados</b>, aparece um aviso azul listando '
+    ('p', 'No alto da tela, quando o mês tem feriados cadastrados em <b>Configurações → Feriados</b>, aparece um aviso azul listando '
           'cada um com a <b>data</b>, o <b>dia da semana</b> e o <b>nome</b> (por exemplo, "12/10 (Segunda) Nossa Senhora Aparecida"). '
           'As sessões esperadas já descontam esses dias: se há um feriado numa segunda-feira de um mês com 4 segundas, as '
           'segundas passam a esperar 3 sessões. Para o feriado valer, ele precisa estar cadastrado na clínica.'),
@@ -106,7 +106,7 @@ blocks = [
     ('h2', 'Cuidados antes de fechar um mês'),
     ('aviso', '<b>O Dashboard muda.</b> Todas as sessões em branco passam a ser Ausente: a <b>Taxa de Absenteísmo</b> e o percentual de <b>Ausentes</b> sobem de uma vez, '
               'e o percentual de <b>Sem marcação</b> do mês cai para perto de zero. Esse é o resultado esperado, mas avise quem acompanha os números.'),
-    ('aviso', '<b>Comece por um mês pequeno</b> e confira a prévia antes de confirmar. Cadastre os <b>feriados</b> do mês em Tabelas Aux. → Feriados <b>antes</b> de fechar: '
+    ('aviso', '<b>Comece por um mês pequeno</b> e confira a prévia antes de confirmar. Cadastre os <b>feriados</b> do mês em Configurações → Feriados <b>antes</b> de fechar: '
               'um feriado cadastrado depois do fechamento não corrige sozinho as sessões que já foram marcadas (use Desfazer e feche de novo).'),
     ('aviso', '<b>Quem pode:</b> apenas os perfis de atendimento e administrador. O profissional não consegue fechar nem desfazer.'),
 
@@ -114,7 +114,7 @@ blocks = [
     ('tabelagen', ['Pergunta', 'Resposta'],
      [
          ['Posso fechar o mês atual?', 'Não. Só meses que já terminaram. Para o mês em andamento, marque as sessões na própria Agenda.'],
-         ['A sessão caiu num feriado que não está cadastrado. E agora?', 'Cadastre o feriado em Tabelas Aux. → Feriados. Se já fechou, use Desfazer e feche de novo.'],
+         ['A sessão caiu num feriado que não está cadastrado. E agora?', 'Cadastre o feriado em Configurações → Feriados. Se já fechou, use Desfazer e feche de novo.'],
          ['Por que sobraram sessões em branco depois de fechar?', 'Eram de agendamentos marcados por data (não semanais), caíram em feriado ou foram marcadas depois do fechamento.'],
          ['O fechamento apaga marcações que já fiz?', 'Não. Só sessões em branco são marcadas. Presente, Ausente, justificada, desmarcações e remarcações ficam como estão.'],
          ['Quantas vezes posso fechar a mesma agenda?', 'Quantas quiser: se não há mais sessões em branco, o sistema avisa que não há nada a marcar.'],

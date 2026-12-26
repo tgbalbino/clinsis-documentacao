@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.1'
-DATA = '16/10/2026'
+DATA = '26/12/2026'
 TITULO = 'Checkin de Paciente'
 SUBTITULO = 'Registrar a chegada do paciente e, se houver cobrança, já receber na hora'
 VIDEO_NOME = "https://youtu.be/ifvL23xnsPY"
@@ -31,7 +31,7 @@ blocks = [
 
     ('h2', 'Antes de usar'),
     ('tabelagen', ['O que precisa existir', 'Onde configurar / como conferir'], [
-        ['Parâmetros do Checkin', 'Em <b>Tabelas Aux. → Parâmetros</b>, configure <b>IdPlanoContaCheckin</b> (Plano de Conta), <b>IdCentroCustoCheckin</b> (Centro de Custo) e <b>IdContaFinanceiraCheckin</b> (Conta Financeira que recebe o valor). Cada um deve apontar para um cadastro que exista e esteja ativo; se o cadastro for excluído depois, o Checkin com pagamento passa a falhar até o parâmetro ser corrigido. A mensagem de erro diz qual dos três está errado.'],
+        ['Parâmetros do Checkin', 'Em <b>Configurações → Parâmetros</b>, configure <b>IdPlanoContaCheckin</b> (Plano de Conta), <b>IdCentroCustoCheckin</b> (Centro de Custo) e <b>IdContaFinanceiraCheckin</b> (Conta Financeira que recebe o valor). Cada um deve apontar para um cadastro que exista e esteja ativo; se o cadastro for excluído depois, o Checkin com pagamento passa a falhar até o parâmetro ser corrigido. A mensagem de erro diz qual dos três está errado.'],
         ['Caixa aberto', 'Se o usuário controla caixa, é preciso <b>abrir o caixa</b> antes (menu Caixa). Sem isso, o sistema avisa: "Nenhum caixa aberto para o usuário. Abra o caixa antes de registrar o recebimento."'],
         ['Plano Próprio', 'O Checkin trabalha com pacientes de <b>Plano Próprio</b> (por exemplo, operadora PROPRIO). Se nem o cadastro do paciente nem o agendamento forem de plano próprio, o sistema avisa e não confirma. Se só o agendamento for, ele pergunta se deseja atualizar o cadastro do paciente.'],
         ['Horário de hoje e valor', 'O paciente precisa ter um horário marcado <b>hoje</b>, com uma especialidade que tenha valor em <b>Config → Cobrança</b>.'],
@@ -92,7 +92,7 @@ blocks = [
         ['Selecione ao menos um horário e informe o valor', 'Nenhum horário marcado ou sem valor a receber.', 'Marque o horário e confira o Tipo de preço.'],
         ['Nenhum caixa aberto para o usuário...', 'O usuário controla caixa e ainda não abriu.', 'Abra o caixa e confirme de novo.'],
         ['Paciente não está vinculado a um Plano Próprio...', 'Nem o cadastro nem o agendamento são de plano próprio.', 'Ajuste a operadora do agendamento ou do cadastro do paciente.'],
-        ['Erro citando Plano de Conta, Centro de Custo ou Conta Financeira', 'Parâmetro do Checkin vazio ou apontando para cadastro excluído.', 'Corrija em Tabelas Aux. → Parâmetros.'],
+        ['Erro citando Plano de Conta, Centro de Custo ou Conta Financeira', 'Parâmetro do Checkin vazio ou apontando para cadastro excluído.', 'Corrija em Configurações → Parâmetros.'],
     ], [5.4, 5.6, 6.5]),
 ]
 

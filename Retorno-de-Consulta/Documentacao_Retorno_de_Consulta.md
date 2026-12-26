@@ -2,7 +2,7 @@
 
 _Simulação de marcação de um retorno, do prazo ao relatório_
 
-Versão 1.0 — 20/12/2026
+Versão 1.0 — 26/12/2026
 
 O retorno é a volta do paciente por causa de uma consulta anterior. Ele não gera cobrança nem entra no faturamento. Este guia simula dois retornos: um dentro do prazo e outro fora dele. Nomes e datas são fictícios.
 
@@ -14,7 +14,7 @@ O retorno precisa estar habilitado para a clínica (opção AG_RETORNO, feita pe
 
 ## 1. Definir o prazo de retorno
 
-Em Tabelas Aux. &gt; Prazo de Retorno (somente administrador), informe o prazo padrão da clínica. Depois cadastre as exceções. No exemplo, a clínica usa 30 dias e a Dra. Ana usa 15 dias, com 1 retorno por consulta.
+Em Configurações &gt; Prazo de Retorno (somente administrador), informe o prazo padrão da clínica. Depois cadastre as exceções. No exemplo, a clínica usa 30 dias e a Dra. Ana usa 15 dias, com 1 retorno por consulta.
 
 ![Prazo padrão de 30 dias e exceção de 15 dias para a Dra. Ana](scripts/screenshots/01-prazo.png)
 

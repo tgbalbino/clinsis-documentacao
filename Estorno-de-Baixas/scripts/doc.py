@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '07/10/2026'
+DATA = '26/12/2026'
 NOME = 'Estorno_de_Baixas'
 TITULO = "Estorno de Baixas"
 SUBTITULO = "Contas a Receber e Contas a Pagar: como estornar e como conferir no Dashboard e nos relatórios"
@@ -60,7 +60,7 @@ blocks = [
           'título, ativas e estornadas. Para estornar, clique na <b>lixeira vermelha</b> da linha.'),
     ('img', '06-receber-historico.png', 'Aba Histórico / Estornos: a baixa de R$ 400,00 está ativa e tem o botão de estorno.'),
     ('p', 'O sistema pede o <b>motivo do cancelamento</b>, que é obrigatório. Os motivos são cadastrados em '
-          '<b>Tabelas Aux. → Motivo Estorno</b>; no exemplo: <i>Recebimento lançado em conta errada</i>, '
+          '<b>Configurações → Motivo Estorno</b>; no exemplo: <i>Recebimento lançado em conta errada</i>, '
           '<i>Valor ou data do recebimento incorretos</i>, <i>Recebimento registrado em duplicidade</i> e '
           '<i>Recebimento não realizado</i>.'),
     ('img', '07-receber-motivo.png', 'Escolha do motivo e confirmação do cancelamento.'),

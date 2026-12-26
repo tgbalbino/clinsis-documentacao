@@ -22,7 +22,7 @@ if quadro.width < 1000:
     fundo.paste(quadro, ((1000 - quadro.width) // 2, 10))
     fundo.save(os.path.join(SHOTS, "12-dashboard.png"))
 
-VERSAO, DATA = "1.0", "20/12/2026"
+VERSAO, DATA = "1.0", "26/12/2026"
 TITULO = "Retorno de consulta"
 SUBTITULO = "Simulação de marcação de um retorno, do prazo ao relatório"
 INTRO = ("O retorno é a volta do paciente por causa de uma consulta anterior. Ele <b>não gera cobrança nem entra "
@@ -34,7 +34,7 @@ blocks = [
     ('p', 'O retorno precisa estar habilitado para a clínica (opção <b>AG_RETORNO</b>, feita pelo suporte) e vale '
           'para a agenda por data. No exemplo, a Dra. Ana Modelo atendeu dois pacientes em 04/01/2027.'),
     ('h2', '1. Definir o prazo de retorno'),
-    ('p', 'Em <b>Tabelas Aux. &gt; Prazo de Retorno</b> (somente administrador), informe o prazo padrão da clínica. '
+    ('p', 'Em <b>Configurações &gt; Prazo de Retorno</b> (somente administrador), informe o prazo padrão da clínica. '
           'Depois cadastre as exceções. No exemplo, a clínica usa <b>30 dias</b> e a Dra. Ana usa <b>15 dias</b>, '
           'com 1 retorno por consulta.'),
     ('img', '01-prazo.png', 'Prazo padrão de 30 dias e exceção de 15 dias para a Dra. Ana'),

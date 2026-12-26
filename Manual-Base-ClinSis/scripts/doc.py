@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '12/12/2026'
+DATA = '26/12/2026'
 TITULO = "Manual Base do ClinSis"
 SUBTITULO = "O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões"
 VIDEO_NOME = "https://youtu.be/6EkLcDxnevo"
@@ -55,19 +55,33 @@ blocos = [
 
     ('h2', 'Funcionalidades base (menu lateral)'),
     ('tabelagen', ['Menu', 'Para que serve'], [
-        ['Cadastros', 'Acessos, Clínica, Setores, Medicação, Exame, Paciente, Profissional, Operadora, Fornecedor e Pessoa.'],
+        ['Cadastros', 'Acessos, Clínica, Setores, Medicação, Exame, Pacientes, Profissionais, Operadoras, Fornecedor, Pessoa e Aniversariantes.'],
         ['Agenda', 'Criar a agenda do mês, definir os horários dos profissionais e agendar pacientes.'],
         ['Dashboard Agenda', 'Painel gerencial com cartões, gráficos e tabelas da agenda (ocupação, presença, faturamento por convênio).'],
         ['Atendimento', 'Lista dos atendimentos realizados pelos profissionais.'],
-        ['Prontuário', 'Tipos e alíneas (modelos), prontuário do profissional e prontuários por paciente.'],
+        ['Prontuário', 'Prontuários do profissional e, no botão <b>Por paciente</b>, o histórico de um paciente.'],
         ['Contrato', 'Contratos de atendimento com pacientes, inclusive com assinatura eletrônica (D4Sign).'],
         ['Doc. Faturamento', 'Guias/documentos de faturamento de convênios e relatório de faturamento.'],
         ['Caixa', 'Abertura e fechamento de caixa, solicitações de cancelamento e histórico.'],
         ['Protocolo', 'Protocolos de atendimento (módulo opcional da clínica).'],
-        ['Tabelas Aux.', 'Configurações: Horários, Especialidade, Feriados, Formas de Pagamento, Tabelas de Valores, Parâmetros, Layout de Contrato, entre outras.'],
+        ['Configurações', 'Página única, com busca, só para o administrador: Horários, Especialidade, Feriados, Formas de Pagamento, Tabelas de Valores, Parâmetros, Layout de Contrato, Tipos e Alíneas do Prontuário, Plano de Contas, Centro de Custos e Contas Financeiras, entre outras.'],
         ['Relatórios', 'Relatórios de Cobrança, Paciente, Agenda, Prontuário, Pagamentos e Contratos.'],
-        ['Financeiro', 'Contas a Pagar, Contas a Receber, Movimentos Financeiros, Plano de Contas, Centro de Custos, Contas Financeiras, Dashboard e Fluxo de Caixa.'],
+        ['Financeiro', 'Contas a Pagar, Contas a Receber, Movimentos Financeiros, Cheques, Conciliação OFX, Dashboard e Fluxo de Caixa.'],
     ], [3.6, 13.9]),
+    ('img', 'a02-configuracoes.png', 'Configurações: todas as telas de configuração em grupos, com busca no alto (só para o administrador).'),
+
+    ('h2', 'Se você usava o menu antigo'),
+    ('p', 'Nenhuma tela foi removida. Alguns itens mudaram de lugar:'),
+    ('tabelagen', ['Antes', 'Agora'], [
+        ['Tabelas Aux.', 'Configurações'],
+        ['Prontuário → Tipos e Alíneas', 'Configurações, grupo Atendimento e prontuário'],
+        ['Financeiro → Cadastros', 'Configurações, grupo Financeiro'],
+        ['Paciente → Entrada, Saída, Inativação e Revisão cadastral', 'Botões no alto de Cadastros → Pacientes'],
+        ['Profissional → Inativação', 'Botão no alto de Cadastros → Profissionais'],
+        ['Categ. Fornecedor', 'Botão Categorias em Cadastros → Fornecedor'],
+        ['Prontuário → Pacientes', 'Botão Por paciente na tela Prontuário'],
+        ['Protocolo → Novo e Relatório', 'Botões no alto da tela Protocolo'],
+    ], [8.2, 9.3]),
     ('aviso', 'Alguns módulos (Contrato, Doc. Faturamento, Caixa, Protocolo, Check-In) são <b>opcionais</b> e só '
               'aparecem para clínicas que os contrataram/ativaram.'),
 
@@ -86,7 +100,7 @@ blocos = [
     ('p', 'Tudo no ClinSis segue uma ordem natural. Cada etapa depende da anterior:'),
     ('img', 'h01-fluxo.png', 'Fluxo geral: Cadastros → Agenda → Atendimento e Prontuário → Financeiro.'),
     ('tabelagen', ['Etapa', 'O que acontece', 'Onde fazer'], [
-        ['1. Cadastros', 'Cadastra-se a clínica, os setores, as especialidades, os profissionais, os pacientes, os convênios e os acessos (logins) da equipe.', 'Menu Cadastros e Tabelas Aux.'],
+        ['1. Cadastros', 'Cadastra-se a clínica, os setores, as especialidades, os profissionais, os pacientes, os convênios e os acessos (logins) da equipe.', 'Menus Cadastros e Configurações'],
         ['2. Agenda', 'Cria-se a agenda do mês, definem-se os horários de cada profissional e vinculam-se os pacientes aos horários.', 'Menu Agenda'],
         ['3. Atendimento e Prontuário', 'A cada sessão marca-se presença ou ausência; o profissional registra o prontuário do paciente.', 'Agenda (sessões), menus Atendimento e Prontuário'],
         ['4. Contas a Receber', 'O atendimento gera cobrança: pelo Check-in (particular), pela Cobrança de Paciente ou pelo faturamento de convênio. Cada cobrança vira uma <b>Conta a Receber</b>, que é baixada quando o pagamento entra.', 'Financeiro → Contas a Receber'],
@@ -108,11 +122,11 @@ blocos = [
     ('tabelagen', ['Ordem', 'Cadastro', 'Menu', 'Por que é necessário'], [
         ['1', 'Clínica', 'Cadastros → Clínica', 'Dados da clínica (endereço, contato, responsável) e contadores de pacientes, profissionais e acessos.'],
         ['2', 'Setores', 'Cadastros → Setores', 'Áreas da equipe (ex.: Recepção, Contabilidade). Usado ao criar o acesso de cada usuário.'],
-        ['3', 'Especialidades', 'Tabelas Aux. → Especialidade', 'Tipos de atendimento (Fisioterapia, Psicologia…). Cada agendamento tem uma especialidade.'],
-        ['4', 'Operadoras (convênios)', 'Cadastros → Operadora', 'Convênios/planos atendidos. Um atendimento é Particular ou vinculado a um plano.'],
-        ['5', 'Profissionais', 'Cadastros → Profissional', 'Quem atende. Só profissionais cadastrados podem ter horários na agenda.'],
-        ['6', 'Pacientes', 'Cadastros → Paciente', 'Quem é atendido. Só pacientes cadastrados podem ser vinculados a um horário.'],
-        ['7', 'Horários', 'Tabelas Aux. → Horários', 'Lista de horários que a clínica trabalha (07:00, 07:30…). Base para os horários de cada profissional.'],
+        ['3', 'Especialidades', 'Configurações → Especialidade', 'Tipos de atendimento (Fisioterapia, Psicologia…). Cada agendamento tem uma especialidade.'],
+        ['4', 'Operadoras (convênios)', 'Cadastros → Operadoras', 'Convênios/planos atendidos. Um atendimento é Particular ou vinculado a um plano.'],
+        ['5', 'Profissionais', 'Cadastros → Profissionais', 'Quem atende. Só profissionais cadastrados podem ter horários na agenda.'],
+        ['6', 'Pacientes', 'Cadastros → Pacientes', 'Quem é atendido. Só pacientes cadastrados podem ser vinculados a um horário.'],
+        ['7', 'Horários', 'Configurações → Horários', 'Lista de horários que a clínica trabalha (07:00, 07:30…). Base para os horários de cada profissional.'],
         ['8', 'Acessos', 'Cadastros → Acessos', 'Logins da equipe (Atendente, Profissional), com perfil e setor.'],
     ], [1.4, 3.4, 4.3, 8.4]),
 
@@ -132,19 +146,19 @@ blocos = [
           'na agenda, ex.: FONO), <b>Tipo de Cobrança</b> (Por Sessão ou Paciente) e '
           '<b>Relatório Compartilhado (Prontuários)</b>, que controla se um profissional enxerga o '
           'prontuário finalizado de um colega. Os detalhes estão no manual "Cadastro de Especialidades".'),
-    ('img', 'c03-especialidades.png', 'Tabelas Aux. → Especialidade: descrição, abreviação, tipo de cobrança, compartilhamento de relatório e situação.'),
+    ('img', 'c03-especialidades.png', 'Configurações → Especialidade: descrição, abreviação, tipo de cobrança, compartilhamento de relatório e situação.'),
 
     ('h2', 'Profissionais'),
     ('p', 'O cadastro do profissional reúne CPF, nome, data de nascimento, <b>Locação</b>, <b>Nome Agenda</b> '
           '(o nome curto que aparece na grade da agenda), registro profissional (conselho), endereço, '
           'contatos e se é estagiário. Os campos marcados com <font color="red">*</font> são obrigatórios. '
-          'O profissional pode ser ativado ou inativado, um a um no cadastro ou em massa pelo menu Profissional → Inativação.'),
-    ('p', 'Em <b>Cadastros → Profissional → Listar</b> ficam todos os profissionais. No alto, o botão <b>Novo</b> abre o cadastro, e a pesquisa por nome ou CPF '
+          'O profissional pode ser ativado ou inativado, um a um no cadastro ou em massa pelo botão <b>Inativação</b>, no alto da lista de profissionais.'),
+    ('p', 'Em <b>Cadastros → Profissionais</b> ficam todos os profissionais. No alto, o botão <b>Novo</b> abre o cadastro, e a pesquisa por nome ou CPF '
           'tem três filtros: <b>Estágio</b> (Ambos, Só Profissionais ou Só Estagiários), <b>Especialidade</b> e <b>Ativo</b> (Ativo, Inativo ou <b>Ambos</b>, para ver ativos e inativos juntos). '
           'A primeira coluna mostra um visto verde para o profissional ativo e um X vermelho para o inativo, e a linha do inativo aparece em vermelho. '
           'Na coluna <b>Acesso</b>, o ícone verde com visto indica que o profissional já tem login; o ícone azul com sinal de mais (<b>Liberar Acesso</b>) permite criar o acesso dele com um clique.'),
-    ('img', 'c04-profissional-lista.png', 'Cadastros → Profissional → Listar, com o filtro Ativo em Ambos: inativos em vermelho, coluna Acesso e botão Novo no alto.'),
-    ('img', 'c05-profissional-cadastro.png', 'Cadastros → Profissional → Cadastro: dados pessoais, endereço e contato. O botão Novo fica no cabeçalho da tela.'),
+    ('img', 'c04-profissional-lista.png', 'Cadastros → Profissionais, com o filtro Ativo em Ambos: inativos em vermelho, coluna Acesso e botão Novo no alto.'),
+    ('img', 'c05-profissional-cadastro.png', 'Cadastros → Profissionais → Novo: dados pessoais, endereço e contato. O botão Novo fica no cabeçalho da tela.'),
     ('aviso', 'O profissional e o usuário de acesso dele são ligados pelo <b>CPF</b>. Se o <b>nome</b> ou a <b>data de nascimento</b> for alterado no cadastro do profissional (ou da pessoa), o nome do usuário de acesso é atualizado junto; '
               'e se o próprio usuário alterar o nome ou a data de nascimento em <b>Perfil</b>, o cadastro do profissional também é atualizado.'),
 
@@ -152,20 +166,21 @@ blocos = [
     ('p', 'O cadastro do paciente pede CPF, titular, nome, data de nascimento, sexo, mãe, pai, estado civil, '
           'endereço e celular (campos com <font color="red">*</font>), além de dados opcionais como RG, '
           'CPS (carteira do convênio), indicação médica, doença/alergia e responsável, com anexo de laudo. '
-          'Depois de cadastrado, o paciente pode ser vinculado a horários da agenda. No menu Paciente '
-          'também existem <b>Entrada</b> e <b>Saída</b> (registro do tipo, data e motivo da entrada ou saída '
+          'Depois de cadastrado, o paciente pode ser vinculado a horários da agenda. No alto da lista de pacientes '
+          'ficam os botões <b>Entrada</b> e <b>Saída</b> (registro do tipo, data e motivo da entrada ou saída '
           'do paciente no tratamento) e <b>Inativação</b>.'),
     ('p', 'O botão <b>Novo</b> fica no cabeçalho da tela de cadastro (Paciente, Profissional, Operadora e Serviço). Na aba <b>Dados principais</b>, o campo <b>Celular para WhatsApp</b> e a '
           'autorização de recebimento ficam logo abaixo dos telefones (veja o manual do WhatsApp). Quando a data de nascimento indica um paciente menor de 15 anos, o <b>Estado Civil</b> vazio é preenchido com <b>Solteiro</b>.'),
-    ('img', 'c07-paciente-cadastro.png', 'Cadastros → Paciente → Cadastro: dados pessoais, endereço, outras informações (incluindo o Celular para WhatsApp), responsável e laudo.'),
+    ('img', 'c06-paciente-lista.png', 'Cadastros → Pacientes: lista com os botões Entrada, Saída, Inativação e Revisão cadastral no alto.'),
+    ('img', 'c07-paciente-cadastro.png', 'Cadastros → Pacientes → Novo: dados pessoais, endereço, outras informações (incluindo o Celular para WhatsApp), responsável e laudo.'),
 
     ('h2', 'Operadoras (convênios)'),
     ('p', 'Cadastro dos convênios/planos atendidos pela clínica. No agendamento, o paciente atendido por '
           'convênio (Atendimento Particular = Não) é vinculado a uma operadora; o atendimento '
-          '"PROPRIO" representa o particular. O submenu tem Listar, Cadastro e a relação de pacientes por operadora.'),
-    ('img', 'c08-operadoras.png', 'Cadastros → Operadora → Listar: convênios cadastrados.'),
-    ('p', 'Em <b>Cadastros → Operadora → Pacientes</b> ficam os pacientes de cada operadora própria. Para cada paciente há <b>Gerar Cartão</b>, <b>Renovar Plano</b> e, quando o paciente ainda não tem validade do plano, <b>Gerar Plano (Contrato)</b>, que abre o mesmo fluxo da renovação para criar o contrato do plano.'),
-    ('img', 'c08c-operadora-pacientes.png', 'Operadora → Pacientes: pacientes da operadora com os botões de cartão e de plano.'),
+          '"PROPRIO" representa o particular. A lista tem o botão <b>Novo</b> e, em cada operadora, o link <b>Pacientes</b>.'),
+    ('img', 'c08-operadoras.png', 'Cadastros → Operadoras: convênios cadastrados.'),
+    ('p', 'Em <b>Cadastros → Operadoras</b>, o link <b>Pacientes</b> abre os pacientes da operadora própria. Para cada paciente há <b>Gerar Cartão</b>, <b>Renovar Plano</b> e, quando o paciente ainda não tem validade do plano, <b>Gerar Plano (Contrato)</b>, que abre o mesmo fluxo da renovação para criar o contrato do plano.'),
+    ('img', 'c08c-operadora-pacientes.png', 'Pacientes da operadora: lista da operadora com os botões de cartão e de plano.'),
 
     # ------------------------------------------------------------------ 4
     ('h1', '4. Cadastro de Acesso (usuários do sistema)'),
@@ -247,11 +262,11 @@ blocos = [
     ('h1', '6. Parametrização de horários'),
     ('p', 'Há dois níveis de horários, e é importante não confundir:'),
     ('tabelagen', ['Nível', 'Onde', 'O que define'], [
-        ['Horários da clínica', 'Tabelas Aux. → Horários', 'A lista geral de horários que a clínica trabalha (ex.: 07:00, 07:30, 08:00…). É o "cardápio" de horários.'],
+        ['Horários da clínica', 'Configurações → Horários', 'A lista geral de horários que a clínica trabalha (ex.: 07:00, 07:30, 08:00…). É o "cardápio" de horários.'],
         ['Horários do profissional', 'Agenda → Horários', 'Quais desses horários cada profissional atende, em cada dia da semana (ou em datas específicas), naquele mês.'],
     ], [3.8, 4.6, 9.1]),
 
-    ('h2', 'Horários da clínica (Tabelas Aux. → Horários)'),
+    ('h2', 'Horários da clínica (Configurações → Horários)'),
     ('p', 'Cada horário tem uma <b>Situação</b> (Ativo/Inativo) e um botão para ativar ou desativar. '
           'Só horários <b>ativos</b> aparecem na hora de montar a agenda do profissional. Há duas formas '
           'de cadastrar:'),
@@ -352,7 +367,7 @@ blocos = [
     ('h2', 'Novidades de novembro e dezembro de 2026'),
     ('tabelagen', ['Novidade', 'Como funciona'],
      [['Segurança do login', 'O administrador pode proteger o login com um <b>segundo fator</b>: código do aplicativo autenticador (<b>MFA/TOTP</b>, com a opção de confiar no aparelho) ou aviso pelo <b>Telegram</b> no login da Área do Administrador. Também é possível entrar direto com a <b>biometria ou chave de segurança do aparelho</b> (WebAuthn). A configuração é feita pela equipe do ClinSis.'],
-      ['Termos e Consentimentos', 'Menu próprio e modelos em Tabelas Aux. → Modelos de Termos: a clínica cria termos, emite para pacientes e consulta o que foi assinado. O módulo é liberado por clínica.'],
+      ['Termos e Consentimentos', 'Menu próprio e modelos em Configurações → Modelos de Termos: a clínica cria termos, emite para pacientes e consulta o que foi assinado. O módulo é liberado por clínica.'],
       ['Atualização automática do sistema', 'O sistema percebe quando há uma versão nova do front, ao abrir, no login e com a aba aberta, e atualiza para você não ficar com tela antiga. O painel de versões mostra o que está em cada aparelho.'],
       ['Cadastro do paciente', 'Validação de <b>pacientes homônimos</b> no cadastro, calendário na data de nascimento, aba <b>Planos / Cobrança</b> com os planos vinculados ao paciente, e o indicador <b>Ativo</b> na lista de pacientes.'],
       ['Agenda: feriados e remoção de marcação', 'A agenda avisa <b>feriados pendentes</b> do mês. O administrador pode <b>remover a marcação</b> de uma sessão (presença, ausência ou justificada), com <b>motivo obrigatório</b> escolhido em Motivos, e o sistema guarda o registro do que havia antes.'],
@@ -435,9 +450,9 @@ blocos = [
     ('tabelagen', ['Passo', 'Ação', 'Onde'], [
         ['1', 'Conferir os dados da clínica', 'Cadastros → Clínica'],
         ['2', 'Cadastrar setores', 'Cadastros → Setores'],
-        ['3', 'Cadastrar especialidades e operadoras', 'Tabelas Aux. → Especialidade; Cadastros → Operadora'],
-        ['4', 'Cadastrar profissionais e pacientes', 'Cadastros → Profissional / Paciente'],
-        ['5', 'Cadastrar os horários da clínica', 'Tabelas Aux. → Horários (Gerar Horários)'],
+        ['3', 'Cadastrar especialidades e operadoras', 'Configurações → Especialidade; Cadastros → Operadoras'],
+        ['4', 'Cadastrar profissionais e pacientes', 'Cadastros → Profissionais / Pacientes'],
+        ['5', 'Cadastrar os horários da clínica', 'Configurações → Horários (Gerar Horários)'],
         ['6', 'Criar os acessos da equipe', 'Cadastros → Acessos'],
         ['7', 'Criar a agenda do mês', 'Agenda → Novo'],
         ['8', 'Definir os horários de cada profissional', 'Agenda → Horários'],
@@ -456,7 +471,7 @@ blocos_tecnico = blocos + [
         ['Cópia da agenda', 'Ao criar com "Copiar agenda anterior", a API chama a stored procedure <b>AgendaAbertura</b>, que cria a linha em <b>Agenda</b> (com IdAgendaCopy apontando para a origem), copia <b>AgendaProfissionalDia</b> (horários) e <b>AgendaProfissionalDiaPac</b> (pacientes vinculados) e, nesta última, zera IDSTATUS_S1..S5 (-1) e DATAS1..S5 (nulas).'],
         ['Modo de cópia', 'O campo <b>Clinica.CopiaAgenda</b> define o que é copiado: T = tudo, S = só horários semanais (Data = 1900-01-01), D = só horários por data específica.'],
         ['Unicidade', 'A API impede duas agendas no mesmo mês/ano da clínica (mensagem "Já existe uma agenda criada para...").'],
-        ['Horários da clínica', 'Tabela de horários ativos consultada na montagem da grade de Horários do profissional (tela Tabelas Aux. → Horários, rota /aux/horarios).'],
+        ['Horários da clínica', 'Tabela de horários ativos consultada na montagem da grade de Horários do profissional (tela Configurações → Horários, rota /aux/horarios).'],
         ['Perfis (IdPerfil)', 'Profissional = 10, Atendente = 20, Administrador = 50. Não é permitido 50 + 20 (nem 20 + 50) como principal + secundário.'],
         ['Rotas do front', '/agenda, /agenda/profissional, /agendamento, /aux/horarios, /acessos, /acessos/permissoes, /acessos/bloqueiodias, /acessos/logs, /relatorio/agenda, /relatorios.'],
         ['Impressões', 'Atendimento Diário: RelatorioController.PdfAgendaAtendimentoDia; Presença/Ausência: pdf/agenda/presentesAusentes (PresentesAusentesPDF); Horários do paciente: AgendaPacienteHorariosPDF.'],

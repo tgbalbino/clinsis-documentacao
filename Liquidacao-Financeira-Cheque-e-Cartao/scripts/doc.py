@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '06/10/2026'
+DATA = '26/12/2026'
 NOME = 'Controle_de_Cheques_e_Liquidacao'
 TITULO = "Controle de Cheques e Liquidação Financeira"
 SUBTITULO = "Cheque e cartão: o dinheiro só entra na conta quando é compensado ou repassado"
@@ -33,7 +33,7 @@ blocks = [
           '<b>cheque</b> e <b>cartão de crédito</b> é diferente: o título é quitado na baixa, mas o saldo da conta '
           'só muda quando o banco de fato compensa o cheque ou repassa a parcela do cartão. Até lá, o valor aparece '
           'como <b>a receber</b> (ou a pagar), sem inflar o saldo da conta.'),
-    ('p', 'Cada forma de pagamento escolhe o seu comportamento em <b>Tabelas Aux. → Formas de Pagamento</b>:'),
+    ('p', 'Cada forma de pagamento escolhe o seu comportamento em <b>Configurações → Formas de Pagamento</b>:'),
     ('tabelagen', ['Política', 'O que acontece na baixa', 'Exemplo'],
      [['Imediata', 'O valor entra na conta financeira na hora.', 'Dinheiro, PIX, débito'],
       ['Compensação manual', 'O título é quitado e o cheque fica em carteira até ser compensado na tela Cheques.', 'Cheque'],

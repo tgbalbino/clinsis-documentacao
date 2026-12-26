@@ -11,11 +11,11 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = "1.1"
-DATA = "30/09/2026"
+DATA = "26/12/2026"
 TITULO = "Tabela de Valores para Pagamento"
 SUBTITULO = "Cadastro, valores por Especialidade/Profissional e reajuste de preço em massa"
 VIDEO_NOME = "https://youtu.be/tupHNaRxSrY"
-INTRO = ('A <b>Tabela de Valores para Pagamento</b> (Tabelas Aux. → Tab. Pagamento) define quanto a '
+INTRO = ('A <b>Tabela de Valores para Pagamento</b> (Configurações → Tab. Pagamento) define quanto a '
          'clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de '
          '<b>Pagamento de Profissionais</b> usa para calcular o valor a pagar todo mês. Este manual '
          'cobre o cadastro completo e a ferramenta de <b>reajuste de preço em massa</b>, que aplica um '

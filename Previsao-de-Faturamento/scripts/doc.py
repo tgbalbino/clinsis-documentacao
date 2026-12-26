@@ -11,7 +11,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '1.0'
-DATA = '29/09/2026'
+DATA = '26/12/2026'
 TITULO = 'Previsão de Faturamento da Agenda'
 SUBTITULO = 'Quanto a clínica deve faturar no mês: para que serve, como configurar, de onde vêm os valores e como conferir'
 VIDEO_NOME = "https://youtu.be/Aft3I2vvkLk"
@@ -35,13 +35,13 @@ blocks = [
     ('h2', 'Onde fica'),
     ('tabela', [
         ('Relatórios → Cobrança → "Acessar Previsão de Faturamento da Agenda"', 'Tela principal: escolher a agenda, gerar a previsão, ver a evolução semanal e abrir as conferências.', 'Perfil Administrador'),
-        ('Tabelas Aux. → Prev. Faturamento', 'Configuração da regra: quais status de sessão contam como faturáveis. Também aberta pelo botão "Configurar status" da tela principal.', 'Perfil Administrador'),
+        ('Configurações → Prev. Faturamento', 'Configuração da regra: quais status de sessão contam como faturáveis. Também aberta pelo botão "Configurar status" da tela principal.', 'Perfil Administrador'),
     ]),
     ('img', '01-menu-relatorios.png', 'Relatórios: o primeiro link da coluna Cobrança abre a Previsão de Faturamento da Agenda.'),
 
     ('h2', '1. Configuração: quais sessões contam como faturáveis'),
     ('p', 'Antes de gerar a primeira previsão é preciso dizer ao sistema <b>quais status de sessão geram '
-          'faturamento</b>. Em <b>Tabelas Aux. → Prev. Faturamento</b> aparece a lista de status da agenda '
+          'faturamento</b>. Em <b>Configurações → Prev. Faturamento</b> aparece a lista de status da agenda '
           '(Presente, Ausente, Ausente - Justificativa, Desmarcações, Remarcação…). Marque os que a clínica '
           'fatura e clique em <b>Salvar configuração</b>. O quadro azul confirma a regra escolhida.'),
     ('img', '00-config-status.png', 'Configuração: status marcados são considerados faturáveis; o número da versão sobe a cada salvamento.'),
@@ -80,7 +80,7 @@ blocks = [
           'previsão (no exemplo, 54,5%).'),
 
     ('h2', '4. De onde vêm os valores (preço de cada sessão)'),
-    ('p', 'O preço vem das tabelas de <b>Tab. Cobrança</b> (Tabelas Aux. → Tab. Cobrança), na seguinte ordem de '
+    ('p', 'O preço vem das tabelas de <b>Tab. Cobrança</b> (Configurações → Tab. Cobrança), na seguinte ordem de '
           'prioridade — a primeira que existir é usada:'),
     ('tabelagen', ['Atendimento', 'Ordem de busca do valor', 'Aparece como "Origem do preço"'], [
         ['Particular', '1º valor do <b>Profissional + Especialidade</b>; 2º valor da <b>Especialidade</b>.', 'Profissional/especialidade ou Especialidade'],

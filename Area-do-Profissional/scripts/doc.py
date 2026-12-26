@@ -12,7 +12,7 @@ ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
 VERSAO = '2.0'
-DATA = '12/12/2026'
+DATA = '26/12/2026'
 TITULO = "Área do Profissional"
 SUBTITULO = "O que o profissional de saúde vê e pode fazer no ClinSis"
 VIDEO_NOME = "https://youtu.be/tjQdwfR81KU"
@@ -31,13 +31,13 @@ blocos = [
         ['Agenda', 'Módulo Agenda ativo'],
         ['Pacientes', 'Configuração "Profissional pode ver pacientes" ativa'],
         ['Prontuário', 'Módulo Prontuário ativo'],
-        ['Atendimento (Listar)', 'Módulo Receituário ativo'],
-        ['Atendimento > Pacientes do dia', 'Módulo Receituário ativo e clínica no modelo consultório'],
+        ['Atendimento', 'Módulo Receituário ativo'],
+        ['Pacientes do dia', 'Módulo Receituário ativo e clínica no modelo consultório'],
         ['Protocolo', 'Módulo Protocolo ativo'],
         ['Perfil, Home e Sair', 'Sempre'],
     ], [6.5, 11]),
     ('aviso', 'Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. '
-              'O profissional <b>não vê</b> os menus de Cadastros, Tabelas Auxiliares, Financeiro, Relatórios, Caixa e Doc. Faturamento.'),
+              'O profissional <b>não vê</b> os menus de Cadastros, Configurações, Financeiro, Relatórios, Caixa e Doc. Faturamento.'),
     ('img', 'p01-home.png', 'Home do profissional: cartões de atalho (Agenda, Prontuário, Protocolo, Atendimentos), resumo do dia e pendências gerais.'),
     ('h2', 'Acesso rápido: evolução por áudio'),
     ('p', 'No alto da Home, o cartão <b>Acesso rápido — Evolução por áudio</b> permite ditar uma evolução em vez de digitar. Toque no <b>microfone</b> e confirme a gravação antes de falar. '
@@ -154,7 +154,7 @@ blocos = [
 
     ('h1', '5. Atendimento (receituário)'),
     ('p', 'Menu <b>Atendimento</b>, com o módulo Receituário ativo: registra consultas com receita de medicamentos e pedido de exames. '
-          'Em <b>Atendimento > Listar</b> aparecem os <b>seus</b> atendimentos, com filtros por paciente, data inicial e final e '
+          'Nela aparecem os <b>seus</b> atendimentos, com filtros por paciente, data inicial e final e '
           '"Filtrar atendimentos do dia atual".'),
     ('img', 'p08-atendimento.png', 'Atendimentos: lista com Profissional, Paciente, Data, Horário e Finalizado.'),
     ('tabelagen', ['Botão por linha', 'O que faz'], [
@@ -164,7 +164,7 @@ blocos = [
     ], [6.5, 11]),
     ('p', 'Na <b>ficha do atendimento</b> há Novo Medicamento, Novo Exame, Anamnese (preenchimento pelo prontuário) e Observação (opcional). '
           'Depois de finalizado, a ficha fica somente para leitura.'),
-    ('p', '<b>Atendimento > Pacientes do dia</b> (clínica no modelo consultório): mostra Paciente, Data, Horário e se está Finalizado. '
+    ('p', 'Menu <b>Pacientes do dia</b> (clínica no modelo consultório): mostra Paciente, Data, Horário e se está Finalizado. '
           'Use <b>Atendimento</b> para abrir a ficha (ou dois cliques na linha), <b>Finalizar Atendimento</b> e <b>Ver últimos atendimentos</b>.'),
 
     ('h1', '6. Protocolo'),
@@ -197,7 +197,7 @@ blocos = [
         ['Cadastrar pacientes', 'Administrador / Atendente'],
         ['Excluir prontuário finalizado ou de outro profissional', 'Ninguém pelo profissional; só exclui o próprio prontuário em Digitação'],
         ['Reabrir prontuário finalizado', 'Administrador'],
-        ['Acessar Financeiro, Relatórios, Caixa, Doc. Faturamento e Tabelas Auxiliares', 'Administrador / Atendente'],
+        ['Acessar Financeiro, Relatórios, Caixa, Doc. Faturamento e Configurações', 'Administrador / Atendente'],
     ], [9, 8.5]),
 ]
 

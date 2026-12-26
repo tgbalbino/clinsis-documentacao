@@ -2,7 +2,7 @@
 
 _Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem_
 
-Versão 2.0 — 12/12/2026
+Versão 2.0 — 26/12/2026
 
 Antes de um profissional preencher um prontuário, a clínica precisa definir quais tipos de prontuário existem (Anamnese, Evolução, Relatório...) e quais campos cada tipo tem (as alíneas). Este manual explica essas duas configurações, feitas pelo administrador, e os Textos padrão, que cada profissional cria para agilizar o preenchimento. O uso do dia a dia (criar, preencher, finalizar) e a auditoria estão em manuais próprios.
 
@@ -14,8 +14,8 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/UooiBIYoubQ](https://y
 
 | Configuração | Quem faz | Onde |
 |---|---|---|
-| Tipo de prontuário | Administrador | Menu Prontuário → Tipos |
-| Alíneas do tipo (os campos) | Administrador | Menu Prontuário → Alíneas |
+| Tipo de prontuário | Administrador | Configurações → Tipos de Prontuário |
+| Alíneas do tipo (os campos) | Administrador | Configurações → Alíneas do Prontuário |
 | Texto padrão | Cada profissional (são pessoais) | Menu Prontuário → Textos padrão (área do profissional) |
 
 A ordem natural é: 1) criar o Tipo, 2) cadastrar as Alíneas dele, 3) cada profissional cria seus Textos padrão. Só depois o profissional consegue criar e preencher prontuários daquele tipo. As telas só aparecem se o módulo Prontuário estiver ligado para a clínica.
@@ -149,7 +149,7 @@ _Tipo clonado ("Tipo clonado!"), já com as alíneas do original._
 
 Excluir uma alínea que já tem respostas apenas a desativa: ela deixa de aparecer em prontuários novos e os já preenchidos continuam como estavam. Renomear o título de uma alínea não altera os prontuários já finalizados: ao finalizar, o sistema grava o título e a descrição das opções marcadas daquele momento.
 
-Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Tabelas Aux. → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.
+Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Configurações → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.
 
 ## 3. Textos padrão
 

@@ -2,9 +2,9 @@
 
 _Calcular e gerar, de uma vez, o repasse de todos os profissionais do mês_
 
-Versão 1.2 — 29/09/2026
+Versão 1.2 — 26/12/2026
 
-Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Tabelas Aux. → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.
+Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Configurações → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.
 
 Assista ao vídeo narrado desta rotina: [https://youtu.be/PkvsWwKU2nM](https://youtu.be/PkvsWwKU2nM)
 
@@ -12,7 +12,7 @@ Assista ao vídeo narrado desta rotina: [https://youtu.be/PkvsWwKU2nM](https://y
 
 ## Configuração prévia: Tabela de Valores para Pagamento
 
-Em Tabelas Aux. → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:
+Em Configurações → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:
 
 ![Lista de tabelas de valores para pagamento. No exemplo, a "Tabela 2026" já está ativa.](00-vigencia-lista.png)
 
@@ -54,11 +54,11 @@ _O mesmo vale na aba Profissionais: o "Profissional 01" tem valor específico pa
 
 ## "Tipo de Cobrança" da Especialidade: por sessão ou por paciente
 
-Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Cadastros → Especialidades), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:
+Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Configurações → Especialidade), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:
 
-![Cadastros → Especialidades: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no ambiente de testes, todas estão configuradas como "Por Sessão".](15-especialidade-lista-tipocobranca.png)
+![Configurações → Especialidade: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no ambiente de testes, todas estão configuradas como "Por Sessão".](15-especialidade-lista-tipocobranca.png)
 
-_Cadastros → Especialidades: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no ambiente de testes, todas estão configuradas como "Por Sessão"._
+_Configurações → Especialidade: a lista já mostra a coluna Tipo de Cobrança de cada especialidade — no ambiente de testes, todas estão configuradas como "Por Sessão"._
 
 ![Abrindo "Editar" numa especialidade (ex.: Fisioterapeuta), o campo Tipo de Cobrança aparece no cadastro, com as opções Por Sessão / Paciente.](16-especialidade-cadastro-tipocobranca.png)
 
@@ -199,7 +199,7 @@ _Conferindo em Contas a Pagar: a conta do "Profissional 01" (Plano de Contas "Ho
 
 ## Quando o mês não está vinculado a nenhuma tabela de valores
 
-Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Tabelas Aux. → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.
+Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Configurações → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.
 
 ![Exemplo real: ao filtrar por um mês (Abril/2026) que não está vinculado a nenhuma tabela, o relatório vem vazio e aparece o aviso de erro.](09-agenda-nao-vinculada-sem-linhas.png)
 

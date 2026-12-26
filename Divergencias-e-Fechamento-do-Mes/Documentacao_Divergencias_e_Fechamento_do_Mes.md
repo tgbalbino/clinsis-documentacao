@@ -2,7 +2,7 @@
 
 _Como acertar a quantidade de sessões de cada mês e como marcar como Ausente o que ficou em branco_
 
-Versão 1.0 — 18/10/2026
+Versão 1.0 — 26/12/2026
 
 Este manual explica duas telas da Agenda que ajudam a deixar o mês em ordem. A primeira, Divergência Sessões, mostra os agendamentos semanais cuja quantidade de sessões não bate com o que o mês realmente tem (um mês pode ter 4 segundas-feiras, outro 5) e permite ajustar de uma vez. A segunda, Fechar mês, serve para um mês que já terminou: ela marca como Ausente todas as sessões que ficaram em branco, com a data certa de cada uma, respeitando os feriados cadastrados. Os dois recursos ficam em Agenda → Mais ações, na linha de cada mês.
 
@@ -22,7 +22,7 @@ Cada agendamento semanal (aquele que se repete por dia da semana) tem uma quanti
 
 ## Aviso de feriados do mês
 
-No alto da tela, quando o mês tem feriados cadastrados em Tabelas Aux. → Feriados, aparece um aviso azul listando cada um com a data, o dia da semana e o nome (por exemplo, "12/10 (Segunda) Nossa Senhora Aparecida"). As sessões esperadas já descontam esses dias: se há um feriado numa segunda-feira de um mês com 4 segundas, as segundas passam a esperar 3 sessões. Para o feriado valer, ele precisa estar cadastrado na clínica.
+No alto da tela, quando o mês tem feriados cadastrados em Configurações → Feriados, aparece um aviso azul listando cada um com a data, o dia da semana e o nome (por exemplo, "12/10 (Segunda) Nossa Senhora Aparecida"). As sessões esperadas já descontam esses dias: se há um feriado numa segunda-feira de um mês com 4 segundas, as segundas passam a esperar 3 sessões. Para o feriado valer, ele precisa estar cadastrado na clínica.
 
 ## Como usar
 
@@ -79,7 +79,7 @@ Agenda de Setembro/2026 de uma clínica, com 23 agendamentos semanais. A prévia
 
 > ⚠️ O Dashboard muda. Todas as sessões em branco passam a ser Ausente: a Taxa de Absenteísmo e o percentual de Ausentes sobem de uma vez, e o percentual de Sem marcação do mês cai para perto de zero. Esse é o resultado esperado, mas avise quem acompanha os números.
 
-> ⚠️ Comece por um mês pequeno e confira a prévia antes de confirmar. Cadastre os feriados do mês em Tabelas Aux. → Feriados antes de fechar: um feriado cadastrado depois do fechamento não corrige sozinho as sessões que já foram marcadas (use Desfazer e feche de novo).
+> ⚠️ Comece por um mês pequeno e confira a prévia antes de confirmar. Cadastre os feriados do mês em Configurações → Feriados antes de fechar: um feriado cadastrado depois do fechamento não corrige sozinho as sessões que já foram marcadas (use Desfazer e feche de novo).
 
 > ⚠️ Quem pode: apenas os perfis de atendimento e administrador. O profissional não consegue fechar nem desfazer.
 
@@ -88,7 +88,7 @@ Agenda de Setembro/2026 de uma clínica, com 23 agendamentos semanais. A prévia
 | Pergunta | Resposta |
 |---|---|
 | Posso fechar o mês atual? | Não. Só meses que já terminaram. Para o mês em andamento, marque as sessões na própria Agenda. |
-| A sessão caiu num feriado que não está cadastrado. E agora? | Cadastre o feriado em Tabelas Aux. → Feriados. Se já fechou, use Desfazer e feche de novo. |
+| A sessão caiu num feriado que não está cadastrado. E agora? | Cadastre o feriado em Configurações → Feriados. Se já fechou, use Desfazer e feche de novo. |
 | Por que sobraram sessões em branco depois de fechar? | Eram de agendamentos marcados por data (não semanais), caíram em feriado ou foram marcadas depois do fechamento. |
 | O fechamento apaga marcações que já fiz? | Não. Só sessões em branco são marcadas. Presente, Ausente, justificada, desmarcações e remarcações ficam como estão. |
 | Quantas vezes posso fechar a mesma agenda? | Quantas quiser: se não há mais sessões em branco, o sistema avisa que não há nada a marcar. |

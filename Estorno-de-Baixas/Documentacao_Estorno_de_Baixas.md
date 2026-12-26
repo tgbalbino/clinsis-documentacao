@@ -2,7 +2,7 @@
 
 _Contas a Receber e Contas a Pagar: como estornar e como conferir no Dashboard e nos relatórios_
 
-Versão 1.0 — 07/10/2026
+Versão 1.0 — 26/12/2026
 
 Estornar uma baixa é cancelar um recebimento ou um pagamento que foi lançado errado (conta errada, valor ou data incorretos, duplicidade, ou pagamento que não aconteceu). O ClinSis não apaga o lançamento: ele fica no histórico, marcado como estornado, com quem estornou, quando e por quê, e o título volta a ficar em aberto com o saldo integral. Este manual mostra o passo a passo nas Contas a Receber e nas Contas a Pagar e como conferir o efeito no Dashboard Financeiro, nos relatórios e nos Movimentos Financeiros.
 
@@ -57,7 +57,7 @@ Na janela Acertos / Recebimentos, abra a aba Histórico / Estornos. Ela lista to
 
 _Aba Histórico / Estornos: a baixa de R$ 400,00 está ativa e tem o botão de estorno._
 
-O sistema pede o motivo do cancelamento, que é obrigatório. Os motivos são cadastrados em Tabelas Aux. → Motivo Estorno; no exemplo: Recebimento lançado em conta errada, Valor ou data do recebimento incorretos, Recebimento registrado em duplicidade e Recebimento não realizado.
+O sistema pede o motivo do cancelamento, que é obrigatório. Os motivos são cadastrados em Configurações → Motivo Estorno; no exemplo: Recebimento lançado em conta errada, Valor ou data do recebimento incorretos, Recebimento registrado em duplicidade e Recebimento não realizado.
 
 ![Escolha do motivo e confirmação do cancelamento.](07-receber-motivo.png)
 
