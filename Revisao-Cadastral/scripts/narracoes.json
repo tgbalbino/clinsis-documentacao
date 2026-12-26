@@ -1,8 +1,13 @@
 [
  {
+  "audio": "00.wav",
+  "imagem": "00-pacientes-botao-revisao.png",
+  "texto": "Este treinamento mostra a Revisão cadastral de pacientes do ClinSis. O objetivo é manter o endereço e o contato dos pacientes atualizados. Primeiro, o administrador do sistema libera o módulo para a clínica, na Área do Administrador, no cadastro da clínica, e os usuários entram de novo no sistema. Com o módulo ligado, aparece o botão Revisão cadastral no alto da lista de pacientes, em Cadastros, Pacientes."
+ },
+ {
   "audio": "01.wav",
   "imagem": "02-lista.png",
-  "texto": "Este treinamento mostra a Revisão cadastral de pacientes do ClinSis. O objetivo é manter o endereço e o contato dos pacientes atualizados. Primeiro, o administrador do sistema libera o módulo para a clínica, na Área do Administrador, no cadastro da clínica, e os usuários entram de novo no sistema. Com o módulo ligado, aparece no menu Paciente a opção Revisão cadastral. A lista mostra os pacientes ativos que precisam de revisão, do mais antigo para o mais recente, com o motivo de cada um. No canto, o prazo em vigor: trezentos e sessenta e cinco dias, e o total de pacientes pendentes."
+  "texto": "A lista de revisão mostra os pacientes ativos que precisam de revisão, do mais antigo para o mais recente, com o motivo de cada um. No canto, o prazo em vigor: trezentos e sessenta e cinco dias, e o total de pacientes pendentes."
  },
  {
   "audio": "02.wav",
@@ -17,7 +22,7 @@
  {
   "audio": "04.wav",
   "imagem": "05-parametro.png",
-  "texto": "O prazo é um parâmetro da clínica. Em Tabelas Auxiliares, Parâmetros, o parâmetro Revisão Cadastral Dias define de quantos em quantos dias o cadastro deve ser revisado. O padrão é trezentos e sessenta e cinco dias, e aceita de trinta a mil oitocentos e vinte e cinco. Clique no lápis amarelo para alterar."
+  "texto": "O prazo é um parâmetro da clínica. Em Configurações, Parâmetros, o parâmetro Revisão Cadastral Dias define de quantos em quantos dias o cadastro deve ser revisado. O padrão é trezentos e sessenta e cinco dias, e aceita de trinta a mil oitocentos e vinte e cinco. Clique no lápis amarelo para alterar."
  },
  {
   "audio": "05.wav",

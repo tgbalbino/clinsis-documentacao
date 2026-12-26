@@ -19,15 +19,16 @@ O layout é o modelo (template) usado para gerar o PDF de todos os contratos da 
 
 _O modelo (template) usado para gerar o PDF de todos os contratos da clínica_
 
-Versão 1.0 — 18/09/2026
+Versão 1.0 — 26/12/2026
 
 Esta tela define o texto/modelo que vira o PDF de qualquer contrato da clínica — tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela D4Sign. É um pré-requisito compartilhado pelas rotinas Contrato (sem assinatura digital) e Contrato (com assinatura digital D4Sign): sem um layout ativo configurado, nenhuma delas consegue gerar ou enviar um contrato.
+
 
 ---
 
 ## Onde fica e o que é
 
-Em Tabelas Aux. → Layout Contrato (rota /aux/contratolaiout), a clínica escreve o texto do contrato em Markdown (um formato de texto simples com marcações como **negrito** e # Título), usando "variáveis" entre chaves duplas que o sistema troca automaticamente pelos dados reais de cada contrato na hora de gerar o PDF (nome do paciente, valor, datas, etc.).
+Em Configurações → Layout Contrato (rota /aux/contratolaiout), a clínica escreve o texto do contrato em Markdown (um formato de texto simples com marcações como **negrito** e # Título), usando "variáveis" entre chaves duplas que o sistema troca automaticamente pelos dados reais de cada contrato na hora de gerar o PDF (nome do paciente, valor, datas, etc.).
 
 
 > ⚠️ Só existe um layout ativo por clínica — não há como ter um modelo diferente por tipo de contrato, convênio ou especialidade. Ativar um novo layout muda o conteúdo do PDF de todos os contratos gerados a partir daquele momento (contratos já fechados/já enviados antes não são afetados, pois o PDF deles já foi gerado).

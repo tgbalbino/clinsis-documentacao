@@ -22,7 +22,7 @@ A ordem natural é: 1) criar o Tipo, 2) cadastrar as Alíneas dele, 3) cada prof
 
 ## 1. Tipos de prontuário
 
-Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Prontuário → Tipos (perfil administrador).
+Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Configurações → Tipos de Prontuário (perfil administrador).
 
 ![Lista de tipos da clínica: nome do tipo, se é visível na agenda e as ações (editar, Modelo, excluir).](01-tipos.png)
 
@@ -59,7 +59,7 @@ _Confirmação ao excluir um tipo._
 
 ## 2. Alíneas
 
-A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Prontuário → Alíneas (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.
+A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Configurações → Alíneas do Prontuário (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.
 
 ![Nova alínea: escolha o tipo de prontuário, o tipo de campo e digite o nome da alínea.](07-alinea-nova.png)
 
@@ -131,7 +131,7 @@ _Pré-visualização do prontuário completo: todas as alíneas em sequência._
 
 ## 2.2 Clonar um tipo de prontuário
 
-Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Prontuário → Tipos. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.
+Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Configurações → Tipos de Prontuário. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.
 
 ![Lista de tipos: o botão cinza com o ícone de cópia clona o tipo.](M01-tipos-clonar.png)
 

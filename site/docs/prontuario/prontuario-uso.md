@@ -19,7 +19,7 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 2.0 — 12/12/2026
+Versão 2.0 — 26/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 
@@ -152,7 +152,7 @@ A lixeira aparece só nos seus rascunhos (situação Digitação).
 
 Um profissional só vê o prontuário finalizado de outro se a Especialidade do prontuário estiver com "Relatório Compartilhado(Prontuários)" e o paciente já tiver prontuário com ele. Nível 1: só quem atende a mesma especialidade. Nível 2: qualquer profissional com paciente em comum. O compartilhamento é sempre somente leitura. Detalhes no manual "Cadastro de Especialidades".
 
-A tela Prontuários por paciente (menu Prontuário do administrador e do profissional) reúne o histórico de um paciente: escolha o paciente (só aparecem pacientes ativos), o tipo e, se quiser, o profissional, e pesquise. Esta consulta não foi demonstrada em vídeo.
+A tela Prontuários por paciente reúne o histórico de um paciente. O administrador abre em Prontuário, no botão Por paciente: escolha o paciente (só aparecem pacientes ativos), o tipo e, se quiser, o profissional, e pesquise. Só aparecem prontuários finalizados. Para voltar, clique em Ver em lista. Esta consulta não foi demonstrada em vídeo.
 
 ## Mensagens e cuidados
 

@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-config-d4sign.png",
-  "texto": "Este manual complementa o de Contrato sem assinatura digital, cobrindo o que muda quando a clínica usa a D4Sign para colher a assinatura eletronicamente. Antes de tudo, a integração precisa estar configurada em Tabelas Auxiliares, D4Sign: token, cofre, ambiente e a URL do webhook. A aba Status mostra a conexão, a prontidão para ativação e o monitoramento automático, e a aba Auditoria lista as chamadas do webhook recebidas."
+  "texto": "Este manual complementa o de Contrato sem assinatura digital, cobrindo o que muda quando a clínica usa a D4Sign para colher a assinatura eletronicamente. Antes de tudo, a integração precisa estar configurada em Configurações, D4Sign: token, cofre, ambiente e a URL do webhook. A aba Status mostra a conexão, a prontidão para ativação e o monitoramento automático, e a aba Auditoria lista as chamadas do webhook recebidas."
  },
  {
   "audio": "02.wav",

@@ -1,235 +1,235 @@
 1
-00:00:00,400 --> 00:00:07,155
+00:00:00,400 --> 00:00:07,122
 A Conta Financeira é o lugar onde o dinheiro da clínica realmente entra e sai: uma conta bancária,
 
 2
-00:00:07,155 --> 00:00:09,292
+00:00:07,122 --> 00:00:09,249
 ou o próprio caixa em dinheiro.
 
 3
-00:00:09,292 --> 00:00:14,392
+00:00:09,249 --> 00:00:14,325
 Toda baixa de recebimento ou pagamento informa em qual conta o valor caiu,
 
 4
-00:00:14,392 --> 00:00:16,184
+00:00:14,325 --> 00:00:16,108
 ou de qual conta ele saiu.
 
 5
-00:00:16,184 --> 00:00:21,216
+00:00:16,108 --> 00:00:21,115
 É isso que permite conferir o extrato do banco e montar o Fluxo de Caixa.
 
 6
-00:00:21,216 --> 00:00:25,421
-O cadastro fica em Financeiro, Cadastros, Contas Financeiras,
+00:00:21,115 --> 00:00:24,751
+O cadastro fica em Configurações, Contas Financeiras,
 
 7
-00:00:25,421 --> 00:00:28,040
+00:00:24,751 --> 00:00:27,358
 e a coluna Tipo mostra Banco ou Caixa.
 
 8
-00:00:28,040 --> 00:00:32,589
+00:00:27,358 --> 00:00:31,885
 No alto da lista ficam o botão Novo, em destaque, o botão Filtros,
 
 9
-00:00:32,589 --> 00:00:37,345
+00:00:31,885 --> 00:00:36,618
 com contador e X para limpar, e o botão de atualizar, só com o ícone.
 
 10
-00:00:38,445 --> 00:00:40,858
+00:00:37,718 --> 00:00:40,130
 Para cadastrar, clique em Novo.
 
 11
-00:00:40,858 --> 00:00:43,114
+00:00:40,130 --> 00:00:42,387
 Só a descrição é obrigatória.
 
 12
-00:00:43,114 --> 00:00:44,282
+00:00:42,387 --> 00:00:43,554
 Banco, agência,
 
 13
-00:00:44,282 --> 00:00:50,118
+00:00:43,554 --> 00:00:49,391
 conta e chave PIX são opcionais e servem para identificar a conta bancária.
 
 14
-00:00:50,118 --> 00:00:55,643
+00:00:49,391 --> 00:00:54,916
 Uma conta sem banco é tratada como Caixa, ou seja, dinheiro em espécie.
 
 15
-00:00:56,743 --> 00:01:01,223
+00:00:56,016 --> 00:01:00,496
 A conta é usada nas baixas de Contas a Pagar e de Contas a Receber,
 
 16
-00:01:01,223 --> 00:01:02,962
+00:01:00,496 --> 00:01:02,235
 e no pagamento do Checkin.
 
 17
-00:01:02,962 --> 00:01:05,704
+00:01:02,235 --> 00:01:04,976
 Para conferir o que passou por uma conta,
 
 18
-00:01:05,704 --> 00:01:09,649
+00:01:04,976 --> 00:01:08,921
 abra Movimentos Financeiros e filtre pela Conta Financeira.
 
 19
-00:01:09,649 --> 00:01:09,983
+00:01:08,921 --> 00:01:09,256
 Aqui,
 
 20
-00:01:09,983 --> 00:01:15,868
+00:01:09,256 --> 00:01:15,140
 só os lançamentos do Caixa: uma entrada de Conta a Receber e uma saída de Conta a Pagar.
 
 21
-00:01:16,968 --> 00:01:22,256
+00:01:16,240 --> 00:01:21,528
 O Fluxo de Caixa também mostra, no quadro Por Conta Financeira, as entradas,
 
 22
-00:01:22,256 --> 00:01:25,456
+00:01:21,528 --> 00:01:24,729
 saídas e o resultado de cada conta cadastrada.
 
 23
-00:01:26,556 --> 00:01:30,881
+00:01:25,829 --> 00:01:30,168
 Agora a validação entre Conta Financeira e Forma de Pagamento.
 
 24
-00:01:30,881 --> 00:01:33,741
+00:01:30,168 --> 00:01:33,037
 Nem toda forma faz sentido em toda conta.
 
 25
-00:01:33,741 --> 00:01:37,368
+00:01:33,037 --> 00:01:36,676
 Cartão, por exemplo, é depositado na conta bancária,
 
 26
-00:01:37,368 --> 00:01:40,088
+00:01:36,676 --> 00:01:39,405
 e não existe dentro da gaveta do caixa.
 
 27
-00:01:40,088 --> 00:01:44,134
+00:01:39,405 --> 00:01:43,464
 Por isso, cada conta tem a sua lista de formas permitidas,
 
 28
-00:01:44,134 --> 00:01:47,692
+00:01:43,464 --> 00:01:47,034
 e o sistema recusa qualquer baixa fora dessa lista.
 
 29
-00:01:47,692 --> 00:01:51,807
-Primeiro passo: em Tabelas Auxiliares, Formas de Pagamento,
+00:01:47,034 --> 00:01:50,813
+Primeiro passo: em Configurações, Formas de Pagamento,
 
 30
-00:01:51,807 --> 00:01:54,179
+00:01:50,813 --> 00:01:53,192
 ficam as formas ativas da clínica.
 
 31
-00:01:55,279 --> 00:02:00,993
+00:01:54,292 --> 00:02:00,007
 Segundo passo: na lista de contas, clique no botão Formas de pagamento desta conta.
 
 32
-00:02:00,993 --> 00:02:06,570
+00:02:00,007 --> 00:02:05,583
 Ao criar uma conta nova, o sistema já habilita todas as formas ativas da clínica,
 
 33
-00:02:06,570 --> 00:02:07,534
+00:02:05,583 --> 00:02:06,547
 como sugestão.
 
 34
-00:02:07,534 --> 00:02:10,288
+00:02:06,547 --> 00:02:09,301
 Basta desabilitar as que não se aplicam.
 
 35
-00:02:11,388 --> 00:02:15,817
+00:02:10,401 --> 00:02:14,831
 No exemplo, desabilitamos o Cartão de Crédito na conta Caixa.
 
 36
-00:02:15,817 --> 00:02:18,577
+00:02:14,831 --> 00:02:17,590
 Ela passa a aceitar só Dinheiro e Pix.
 
 37
-00:02:19,677 --> 00:02:23,283
+00:02:18,690 --> 00:02:22,297
 Ao tentar receber com Cartão de Crédito na conta Caixa,
 
 38
-00:02:23,283 --> 00:02:30,234
+00:02:22,297 --> 00:02:29,248
 o sistema recusa e avisa: esta forma de pagamento não está habilitada para a conta financeira selecionada.
 
 39
-00:02:30,234 --> 00:02:33,579
+00:02:29,248 --> 00:02:32,592
 Configure essa relação na tela de Conta Financeira.
 
 40
-00:02:34,679 --> 00:02:37,913
+00:02:33,692 --> 00:02:36,926
 Trocando para Dinheiro, que a conta Caixa aceita,
 
 41
-00:02:37,913 --> 00:02:41,873
+00:02:36,926 --> 00:02:40,887
 a baixa é gravada normalmente e aparece no extrato da conta.
 
 42
-00:02:42,973 --> 00:02:47,121
+00:02:41,987 --> 00:02:46,135
 A mesma regra vale em Contas a Pagar, com a mesma mensagem.
 
 43
-00:02:47,121 --> 00:02:52,464
+00:02:46,135 --> 00:02:51,478
 Se isso acontecer no dia a dia, escolha outra conta que aceite aquela forma,
 
 44
-00:02:52,464 --> 00:02:55,135
+00:02:51,478 --> 00:02:54,149
 ou habilite a forma na conta desejada.
 
 45
-00:02:56,235 --> 00:02:59,473
+00:02:55,249 --> 00:02:58,504
 No Checkin, o recepcionista não escolhe a conta.
 
 46
-00:02:59,473 --> 00:03:04,330
+00:02:58,504 --> 00:03:03,387
 O sistema usa a conta definida no parâmetro Conta Financeira do Checkin,
 
 47
-00:03:04,330 --> 00:03:06,623
-em Tabelas Auxiliares, Parâmetros.
+00:03:03,387 --> 00:03:05,353
+em Configurações, Parâmetros.
 
 48
-00:03:06,623 --> 00:03:11,210
+00:03:05,353 --> 00:03:09,964
 A forma de pagamento do Checkin também é validada contra essa conta.
 
 49
-00:03:11,210 --> 00:03:11,817
+00:03:09,964 --> 00:03:10,575
 Por isso,
 
 50
-00:03:11,817 --> 00:03:17,213
+00:03:10,575 --> 00:03:15,1000
 aponte o parâmetro para uma conta que aceite todas as formas usadas na recepção.
 
 51
-00:03:18,313 --> 00:03:21,698
+00:03:17,100 --> 00:03:20,485
 Uma conta só pode ser excluída se nunca foi usada.
 
 52
-00:03:21,698 --> 00:03:23,390
+00:03:20,485 --> 00:03:22,177
 Se ela já tem movimentos,
 
 53
-00:03:23,390 --> 00:03:27,520
+00:03:22,177 --> 00:03:26,307
 o sistema recusa e orienta a alterar o cadastro para Inativo,
 
 54
-00:03:27,520 --> 00:03:29,145
+00:03:26,307 --> 00:03:27,931
 preservando o histórico.
 
 55
-00:03:29,145 --> 00:03:34,154
+00:03:27,931 --> 00:03:32,941
 Também não é possível excluir a conta configurada no parâmetro do Checkin.
 
 56
-00:03:35,254 --> 00:03:39,438
+00:03:34,041 --> 00:03:38,225
 Atenção: para usuários com a opção Controla Caixa marcada,
 
 57
-00:03:39,438 --> 00:03:42,034
+00:03:38,225 --> 00:03:40,821
 qualquer baixa exige o caixa aberto.
 
 58
-00:03:42,034 --> 00:03:47,588
+00:03:40,821 --> 00:03:46,375
 Sem ele, o sistema recusa com a mensagem: nenhum caixa aberto para o usuário.
 
 59
-00:03:47,588 --> 00:03:50,906
+00:03:46,375 --> 00:03:49,693
 Abra o caixa antes de registrar o recebimento.

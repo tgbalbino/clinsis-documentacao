@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-vigencia-lista.png",
-  "texto": "Pagamento de Profissionais calcula, a partir dos atendimentos do mês, quanto a clínica deve repassar pra cada profissional, e gera a Conta a Pagar de todos de uma vez. Antes de usar, é preciso configurar uma Tabela de Valores para Pagamento, em Tabelas Auxiliares, Tab. Pagamento."
+  "texto": "Pagamento de Profissionais calcula, a partir dos atendimentos do mês, quanto a clínica deve repassar pra cada profissional, e gera a Conta a Pagar de todos de uma vez. Antes de usar, é preciso configurar uma Tabela de Valores para Pagamento, em Configurações, Tab. Pagamento."
  },
  {
   "audio": "02.wav",
@@ -32,7 +32,7 @@
  {
   "audio": "07.wav",
   "imagem": "16-especialidade-cadastro-tipocobranca.png",
-  "texto": "Já o Tipo de Cobrança fica no cadastro da Especialidade, em Cadastros, não nesta tabela de valores, e também afeta o cálculo. Por Sessão paga cada sessão cuja situação está marcada no filtro do relatório; Paciente paga uma única vez por agendamento, não importa quantas sessões ele teve. Por exemplo, cinco sessões previstas, três com situação marcada, a cinquenta reais cada: Por Sessão paga cento e cinquenta reais, Paciente paga só cinquenta."
+  "texto": "Já o Tipo de Cobrança fica no cadastro da Especialidade, em Configurações, não nesta tabela de valores, e também afeta o cálculo. Por Sessão paga cada sessão cuja situação está marcada no filtro do relatório; Paciente paga uma única vez por agendamento, não importa quantas sessões ele teve. Por exemplo, cinco sessões previstas, três com situação marcada, a cinquenta reais cada: Por Sessão paga cento e cinquenta reais, Paciente paga só cinquenta."
  },
  {
   "audio": "08.wav",

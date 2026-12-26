@@ -33,7 +33,7 @@ Passo 2. Confira o paciente, a data e o valor. Escolha o plano de contas, o cent
 Passo 3. O sistema confirma que o recebimento foi registrado, e o botão Recibo permite emitir o recibo para o paciente.
 
 
-Passo 4. O médico também pode receber, sem usar a agenda. Em Atendimento, abra Pacientes do dia. A tela mostra somente os pacientes dele no dia. Para isso, ele precisa da permissão para receber atendimento particular pela agenda, e o módulo Receituário precisa estar ligado.
+Passo 4. O médico também pode receber, sem usar a agenda. No menu, abra Pacientes do dia. A tela mostra somente os pacientes dele no dia. Para isso, ele precisa da permissão para receber atendimento particular pela agenda, e o módulo Receituário precisa estar ligado.
 
 
 Passo 5. Clique em Receber, na linha do paciente, escolha o plano de contas, o centro de custo e a forma de pagamento, e confirme.

@@ -11,8 +11,8 @@ itens = [
      "paciente que acabou de chegar, com um aviso sonoro, e também avisa o profissional no próprio sistema. Quando não "
      "há chegada, a TV mostra a data, a hora, o clima e os aniversariantes do dia."),
     ("01-configuracao.png",
-     "O módulo é liberado por clínica na Área do Administrador e vem desligado. Depois, o administrador abre Tabelas "
-     "Auxiliares, Painel de chegada, ativa o módulo e ajusta a duração do aviso, o tempo de cada cartão, o som e o "
+     "O módulo é liberado por clínica na Área do Administrador e vem desligado. Depois, o administrador abre "
+     "Configurações, Painel de chegada, ativa o módulo e ajusta a duração do aviso, o tempo de cada cartão, o som e o "
      "volume, se o nome do paciente aparece só com a inicial ou completo, e quantas TVs podem ser autorizadas. Embaixo, "
      "a presença da TV informa se há alguma conectada."),
     ("02-agenda-sem-tv.png",

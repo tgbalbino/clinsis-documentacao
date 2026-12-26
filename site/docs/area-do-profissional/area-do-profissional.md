@@ -19,7 +19,7 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 _O que o profissional de saúde vê e pode fazer no ClinSis_
 
-Versão 2.0 — 12/12/2026
+Versão 2.0 — 26/12/2026
 
 Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 
@@ -35,12 +35,12 @@ O menu do profissional é menor que o do administrador. Algumas opções só apa
 | Agenda | Módulo Agenda ativo |
 | Pacientes | Configuração "Profissional pode ver pacientes" ativa |
 | Prontuário | Módulo Prontuário ativo |
-| Atendimento (Listar) | Módulo Receituário ativo |
-| Atendimento > Pacientes do dia | Módulo Receituário ativo e clínica no modelo consultório |
+| Atendimento | Módulo Receituário ativo |
+| Pacientes do dia | Módulo Receituário ativo e clínica no modelo consultório |
 | Protocolo | Módulo Protocolo ativo |
 | Perfil, Home e Sair | Sempre |
 
-> ⚠️ Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. O profissional não vê os menus de Cadastros, Tabelas Auxiliares, Financeiro, Relatórios, Caixa e Doc. Faturamento.
+> ⚠️ Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. O profissional não vê os menus de Cadastros, Configurações, Financeiro, Relatórios, Caixa e Doc. Faturamento.
 
 
 ## Acesso rápido: evolução por áudio
@@ -173,7 +173,7 @@ Na Home, no cartão Prontuário, o link Textos padrões guarda textos que você 
 
 # 5. Atendimento (receituário)
 
-Menu Atendimento, com o módulo Receituário ativo: registra consultas com receita de medicamentos e pedido de exames. Em Atendimento > Listar aparecem os seus atendimentos, com filtros por paciente, data inicial e final e "Filtrar atendimentos do dia atual".
+Menu Atendimento, com o módulo Receituário ativo: registra consultas com receita de medicamentos e pedido de exames. Nela aparecem os seus atendimentos, com filtros por paciente, data inicial e final e "Filtrar atendimentos do dia atual".
 
 
 | Botão por linha | O que faz |
@@ -184,7 +184,7 @@ Menu Atendimento, com o módulo Receituário ativo: registra consultas com recei
 
 Na ficha do atendimento há Novo Medicamento, Novo Exame, Anamnese (preenchimento pelo prontuário) e Observação (opcional). Depois de finalizado, a ficha fica somente para leitura.
 
-Atendimento > Pacientes do dia (clínica no modelo consultório): mostra Paciente, Data, Horário e se está Finalizado. Use Atendimento para abrir a ficha (ou dois cliques na linha), Finalizar Atendimento e Ver últimos atendimentos.
+Menu Pacientes do dia (clínica no modelo consultório): mostra Paciente, Data, Horário e se está Finalizado. Use Atendimento para abrir a ficha (ou dois cliques na linha), Finalizar Atendimento e Ver últimos atendimentos.
 
 # 6. Protocolo
 
@@ -218,4 +218,4 @@ IA para evolução diária. Ainda em Perfil, o quadro IA para evolução diária
 | Cadastrar pacientes | Administrador / Atendente |
 | Excluir prontuário finalizado ou de outro profissional | Ninguém pelo profissional; só exclui o próprio prontuário em Digitação |
 | Reabrir prontuário finalizado | Administrador |
-| Acessar Financeiro, Relatórios, Caixa, Doc. Faturamento e Tabelas Auxiliares | Administrador / Atendente |
+| Acessar Financeiro, Relatórios, Caixa, Doc. Faturamento e Configurações | Administrador / Atendente |

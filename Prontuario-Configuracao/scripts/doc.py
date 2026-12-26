@@ -37,7 +37,7 @@ blocks = [
 
     ('h2', '1. Tipos de prontuário'),
     ('p', 'Um <b>Tipo</b> é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, '
-          'Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: <b>Prontuário → Tipos</b> (perfil administrador).'),
+          'Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: <b>Configurações → Tipos de Prontuário</b> (perfil administrador).'),
     ('img', '01-tipos.png', 'Lista de tipos da clínica: nome do tipo, se é visível na agenda e as ações (editar, Modelo, excluir).'),
     ('p', '<b>Novo:</b> informe o nome do tipo e, se quiser, a <b>Descrição/Instruções</b> (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não '
           'serve para preencher: o próximo passo é cadastrar as alíneas.'),
@@ -65,7 +65,7 @@ blocks = [
 
     ('h2', '2. Alíneas'),
     ('p', 'A <b>Alínea</b> é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... '
-          'O profissional preenche uma alínea por vez. Acesso: <b>Prontuário → Alíneas</b> (administrador). A lista mostra as alíneas '
+          'O profissional preenche uma alínea por vez. Acesso: <b>Configurações → Alíneas do Prontuário</b> (administrador). A lista mostra as alíneas '
           'de todos os tipos, ou só as do tipo escolhido no filtro do topo.'),
     ('img', '07-alinea-nova.png', 'Nova alínea: escolha o tipo de prontuário, o tipo de campo e digite o nome da alínea.'),
     ('tabelagen', ['Tipo de campo', 'Como o profissional preenche'],
@@ -113,7 +113,7 @@ blocks = [
     ('aviso', 'O tipo de campo <b>não pode ser alterado</b> depois que a alínea é criada. Se errou o tipo, crie outra alínea e exclua a antiga.'),
 
     ('h2', '2.2 Clonar um tipo de prontuário'),
-    ('p', 'Para criar um tipo parecido com um que já existe, use o botão <b>Clonar</b> (ícone de cópia) na linha do tipo, em <b>Prontuário → Tipos</b>. '
+    ('p', 'Para criar um tipo parecido com um que já existe, use o botão <b>Clonar</b> (ícone de cópia) na linha do tipo, em <b>Configurações → Tipos de Prontuário</b>. '
           'Informe o <b>nome do novo tipo</b> (até 30 caracteres) e confirme: o sistema copia as <b>alíneas</b>, as <b>opções de marcação</b> e os <b>textos padrão</b>. '
           '<b>Modelo para download e De-Para não são copiados</b>.'),
     ('img', 'M01-tipos-clonar.png', 'Lista de tipos: o botão cinza com o ícone de cópia clona o tipo.'),

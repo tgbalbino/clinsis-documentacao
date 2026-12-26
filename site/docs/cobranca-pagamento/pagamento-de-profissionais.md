@@ -19,16 +19,16 @@ Calcula e gera, de uma só vez, o repasse de todos os profissionais no mês a pa
 
 _Calcular e gerar, de uma vez, o repasse de todos os profissionais do mês_
 
-Versão 1.2 — 29/09/2026
+Versão 1.2 — 26/12/2026
 
-Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Tabelas Aux. → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.
+Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Configurações → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.
 
 
 ---
 
 ## Configuração prévia: Tabela de Valores para Pagamento
 
-Em Tabelas Aux. → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:
+Em Configurações → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:
 
 
 | Campo / Label na tela | O que é / de onde vem |
@@ -55,7 +55,7 @@ Exemplo real do ambiente de testes: na aba Especialidades, "Terapeuta Ocupaciona
 
 ## "Tipo de Cobrança" da Especialidade: por sessão ou por paciente
 
-Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Cadastros → Especialidades), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:
+Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Configurações → Especialidade), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:
 
 
 
@@ -155,7 +155,7 @@ A conta criada aparece normalmente na tela de Contas a Pagar, com o Favorecido (
 
 ## Quando o mês não está vinculado a nenhuma tabela de valores
 
-Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Tabelas Aux. → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.
+Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Configurações → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.
 
 
 > ⚠️ Esta é uma das rotinas que geram Conta a Pagar automaticamente: em vez de lançar manualmente uma conta para cada profissional todo mês, o sistema calcula e gera tudo de uma vez a partir dos atendimentos realizados e da Tabela de Valores configurada — o Plano de Contas usado costuma ser algo como "Honorário Médico" e o Tipo de Documento fica marcado como "Pag. Profissional" na Conta a Pagar gerada. Diferente do Checkin (que já gera a conta paga), aqui a conta nasce em aberto: a baixa/pagamento em si é um passo manual separado, feito quando a clínica realmente repassa o valor ao profissional.

@@ -26,7 +26,7 @@ Passo 3. O sistema confirma que o recebimento foi registrado, e o botão Recibo 
 
 _Passo 3_
 
-Passo 4. O médico também pode receber, sem usar a agenda. Em Atendimento, abra Pacientes do dia. A tela mostra somente os pacientes dele no dia. Para isso, ele precisa da permissão para receber atendimento particular pela agenda, e o módulo Receituário precisa estar ligado.
+Passo 4. O médico também pode receber, sem usar a agenda. No menu, abra Pacientes do dia. A tela mostra somente os pacientes dele no dia. Para isso, ele precisa da permissão para receber atendimento particular pela agenda, e o módulo Receituário precisa estar ligado.
 
 ![Passo 4](12-pacientes-do-dia.png)
 

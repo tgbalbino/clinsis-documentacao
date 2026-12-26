@@ -19,7 +19,7 @@ Estima quanto a clínica deve faturar no mês com base na agenda, nos valores ca
 
 _Quanto a clínica deve faturar no mês: para que serve, como configurar, de onde vêm os valores e como conferir_
 
-Versão 1.0 — 29/09/2026
+Versão 1.0 — 26/12/2026
 
 A Previsão de Faturamento da Agenda estima, semana a semana, quanto a clínica vai faturar com a agenda de um mês: soma o que já foi realizado e projeta o que ainda está agendado. Cada estimativa é guardada como uma "foto" da semana, então dá para acompanhar a evolução, ver o que mudou, conferir com o financeiro e, no fim do mês, medir o quanto a previsão acertou.
 
@@ -37,12 +37,12 @@ Responde à pergunta "quanto vamos faturar neste mês?" antes de o mês terminar
 | Campo / Label na tela | O que é / de onde vem |
 |---|---|
 | Relatórios → Cobrança → "Acessar Previsão de Faturamento da Agenda" | Tela principal: escolher a agenda, gerar a previsão, ver a evolução semanal e abrir as conferências. |
-| Tabelas Aux. → Prev. Faturamento | Configuração da regra: quais status de sessão contam como faturáveis. Também aberta pelo botão "Configurar status" da tela principal. |
+| Configurações → Prev. Faturamento | Configuração da regra: quais status de sessão contam como faturáveis. Também aberta pelo botão "Configurar status" da tela principal. |
 
 
 ## 1. Configuração: quais sessões contam como faturáveis
 
-Antes de gerar a primeira previsão é preciso dizer ao sistema quais status de sessão geram faturamento. Em Tabelas Aux. → Prev. Faturamento aparece a lista de status da agenda (Presente, Ausente, Ausente - Justificativa, Desmarcações, Remarcação…). Marque os que a clínica fatura e clique em Salvar configuração. O quadro azul confirma a regra escolhida.
+Antes de gerar a primeira previsão é preciso dizer ao sistema quais status de sessão geram faturamento. Em Configurações → Prev. Faturamento aparece a lista de status da agenda (Presente, Ausente, Ausente - Justificativa, Desmarcações, Remarcação…). Marque os que a clínica fatura e clique em Salvar configuração. O quadro azul confirma a regra escolhida.
 
 
 > ⚠️ Cada vez que a regra é salva, ganha uma nova versão. Cada previsão gerada registra o critério usado (por exemplo, "Status faturáveis: PRESENTE, ...") e o mantém congelado — mudar a regra depois não altera as previsões antigas. Sem ao menos um status marcado, o sistema não gera previsão ("Configure ao menos um status faturável antes de gerar a previsão"). Escolha com cuidado: a maioria das clínicas marca só Presente (e, se cobra a falta, Ausente).
@@ -76,7 +76,7 @@ Nem toda sessão futura acontece, por isso ela entra na previsão multiplicada p
 
 ## 4. De onde vêm os valores (preço de cada sessão)
 
-O preço vem das tabelas de Tab. Cobrança (Tabelas Aux. → Tab. Cobrança), na seguinte ordem de prioridade — a primeira que existir é usada:
+O preço vem das tabelas de Tab. Cobrança (Configurações → Tab. Cobrança), na seguinte ordem de prioridade — a primeira que existir é usada:
 
 | Atendimento | Ordem de busca do valor | Aparece como "Origem do preço" |
 |---|---|---|

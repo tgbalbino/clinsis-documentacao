@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-cobranca-config-especialidade.png",
-  "texto": "Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar. Os valores por sessão ficam em Tabelas Auxiliares, Tabela de Cobrança, por especialidade, por profissional ou por operadora. O Valor Social fica salvo, mas não entra no cálculo."
+  "texto": "Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar. Os valores por sessão ficam em Configurações, Tabela de Cobrança, por especialidade, por profissional ou por operadora. O Valor Social fica salvo, mas não entra no cálculo."
  },
  {
   "audio": "02.wav",

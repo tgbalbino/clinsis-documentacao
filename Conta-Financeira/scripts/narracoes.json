@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "00-lista-contas-financeiras.png",
-  "texto": "A Conta Financeira é o lugar onde o dinheiro da clínica realmente entra e sai: uma conta bancária, ou o próprio caixa em dinheiro. Toda baixa de recebimento ou pagamento informa em qual conta o valor caiu, ou de qual conta ele saiu. É isso que permite conferir o extrato do banco e montar o Fluxo de Caixa. O cadastro fica em Financeiro, Cadastros, Contas Financeiras, e a coluna Tipo mostra Banco ou Caixa. No alto da lista ficam o botão Novo, em destaque, o botão Filtros, com contador e X para limpar, e o botão de atualizar, só com o ícone."
+  "texto": "A Conta Financeira é o lugar onde o dinheiro da clínica realmente entra e sai: uma conta bancária, ou o próprio caixa em dinheiro. Toda baixa de recebimento ou pagamento informa em qual conta o valor caiu, ou de qual conta ele saiu. É isso que permite conferir o extrato do banco e montar o Fluxo de Caixa. O cadastro fica em Configurações, Contas Financeiras, e a coluna Tipo mostra Banco ou Caixa. No alto da lista ficam o botão Novo, em destaque, o botão Filtros, com contador e X para limpar, e o botão de atualizar, só com o ícone."
  },
  {
   "audio": "02.wav",
@@ -22,7 +22,7 @@
  {
   "audio": "05.wav",
   "imagem": "23v-formas-pagamento-clinica.png",
-  "texto": "Agora a validação entre Conta Financeira e Forma de Pagamento. Nem toda forma faz sentido em toda conta. Cartão, por exemplo, é depositado na conta bancária, e não existe dentro da gaveta do caixa. Por isso, cada conta tem a sua lista de formas permitidas, e o sistema recusa qualquer baixa fora dessa lista. Primeiro passo: em Tabelas Auxiliares, Formas de Pagamento, ficam as formas ativas da clínica."
+  "texto": "Agora a validação entre Conta Financeira e Forma de Pagamento. Nem toda forma faz sentido em toda conta. Cartão, por exemplo, é depositado na conta bancária, e não existe dentro da gaveta do caixa. Por isso, cada conta tem a sua lista de formas permitidas, e o sistema recusa qualquer baixa fora dessa lista. Primeiro passo: em Configurações, Formas de Pagamento, ficam as formas ativas da clínica."
  },
  {
   "audio": "06.wav",
@@ -52,7 +52,7 @@
  {
   "audio": "11.wav",
   "imagem": "24v-parametro-checkin.png",
-  "texto": "No Checkin, o recepcionista não escolhe a conta. O sistema usa a conta definida no parâmetro Conta Financeira do Checkin, em Tabelas Auxiliares, Parâmetros. A forma de pagamento do Checkin também é validada contra essa conta. Por isso, aponte o parâmetro para uma conta que aceite todas as formas usadas na recepção."
+  "texto": "No Checkin, o recepcionista não escolhe a conta. O sistema usa a conta definida no parâmetro Conta Financeira do Checkin, em Configurações, Parâmetros. A forma de pagamento do Checkin também é validada contra essa conta. Por isso, aponte o parâmetro para uma conta que aceite todas as formas usadas na recepção."
  },
  {
   "audio": "12.wav",

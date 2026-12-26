@@ -2,7 +2,7 @@
  {
   "audio": "01.wav",
   "imagem": "01-tipos.png",
-  "texto": "Antes de um profissional preencher um prontuário, a clínica precisa configurar três coisas: os tipos de prontuário, as alíneas de cada tipo, e os textos padrão. Os tipos e as alíneas são feitos pelo administrador, no menu Prontuário. Os textos padrão são de cada profissional. Vamos começar pelos tipos, que são as categorias, como Anamnese, Evolução diária ou Relatório técnico."
+  "texto": "Antes de um profissional preencher um prontuário, a clínica precisa configurar três coisas: os tipos de prontuário, as alíneas de cada tipo, e os textos padrão. Os tipos e as alíneas são feitos pelo administrador, em Configurações. Os textos padrão são de cada profissional. Vamos começar pelos tipos, que são as categorias, como Anamnese, Evolução diária ou Relatório técnico."
  },
  {
   "audio": "02.wav",
@@ -17,7 +17,7 @@
  {
   "audio": "04.wav",
   "imagem": "07-alinea-nova.png",
-  "texto": "A alínea é cada campo do prontuário, como queixa principal ou conduta. Em Prontuário, Alíneas, clique em Novo, escolha o tipo, o tipo de campo e o nome. O campo pode ser Texto, Sim ou Não, ou Arquivo para anexar um documento. A janela continua aberta para você cadastrar várias alíneas seguidas."
+  "texto": "A alínea é cada campo do prontuário, como queixa principal ou conduta. Em Configurações, Alíneas do Prontuário, clique em Novo, escolha o tipo, o tipo de campo e o nome. O campo pode ser Texto, Sim ou Não, ou Arquivo para anexar um documento. A janela continua aberta para você cadastrar várias alíneas seguidas."
  },
  {
   "audio": "05.wav",

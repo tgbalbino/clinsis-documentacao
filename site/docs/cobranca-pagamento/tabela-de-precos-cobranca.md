@@ -19,9 +19,9 @@ Define quanto a clínica cobra por sessão, por Especialidade, Profissional e Op
 
 _Cadastro por Especialidade/Profissional/Operadora e reajuste de preço em massa_
 
-Versão 1.1 — 30/09/2026
+Versão 1.1 — 26/12/2026
 
-A Tabela de Valores para Cobrança (Tabelas Aux. → Tab. Cobrança) define quanto cobrar do paciente por sessão particular. É essa tabela que o relatório de Cobrança de Paciente usa para calcular o valor a receber todo mês. Este manual cobre as três formas de configurar o valor (Especialidade, Profissional e Operadora) e a ferramenta de reajuste de preço em massa.
+A Tabela de Valores para Cobrança (Configurações → Tab. Cobrança) define quanto cobrar do paciente por sessão particular. É essa tabela que o relatório de Cobrança de Paciente usa para calcular o valor a receber todo mês. Este manual cobre as três formas de configurar o valor (Especialidade, Profissional e Operadora) e a ferramenta de reajuste de preço em massa.
 
 
 ---

@@ -1,339 +1,339 @@
 1
-00:00:00,400 --> 00:00:04,966
+00:00:00,400 --> 00:00:05,005
 Pagamento de Profissionais calcula, a partir dos atendimentos do mês,
 
 2
-00:00:04,966 --> 00:00:08,473
+00:00:05,005 --> 00:00:08,541
 quanto a clínica deve repassar pra cada profissional,
 
 3
-00:00:08,473 --> 00:00:11,319
+00:00:08,541 --> 00:00:11,411
 e gera a Conta a Pagar de todos de uma vez.
 
 4
-00:00:11,319 --> 00:00:16,150
+00:00:11,411 --> 00:00:16,282
 Antes de usar, é preciso configurar uma Tabela de Valores para Pagamento,
 
 5
-00:00:16,150 --> 00:00:17,937
-em Tabelas Auxiliares, Tab.
+00:00:16,282 --> 00:00:17,750
+em Configurações, Tab.
 
 6
-00:00:17,937 --> 00:00:18,598
+00:00:17,750 --> 00:00:18,418
 Pagamento.
 
 7
-00:00:19,698 --> 00:00:25,282
+00:00:19,518 --> 00:00:25,101
 Dentro da tabela de valores, a aba Agenda mostra quais meses já usam essa tabela.
 
 8
-00:00:25,282 --> 00:00:30,520
+00:00:25,101 --> 00:00:30,340
 Sem vincular o mês aqui, o sistema recusa gerar o pagamento daquele período.
 
 9
-00:00:31,620 --> 00:00:35,411
+00:00:31,440 --> 00:00:35,230
 A aba Especialidades define um valor padrão por especialidade,
 
 10
-00:00:35,411 --> 00:00:39,507
+00:00:35,230 --> 00:00:39,327
 e a aba Profissionais permite um valor específico por profissional,
 
 11
-00:00:39,507 --> 00:00:41,953
+00:00:39,327 --> 00:00:41,772
 que tem prioridade sobre o valor padrão.
 
 12
-00:00:43,053 --> 00:00:46,590
+00:00:42,872 --> 00:00:46,410
 Cada linha tem dois campos: Valor e Valor Convênio.
 
 13
-00:00:46,590 --> 00:00:51,932
+00:00:46,410 --> 00:00:51,751
 Mas atenção: hoje o sistema sempre usa o campo Valor no cálculo do pagamento,
 
 14
-00:00:51,932 --> 00:00:55,053
+00:00:51,751 --> 00:00:54,873
 seja o atendimento particular ou de convênio.
 
 15
-00:00:55,053 --> 00:01:00,394
+00:00:54,873 --> 00:01:00,214
 O Valor Convênio fica salvo, mas não influencia o valor pago ao profissional.
 
 16
-00:01:01,494 --> 00:01:05,888
+00:01:01,314 --> 00:01:05,707
 O Tipo de Marcação permite valores diferentes por tipo de atendimento.
 
 17
-00:01:05,888 --> 00:01:08,085
+00:01:05,707 --> 00:01:07,904
 Por exemplo, no ambiente de testes,
 
 18
-00:01:08,085 --> 00:01:17,625
+00:01:07,904 --> 00:01:17,445
 Terapeuta Ocupacional tem Todos os tipos a dois reais e uma linha específica de Avaliação a três reais: toda avaliação passa a pagar o valor específico,
 
 19
-00:01:17,625 --> 00:01:20,136
+00:01:17,445 --> 00:01:19,956
 e os demais continuam no valor genérico.
 
 20
-00:01:21,236 --> 00:01:23,616
+00:01:21,056 --> 00:01:23,436
 O mesmo vale por profissional: aqui,
 
 21
-00:01:23,616 --> 00:01:27,318
+00:01:23,436 --> 00:01:27,138
 o Profissional 01 tem um valor específico pra Psicólogo,
 
 22
-00:01:27,318 --> 00:01:30,492
+00:01:27,138 --> 00:01:30,311
 diferente do valor padrão da aba Especialidades,
 
 23
-00:01:30,492 --> 00:01:32,938
+00:01:30,311 --> 00:01:32,757
 sobrepondo o valor padrão só pra ele.
 
 24
-00:01:34,038 --> 00:01:38,687
-Já o Tipo de Cobrança fica no cadastro da Especialidade, em Cadastros,
+00:01:33,857 --> 00:01:38,759
+Já o Tipo de Cobrança fica no cadastro da Especialidade, em Configurações,
 
 25
-00:01:38,687 --> 00:01:42,274
+00:01:38,759 --> 00:01:42,335
 não nesta tabela de valores, e também afeta o cálculo.
 
 26
-00:01:42,274 --> 00:01:50,443
+00:01:42,335 --> 00:01:50,482
 Por Sessão paga cada sessão cuja situação está marcada no filtro do relatório; Paciente paga uma única vez por agendamento,
 
 27
-00:01:50,443 --> 00:01:52,901
+00:01:50,482 --> 00:01:52,933
 não importa quantas sessões ele teve.
 
 28
-00:01:52,901 --> 00:01:57,151
+00:01:52,933 --> 00:01:57,172
 Por exemplo, cinco sessões previstas, três com situação marcada,
 
 29
-00:01:57,151 --> 00:02:01,402
+00:01:57,172 --> 00:02:01,411
 a cinquenta reais cada: Por Sessão paga cento e cinquenta reais,
 
 30
-00:02:01,402 --> 00:02:03,195
+00:02:01,411 --> 00:02:03,200
 Paciente paga só cinquenta.
 
 31
-00:02:04,295 --> 00:02:11,543
+00:02:04,300 --> 00:02:11,547
 Um ponto de atenção: o cálculo sempre usa a tabela de valores mais recente marcada como ativa pra clínica inteira,
 
 32
-00:02:11,543 --> 00:02:16,438
+00:02:11,547 --> 00:02:16,442
 e não necessariamente a tabela vinculada aquele mês específico na aba Agenda.
 
 33
-00:02:16,438 --> 00:02:25,147
+00:02:16,442 --> 00:02:25,151
 Isso significa que editar valores ou ativar uma tabela nova pode alterar o cálculo de meses antigos que ainda não tiveram a conta gerada.
 
 34
-00:02:25,147 --> 00:02:29,089
+00:02:25,151 --> 00:02:29,093
 Só a conta a pagar já gerada fica congelada no valor original.
 
 35
-00:02:30,189 --> 00:02:35,182
+00:02:30,193 --> 00:02:35,186
 No relatório, escolha a Agenda do mês que quer calcular e clique em Filtrar.
 
 36
-00:02:35,182 --> 00:02:38,138
+00:02:35,186 --> 00:02:38,142
 Ele mostra, por profissional e especialidade,
 
 37
-00:02:38,138 --> 00:02:42,146
+00:02:38,142 --> 00:02:42,150
 quantas sessões entram no cálculo e o valor total a repassar.
 
 38
-00:02:43,246 --> 00:02:48,281
+00:02:43,250 --> 00:02:48,285
 Atenção ao filtro de Status: é ele que define quantas sessões serão pagas.
 
 39
-00:02:48,281 --> 00:02:54,406
+00:02:48,285 --> 00:02:54,410
 O sistema olha cada sessão do agendamento e só conta as que estão num dos status marcados.
 
 40
-00:02:54,406 --> 00:02:58,693
+00:02:54,410 --> 00:02:58,697
 A tela já abre com todos marcados, ou seja, por padrão, faltas,
 
 41
-00:02:58,693 --> 00:03:02,163
+00:02:58,697 --> 00:03:02,167
 faltas justificadas e remarcações também são pagas.
 
 42
-00:03:02,163 --> 00:03:07,607
+00:03:02,167 --> 00:03:07,611
 Desmarcações normalmente não entram, porque o sistema não registra a data delas,
 
 43
-00:03:07,607 --> 00:03:10,465
+00:03:07,611 --> 00:03:10,469
 e sessões ainda sem marcação nunca entram.
 
 44
-00:03:11,565 --> 00:03:13,766
+00:03:11,569 --> 00:03:13,770
 Veja um exemplo real de setembro.
 
 45
-00:03:13,766 --> 00:03:19,368
+00:03:13,770 --> 00:03:19,373
 Com todos os status marcados, o profissional PSICANALISTA, em Terapeuta Ocupacional,
 
 46
-00:03:19,368 --> 00:03:23,503
+00:03:19,373 --> 00:03:23,508
 tem cinco sessões a pagar, dezenove reais e quarenta centavos,
 
 47
-00:03:23,503 --> 00:03:27,905
+00:03:23,508 --> 00:03:27,909
 e o relatório soma noventa e três reais e noventa e três centavos.
 
 48
-00:03:29,005 --> 00:03:34,695
+00:03:29,009 --> 00:03:34,699
 Para pagar só os atendimentos realizados, clique em Limpar e marque apenas Presente.
 
 49
-00:03:35,795 --> 00:03:41,032
+00:03:35,799 --> 00:03:41,037
 Agora a mesma linha cai para duas sessões, sete reais e setenta e seis centavos,
 
 50
-00:03:41,032 --> 00:03:45,812
+00:03:41,037 --> 00:03:45,816
 e o total do relatório para oitenta e dois reais e vinte e nove centavos.
 
 51
-00:03:45,812 --> 00:03:48,234
+00:03:45,816 --> 00:03:48,238
 As três faltas deixaram de ser pagas.
 
 52
-00:03:49,334 --> 00:03:52,728
+00:03:49,338 --> 00:03:52,732
 Marcando só Ausente e Ausente com justificativa,
 
 53
-00:03:52,728 --> 00:03:56,617
+00:03:52,732 --> 00:03:56,621
 dá pra ver exatamente quais faltas estavam sendo pagas.
 
 54
-00:03:56,617 --> 00:03:58,243
+00:03:56,621 --> 00:03:58,248
 No relatório analítico,
 
 55
-00:03:58,243 --> 00:04:03,547
+00:03:58,248 --> 00:04:03,551
 são duas do Paciente zero zero zero e uma do Paciente zero zero zero cinco.
 
 56
-00:04:04,647 --> 00:04:09,909
+00:04:04,651 --> 00:04:09,913
 Importante: o botão Gerar Contas a Pagar usa os status marcados naquele momento,
 
 57
-00:04:09,909 --> 00:04:13,264
+00:04:09,913 --> 00:04:13,268
 e o valor da conta é exatamente o que está na tela.
 
 58
-00:04:13,264 --> 00:04:17,672
+00:04:13,268 --> 00:04:17,676
 Então confira o filtro antes de gerar, conforme a regra da clínica.
 
 59
-00:04:17,672 --> 00:04:20,895
+00:04:17,676 --> 00:04:20,899
 Nas especialidades com Tipo de Cobrança Paciente,
 
 60
-00:04:20,895 --> 00:04:26,882
+00:04:20,899 --> 00:04:26,886
 o campo Considera Marcação define se o pacote exige ao menos uma sessão num status marcado.
 
 61
-00:04:27,981 --> 00:04:32,038
+00:04:27,986 --> 00:04:32,042
 Existe também o Relatório de Pagamento de Profissionais analítico,
 
 62
-00:04:32,038 --> 00:04:35,541
+00:04:32,042 --> 00:04:35,545
 que mostra a mesma conta detalhada paciente por paciente,
 
 63
-00:04:35,541 --> 00:04:37,692
+00:04:35,545 --> 00:04:37,697
 sem o botão de gerar conta a pagar.
 
 64
-00:04:37,692 --> 00:04:41,319
+00:04:37,697 --> 00:04:41,323
 Ele serve pra conferir, antes de gerar o pagamento em lote,
 
 65
-00:04:41,319 --> 00:04:47,096
+00:04:41,323 --> 00:04:47,100
 exatamente quais sessões de quais pacientes estão compondo o valor total de cada profissional.
 
 66
-00:04:48,196 --> 00:04:53,485
+00:04:48,200 --> 00:04:53,489
 Os relatórios sintético e analítico têm o botão Exportar, acima da tabela.
 
 67
-00:04:53,485 --> 00:04:56,559
+00:04:53,489 --> 00:04:56,563
 Ele gera um arquivo CSV, que abre no Excel,
 
 68
-00:04:56,559 --> 00:05:01,205
+00:04:56,563 --> 00:05:01,209
 com todos os registros do filtro aplicado, e não só os da página.
 
 69
-00:05:01,205 --> 00:05:06,709
+00:05:01,209 --> 00:05:06,713
 No sintético, o arquivo inclui a coluna Conta a Pagar gerada, com sim ou não.
 
 70
-00:05:06,709 --> 00:05:10,712
+00:05:06,713 --> 00:05:10,716
 Exportar não gera conta a pagar: serve para conferência.
 
 71
-00:05:11,812 --> 00:05:15,885
+00:05:11,816 --> 00:05:15,889
 Marque as linhas desejadas e clique em Gerar Contas a Pagar.
 
 72
-00:05:15,885 --> 00:05:21,520
+00:05:15,889 --> 00:05:21,524
 Preencha Plano de Contas, Centro de Custo e Data de Vencimento, todos obrigatórios,
 
 73
-00:05:21,520 --> 00:05:23,217
+00:05:21,524 --> 00:05:23,221
 e confirme em Sim, Gerar.
 
 74
-00:05:24,317 --> 00:05:29,195
+00:05:24,321 --> 00:05:29,200
 A conta é gerada na hora, e a linha fica marcada como Conta a pagar gerada,
 
 75
-00:05:29,195 --> 00:05:31,992
+00:05:29,200 --> 00:05:31,996
 pra não ser selecionada de novo por engano.
 
 76
-00:05:33,092 --> 00:05:37,429
+00:05:33,096 --> 00:05:37,433
 Conferindo em Contas a Pagar, a conta do profissional aparece lá,
 
 77
-00:05:37,429 --> 00:05:40,431
+00:05:37,433 --> 00:05:40,435
 mas com situação Em Aberto e valor pago zero.
 
 78
-00:05:40,431 --> 00:05:40,965
+00:05:40,435 --> 00:05:40,969
 Ou seja,
 
 79
-00:05:40,965 --> 00:05:47,504
+00:05:40,969 --> 00:05:47,508
 essa rotina só calcula e registra a dívida com o profissional; o pagamento em si é lançado depois,
 
 80
-00:05:47,504 --> 00:05:50,439
+00:05:47,508 --> 00:05:50,443
 manualmente, no botão de Pagamento e Acerto,
 
 81
-00:05:50,439 --> 00:05:53,175
+00:05:50,443 --> 00:05:53,179
 quando a clínica realmente faz o repasse.
 
 82
-00:05:54,275 --> 00:05:59,197
+00:05:54,279 --> 00:05:59,201
 Se o mês escolhido ainda não estiver vinculado a nenhuma tabela de valores,
 
 83
-00:05:59,197 --> 00:06:03,791
+00:05:59,201 --> 00:06:03,795
 o sistema avisa: Agenda não vinculada a uma configuração de pagamento.
 
 84
-00:06:03,791 --> 00:06:04,513
+00:06:03,795 --> 00:06:04,517
 Nesse caso,
 
 85
-00:06:04,513 --> 00:06:09,763
+00:06:04,517 --> 00:06:09,767
 é só voltar na tela de configuração e vincular esse mês antes de tentar de novo.

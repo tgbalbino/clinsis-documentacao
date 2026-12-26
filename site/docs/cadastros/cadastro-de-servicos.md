@@ -17,9 +17,9 @@ Serviço é o item que a clínica vende ao paciente dentro de um Contrato (por e
 ---
 
 
-_Para que serve e onde é utilizado (Tabelas Aux. → Serviços)_
+_Para que serve e onde é utilizado (Configurações → Serviços)_
 
-Versão 1.2 — 30/09/2026
+Versão 1.2 — 26/12/2026
 
 Um Serviço é um item simples de "nome + valor" — como um item de tabela de valores — usado como base para montar os itens de um Contrato. Este manual explica o cadastro e, principalmente, onde ele entra em uso dentro do sistema.
 
@@ -61,6 +61,6 @@ Dentro de um Contrato, cada linha de serviço contratado (Serviço + Quantidade 
 |---|---|
 | Cálculo do Valor Total do Contrato | A soma de todas as linhas de serviço do contrato define o valor total dele, usado depois para comparar com os pagamentos/acertos lançados ("Falta Acertar"). |
 | Renovação de Contrato | Ao renovar um contrato, o sistema copia automaticamente os mesmos Serviços/quantidades/valores para o contrato novo. Se o contrato antigo não tiver nenhum serviço, a renovação é bloqueada. |
-| Impressão do Contrato | No layout de impressão do contrato (Tabelas Aux. → Layout Contrato), existe um placeholder "TabelaServicos" que renderiza a lista de serviços contratados no PDF/documento impresso. |
+| Impressão do Contrato | No layout de impressão do contrato (Configurações → Layout Contrato), existe um placeholder "TabelaServicos" que renderiza a lista de serviços contratados no PDF/documento impresso. |
 
 > ⚠️ Um Serviço só pode ser adicionado, alterado ou removido de um contrato enquanto ele estiver ativo e ainda não assinado (nem com uma solicitação de assinatura eletrônica em andamento) — depois de assinado, o contrato fica travado.
