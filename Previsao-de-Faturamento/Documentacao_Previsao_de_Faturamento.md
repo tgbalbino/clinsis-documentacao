@@ -6,7 +6,7 @@ Versão 1.0 — 26/12/2026
 
 A Previsão de Faturamento da Agenda estima, semana a semana, quanto a clínica vai faturar com a agenda de um mês: soma o que já foi realizado e projeta o que ainda está agendado. Cada estimativa é guardada como uma "foto" da semana, então dá para acompanhar a evolução, ver o que mudou, conferir com o financeiro e, no fim do mês, medir o quanto a previsão acertou.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/Aft3I2vvkLk](https://youtu.be/Aft3I2vvkLk)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/GPBRFeeXyFE](https://youtu.be/GPBRFeeXyFE)
 
 ---
 

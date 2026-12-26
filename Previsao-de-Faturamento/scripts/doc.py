@@ -14,7 +14,7 @@ VERSAO = '1.0'
 DATA = '26/12/2026'
 TITULO = 'Previsão de Faturamento da Agenda'
 SUBTITULO = 'Quanto a clínica deve faturar no mês: para que serve, como configurar, de onde vêm os valores e como conferir'
-VIDEO_NOME = "https://youtu.be/Aft3I2vvkLk"
+VIDEO_NOME = "https://youtu.be/GPBRFeeXyFE"
 INTRO = ('A <b>Previsão de Faturamento da Agenda</b> estima, semana a semana, quanto a clínica vai faturar com a '
          'agenda de um mês: soma o que já foi realizado e projeta o que ainda está agendado. Cada estimativa é '
          'guardada como uma "foto" da semana, então dá para acompanhar a evolução, ver o que mudou, conferir com '

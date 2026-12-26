@@ -6,7 +6,7 @@ Versão 1.0 — 26/12/2026
 
 Nos atendimentos particulares, o pagamento do paciente ou do responsável pode ser recebido na própria Agenda. O ClinSis gera o título no Contas a Receber já com a baixa, lança o valor na conta financeira e marca na linha da agenda o que já foi pago.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/XA8oCtDjmZ4](https://youtu.be/XA8oCtDjmZ4)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/qHvfqYF1ZMA](https://youtu.be/qHvfqYF1ZMA)
 
 ---
 

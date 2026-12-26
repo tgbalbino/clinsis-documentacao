@@ -15,7 +15,7 @@ VERSAO = '1.2'
 DATA = '26/12/2026'
 TITULO = "Pagamento de Profissionais"
 SUBTITULO = "Calcular e gerar, de uma vez, o repasse de todos os profissionais do mês"
-VIDEO_NOME = "https://youtu.be/PkvsWwKU2nM"
+VIDEO_NOME = "https://youtu.be/H0T2N9hpmhQ"
 INTRO = ('Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto '
          'a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente '
          'com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso '

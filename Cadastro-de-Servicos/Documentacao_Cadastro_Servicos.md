@@ -6,7 +6,7 @@ Versão 1.2 — 26/12/2026
 
 Um Serviço é um item simples de "nome + valor" — como um item de tabela de valores — usado como base para montar os itens de um Contrato. Este manual explica o cadastro e, principalmente, onde ele entra em uso dentro do sistema.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/Zk-GdESYkls](https://youtu.be/Zk-GdESYkls)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/wgygSlWW4OM](https://youtu.be/wgygSlWW4OM)
 
 ---
 

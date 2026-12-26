@@ -6,7 +6,7 @@ Versão 1.2 — 26/12/2026
 
 A Conta Financeira é o "cofre" onde o dinheiro da clínica realmente entra e sai: uma conta bancária (Banco do Brasil, Sicoob, etc.) ou o próprio caixa em dinheiro. Toda baixa (recebimento ou pagamento) informa em qual conta o valor caiu ou de qual conta ele saiu — é isso que permite conferir o extrato do banco, saber o saldo de cada conta e montar o Fluxo de Caixa. Este manual explica o cadastro, onde ele é usado e, principalmente, a regra que amarra cada Conta Financeira às Formas de Pagamento permitidas nela.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/m-j4pqukoHg](https://youtu.be/m-j4pqukoHg)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/ZREoGP_8RwU](https://youtu.be/ZREoGP_8RwU)
 
 ---
 

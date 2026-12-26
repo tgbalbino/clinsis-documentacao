@@ -14,7 +14,7 @@ VERSAO = '1.0'
 DATA = '26/12/2026'
 NOME = 'Recebimento_na_Agenda'
 TITULO = "Recebimento na Agenda"
-VIDEO_NOME = "https://youtu.be/XA8oCtDjmZ4"
+VIDEO_NOME = "https://youtu.be/qHvfqYF1ZMA"
 SUBTITULO = "Como receber um atendimento particular direto da linha da agenda"
 INTRO = ('Nos atendimentos <b>particulares</b>, o pagamento do paciente ou do responsável pode ser recebido na própria '
          '<b>Agenda</b>. O ClinSis gera o título no <b>Contas a Receber</b> já com a baixa, lança o valor na conta '
