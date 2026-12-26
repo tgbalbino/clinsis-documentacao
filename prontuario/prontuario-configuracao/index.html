@@ -2489,13 +2489,13 @@
 <li><a href="../../assets/Prontuario-Configuracao/Documentacao_Prontuario_Configuracao_Simplificado.pdf">📄 Manual em PDF</a></li>
 </ul>
 <h2 id="video-narrado">Vídeo narrado<a class="headerlink" href="#video-narrado" title="Permanent link">&para;</a></h2>
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/UooiBIYoubQ?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/zdvuSXefifs?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-<p><a href="https://youtu.be/UooiBIYoubQ">Abrir no YouTube</a></p>
+<p><a href="https://youtu.be/zdvuSXefifs">Abrir no YouTube</a></p>
 <h2 id="conteudo-completo-do-manual">Conteúdo completo do manual<a class="headerlink" href="#conteudo-completo-do-manual" title="Permanent link">&para;</a></h2>
 <hr />
 <p><em>Tipos de prontuário, Alíneas e Textos padrão: o que são, como cadastrar e para que servem</em></p>
-<p>Versão 2.0 — 12/12/2026</p>
+<p>Versão 2.0 — 26/12/2026</p>
 <p>Antes de um profissional preencher um prontuário, a clínica precisa definir quais tipos de prontuário existem (Anamnese, Evolução, Relatório...) e quais campos cada tipo tem (as alíneas). Este manual explica essas duas configurações, feitas pelo administrador, e os Textos padrão, que cada profissional cria para agilizar o preenchimento. O uso do dia a dia (criar, preencher, finalizar) e a auditoria estão em manuais próprios.</p>
 <hr />
 <h2 id="visao-geral-o-que-configurar-e-quem-faz">Visão geral: o que configurar e quem faz<a class="headerlink" href="#visao-geral-o-que-configurar-e-quem-faz" title="Permanent link">&para;</a></h2>
@@ -2511,12 +2511,12 @@
 <tr>
 <td>Tipo de prontuário</td>
 <td>Administrador</td>
-<td>Menu Prontuário → Tipos</td>
+<td>Configurações → Tipos de Prontuário</td>
 </tr>
 <tr>
 <td>Alíneas do tipo (os campos)</td>
 <td>Administrador</td>
-<td>Menu Prontuário → Alíneas</td>
+<td>Configurações → Alíneas do Prontuário</td>
 </tr>
 <tr>
 <td>Texto padrão</td>
@@ -2527,7 +2527,7 @@
 </table>
 <p>A ordem natural é: 1) criar o Tipo, 2) cadastrar as Alíneas dele, 3) cada profissional cria seus Textos padrão. Só depois o profissional consegue criar e preencher prontuários daquele tipo. As telas só aparecem se o módulo Prontuário estiver ligado para a clínica.</p>
 <h2 id="1-tipos-de-prontuario">1. Tipos de prontuário<a class="headerlink" href="#1-tipos-de-prontuario" title="Permanent link">&para;</a></h2>
-<p>Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Prontuário → Tipos (perfil administrador).</p>
+<p>Um Tipo é uma categoria de documento clínico. Exemplos da clínica de teste: Anamnese, Evolução diária, Rel. Acompanhamento Mensal, Declaração, Relatório técnico. Acesso: Configurações → Tipos de Prontuário (perfil administrador).</p>
 <p>Novo: informe o nome do tipo e, se quiser, a Descrição/Instruções (até 5.000 caracteres) e clique em Salvar. O tipo nasce sem nenhuma alínea, então ainda não serve para preencher: o próximo passo é cadastrar as alíneas.</p>
 <p>Editar (botão amarelo): permite ajustar dois campos.</p>
 <table>
@@ -2554,7 +2554,7 @@
 <p>Modelo (botão azul ou verde): serve para anexar ao tipo um arquivo de modelo (por exemplo, um formulário em Word) que os profissionais podem baixar na tela Prontuário. O botão fica verde quando o tipo já tem modelo. O arquivo é guardado no armazenamento de arquivos da clínica (S3); nesta demonstração o envio não foi testado, pois o ambiente de teste não tem esse armazenamento configurado.</p>
 <p>Excluir (botão vermelho): pede confirmação. Não é possível excluir um tipo que já tenha prontuários — o sistema avisa "Este tipo está vinculado a prontuário, não pode ser removido". Quando o tipo nunca foi usado, ele é excluído junto com suas alíneas, textos padrão, modelo e vínculos De-Para.</p>
 <h2 id="2-alineas">2. Alíneas<a class="headerlink" href="#2-alineas" title="Permanent link">&para;</a></h2>
-<p>A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Prontuário → Alíneas (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.</p>
+<p>A Alínea é cada campo (ou seção) do prontuário: "Queixa principal", "Conduta", "Resumo do atendimento"... O profissional preenche uma alínea por vez. Acesso: Configurações → Alíneas do Prontuário (administrador). A lista mostra as alíneas de todos os tipos, ou só as do tipo escolhido no filtro do topo.</p>
 <table>
 <thead>
 <tr>
@@ -2619,10 +2619,10 @@
 <p>⚠️ O tipo de campo não pode ser alterado depois que a alínea é criada. Se errou o tipo, crie outra alínea e exclua a antiga.</p>
 </blockquote>
 <h2 id="22-clonar-um-tipo-de-prontuario">2.2 Clonar um tipo de prontuário<a class="headerlink" href="#22-clonar-um-tipo-de-prontuario" title="Permanent link">&para;</a></h2>
-<p>Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Prontuário → Tipos. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.</p>
+<p>Para criar um tipo parecido com um que já existe, use o botão Clonar (ícone de cópia) na linha do tipo, em Configurações → Tipos de Prontuário. Informe o nome do novo tipo (até 30 caracteres) e confirme: o sistema copia as alíneas, as opções de marcação e os textos padrão. Modelo para download e De-Para não são copiados.</p>
 <h2 id="23-excluir-ou-renomear-uma-alinea-que-ja-tem-respostas">2.3 Excluir ou renomear uma alínea que já tem respostas<a class="headerlink" href="#23-excluir-ou-renomear-uma-alinea-que-ja-tem-respostas" title="Permanent link">&para;</a></h2>
 <p>Excluir uma alínea que já tem respostas apenas a desativa: ela deixa de aparecer em prontuários novos e os já preenchidos continuam como estavam. Renomear o título de uma alínea não altera os prontuários já finalizados: ao finalizar, o sistema grava o título e a descrição das opções marcadas daquele momento.</p>
-<p>Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Tabelas Aux. → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.</p>
+<p>Para o profissional poder cancelar prontuários, a clínica precisa habilitar o parâmetro ProntuarioCancelarProprio (valor 1) em Configurações → Parâmetros e ter motivos em Cancelamento de Prontuário no cadastro de Motivos. Veja o manual de Uso do Prontuário.</p>
 <h2 id="3-textos-padrao">3. Textos padrão<a class="headerlink" href="#3-textos-padrao" title="Permanent link">&para;</a></h2>
 <p>Um Texto padrão é um trecho pronto que o profissional insere numa alínea de texto com um clique, em vez de digitar tudo de novo. Cada profissional cria os seus, por tipo de prontuário. Acesso: Prontuário → Textos padrão, na área do profissional.</p>
 <table>

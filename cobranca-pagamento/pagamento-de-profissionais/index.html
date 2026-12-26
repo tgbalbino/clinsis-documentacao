@@ -2577,17 +2577,17 @@
 <li><a href="../../assets/Pagamento-de-Profissionais/Documentacao_Pagamento_de_Profissionais_Simplificado.pdf">📄 Manual em PDF</a></li>
 </ul>
 <h2 id="video-narrado">Vídeo narrado<a class="headerlink" href="#video-narrado" title="Permanent link">&para;</a></h2>
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/PkvsWwKU2nM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/H0T2N9hpmhQ?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-<p><a href="https://youtu.be/PkvsWwKU2nM">Abrir no YouTube</a></p>
+<p><a href="https://youtu.be/H0T2N9hpmhQ">Abrir no YouTube</a></p>
 <h2 id="conteudo-completo-do-manual">Conteúdo completo do manual<a class="headerlink" href="#conteudo-completo-do-manual" title="Permanent link">&para;</a></h2>
 <hr />
 <p><em>Calcular e gerar, de uma vez, o repasse de todos os profissionais do mês</em></p>
-<p>Versão 1.2 — 29/09/2026</p>
-<p>Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Tabelas Aux. → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.</p>
+<p>Versão 1.2 — 26/12/2026</p>
+<p>Pagamento de Profissionais calcula, a partir dos atendimentos realizados no mês, quanto a clínica deve repassar para cada profissional — e gera a Conta a Pagar correspondente com um clique, em vez de lançar uma conta manual pra cada profissional. Para isso funcionar, é preciso configurar ANTES uma Tabela de Valores para Pagamento (Configurações → Tab. Pagamento), com o valor pago por sessão/atendimento e vinculando o mês (Agenda) que vai usar essa tabela.</p>
 <hr />
 <h2 id="configuracao-previa-tabela-de-valores-para-pagamento">Configuração prévia: Tabela de Valores para Pagamento<a class="headerlink" href="#configuracao-previa-tabela-de-valores-para-pagamento" title="Permanent link">&para;</a></h2>
-<p>Em Tabelas Aux. → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:</p>
+<p>Em Configurações → Tab. Pagamento fica a lista de "tabelas de valores" — cada uma agrupa um conjunto de valores usados para calcular o repasse dos profissionais. Ao abrir uma tabela (botão da engrenagem), três abas organizam a configuração:</p>
 <table>
 <thead>
 <tr>
@@ -2619,7 +2619,7 @@
 <p>O campo Tipo de Marcação (ex.: "Todos os tipos", "Avaliação", "Consulta/Sessão") permite cadastrar um valor de pagamento diferente conforme o tipo de marcação escolhido no agendamento do paciente. Por padrão existe uma linha "Todos os tipos", que serve de valor genérico; é possível clicar no botão "+" e adicionar uma linha específica para "Avaliação" ou "Consulta/Sessão" com um valor próprio.</p>
 <p>Exemplo real do ambiente de testes: na aba Especialidades, "Terapeuta Ocupacional" tem duas linhas: "Todos os tipos" = R$ 2,00 e "Avaliação" = R$ 3,00 (ver print acima) — um agendamento de Avaliação paga R$ 3,00, e qualquer outro tipo (Consulta/Sessão) paga R$ 2,00 pela linha genérica.</p>
 <h2 id="tipo-de-cobranca-da-especialidade-por-sessao-ou-por-paciente">"Tipo de Cobrança" da Especialidade: por sessão ou por paciente<a class="headerlink" href="#tipo-de-cobranca-da-especialidade-por-sessao-ou-por-paciente" title="Permanent link">&para;</a></h2>
-<p>Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Cadastros → Especialidades), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:</p>
+<p>Esse campo não fica na Tabela de Valores — ele é configurado no cadastro da própria Especialidade (Configurações → Especialidade), no campo Tipo de Cobrança, com duas opções: Por Sessão ou Paciente. Mesmo estando em outra tela, ele afeta diretamente como o Pagamento de Profissionais conta as sessões:</p>
 <table>
 <thead>
 <tr>
@@ -2799,7 +2799,7 @@
 <h2 id="onde-a-conta-gerada-aparece-e-por-que-ela-nasce-em-aberto">Onde a conta gerada aparece — e por que ela nasce "Em Aberto"<a class="headerlink" href="#onde-a-conta-gerada-aparece-e-por-que-ela-nasce-em-aberto" title="Permanent link">&para;</a></h2>
 <p>A conta criada aparece normalmente na tela de Contas a Pagar, com o Favorecido (o profissional), o Plano de Contas (ex.: "Honorário Médico"), o Centro de Custo e o valor calculado. Ela nasce com Situação "1 - Aberto" e Valor Pago R$ 0,00 — ou seja, o Pagamento de Profissionais só calcula e registra a dívida com o profissional; ele não marca como pago sozinho. O pagamento em si só é registrado depois, manualmente, quando a clínica realmente faz o repasse: usando o botão de Pagamento/Acerto dessa conta (o mesmo botão "$" já visto na rotina de Contas a Pagar) para dar baixa quando o dinheiro sair de fato.</p>
 <h2 id="quando-o-mes-nao-esta-vinculado-a-nenhuma-tabela-de-valores">Quando o mês não está vinculado a nenhuma tabela de valores<a class="headerlink" href="#quando-o-mes-nao-esta-vinculado-a-nenhuma-tabela-de-valores" title="Permanent link">&para;</a></h2>
-<p>Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Tabelas Aux. → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.</p>
+<p>Se a Agenda (mês/ano) escolhida no filtro ainda não foi vinculada a nenhuma Tabela de Valores (aba Agenda, tela de configuração), o sistema recusa com o aviso "Agenda não vinculada a uma conf. Pagamento" — é preciso voltar em Configurações → Tab. Pagamento e vincular aquele mês antes de tentar gerar o pagamento dele.</p>
 <blockquote>
 <p>⚠️ Esta é uma das rotinas que geram Conta a Pagar automaticamente: em vez de lançar manualmente uma conta para cada profissional todo mês, o sistema calcula e gera tudo de uma vez a partir dos atendimentos realizados e da Tabela de Valores configurada — o Plano de Contas usado costuma ser algo como "Honorário Médico" e o Tipo de Documento fica marcado como "Pag. Profissional" na Conta a Pagar gerada. Diferente do Checkin (que já gera a conta paga), aqui a conta nasce em aberto: a baixa/pagamento em si é um passo manual separado, feito quando a clínica realmente repassa o valor ao profissional.</p>
 </blockquote>
