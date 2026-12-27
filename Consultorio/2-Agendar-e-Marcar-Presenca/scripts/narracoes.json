@@ -12,7 +12,7 @@
  {
   "audio": "03.wav",
   "imagem": "05-dados-agendamento.png",
-  "texto": "Informe se o atendimento é particular, a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar."
+  "texto": "O campo Particular já vem preenchido com Sim quando a clínica não tem operadora cadastrada, e não precisa ser alterado. Se a clínica atende convênio, informe se o atendimento é particular. Depois, escolha a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar."
  },
  {
   "audio": "04.wav",
