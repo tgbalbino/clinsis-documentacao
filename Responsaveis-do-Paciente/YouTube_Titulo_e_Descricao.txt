@@ -21,6 +21,8 @@ Neste vídeo:
 • Responsável na tela de Pessoa
 • Cuidados e regras
 
+As telas usam nomes fictícios e os dados pessoais estão ocultos.
+
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
 https://tgbalbino.github.io/clinsis-documentacao/
 
@@ -45,6 +47,8 @@ Neste vídeo:
 • Editar, inativar e remover
 • Responsável na tela de Pessoa
 • Cuidados e regras
+
+As telas usam nomes fictícios e os dados pessoais estão ocultos.
 
 Manual em PDF (completo e simplificado) e as demais rotinas do ClinSis:
 https://tgbalbino.github.io/clinsis-documentacao/
