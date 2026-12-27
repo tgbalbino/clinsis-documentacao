@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.2'
-DATA = '29/09/2026'
+VERSAO = '1.3'
+DATA = '27/12/2026'
 TITULO = 'Contas a Pagar'
 SUBTITULO = 'Cadastrar e pagar as contas da clínica, com indicadores de vencimento'
-VIDEO_NOME = "https://youtu.be/LIRC0NJ6Z3c"
+VIDEO_NOME = "https://youtu.be/dG6J8fB9tLU"
 INTRO = 'Contas a Pagar é onde ficam todas as despesas da clínica: as lançadas manualmente aqui e também as que chegam automaticamente de outras rotinas, como Contas Recorrentes e Pagamento de Profissionais. A partir dela dá pra acompanhar o que está em aberto, vencido, vencendo hoje ou a vencer, e lançar os pagamentos (baixas) de cada conta. Assim como as demais telas financeiras, exige Plano de Conta e Centro de Custo já cadastrados.'
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
           'homologação, clínica de testes "Homologação" (Clínica 1), usuário administrador de teste. '

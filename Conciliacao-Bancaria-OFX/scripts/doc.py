@@ -10,11 +10,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.0'
-DATA = '26/12/2026'
+VERSAO = '1.1'
+DATA = '27/12/2026'
 TITULO = 'Conciliação Bancária (OFX)'
 SUBTITULO = 'Como conferir o extrato do banco com os Movimentos Financeiros do ClinSis usando o arquivo OFX'
-VIDEO_NOME = "https://youtu.be/17EE36VWZHM"
+VIDEO_NOME = "https://youtu.be/LbYMfINIHig"
 INTRO = ('A <b>Conciliação Bancária (OFX)</b> confere o extrato do banco com os <b>Movimentos Financeiros</b> do ClinSis. '
          'Você baixa o extrato no internet banking em formato <b>OFX</b>, envia o arquivo ao sistema e ele mostra, linha por linha, '
          'o que já está lançado no ClinSis, o que só aparece no banco e o que só aparece no sistema. As linhas que batem podem ser '
@@ -32,7 +32,7 @@ blocks = [
 
     ('h2', 'Onde fica no sistema'),
     ('p', 'Menu <b>Financeiro → Movimentos → Conciliação OFX</b>. O resultado da conciliação aparece em '
-          '<b>Financeiro → Movimentos → Movimentos Financeiros</b>, na coluna <b>Conciliado</b>.'),
+          '<b>Financeiro → Movimentos → Mov. Financeiros</b>, na coluna <b>Conciliado</b>.'),
     ('img', '00-tela-inicial.png', 'Conciliação Bancária (OFX): escolha a conta financeira, o arquivo do extrato e clique em Ler extrato.'),
 
     ('h2', 'Antes de começar'),

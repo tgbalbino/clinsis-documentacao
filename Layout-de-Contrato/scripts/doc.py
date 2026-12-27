@@ -10,11 +10,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "1.0"
-DATA = "26/12/2026"
+VERSAO = "1.1"
+DATA = "27/12/2026"
 TITULO = "Layout de Contrato"
 SUBTITULO = "O modelo (template) usado para gerar o PDF de todos os contratos da clínica"
-VIDEO_NOME = "https://youtu.be/xh1Ja1kJ0Vo"
+VIDEO_NOME = "https://youtu.be/Z9IRphNGDxQ"
 INTRO = ('Esta tela define o <b>texto/modelo</b> que vira o PDF de qualquer contrato da clínica — '
          'tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela '
          'D4Sign. É um pré-requisito compartilhado pelas rotinas <b>Contrato (sem assinatura '

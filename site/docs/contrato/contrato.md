@@ -8,9 +8,9 @@ Contrato formaliza a venda de serviços ao paciente, com as condições de pagam
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/szRnAwHrqI4?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/GeFfpnODMhA?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/szRnAwHrqI4)
+[Abrir no YouTube](https://youtu.be/GeFfpnODMhA)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Contrato formaliza a venda de serviços ao paciente, com as condições de pagam
 
 _Ciclo de vida completo: criação, fechamento, geração de Conta a Receber, renovação e aviso de vencimento_
 
-Versão 1.2 — 26/12/2026
+Versão 1.3 — 27/12/2026
 
 Contrato formaliza um pacote de sessões vendido ao paciente (ex.: "10 sessões de Fisioterapia"), com um valor total e uma ou mais condições de pagamento (à vista, parcelado no cartão, etc.). Diferente de um agendamento avulso, o Contrato tem um ciclo de vida com fases — criado, assinado, fechado — e, uma vez fechado, gera automaticamente as parcelas em Contas a Receber. Este manual cobre a versão sem assinatura digital (assinatura "no papel", marcada manualmente no sistema); a versão com assinatura eletrônica pela D4Sign é documentada à parte.
 

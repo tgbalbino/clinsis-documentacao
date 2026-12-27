@@ -2,11 +2,11 @@
 
 _Como organizar as categorias de receitas e despesas da clínica_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 O Plano de Contas é a lista de categorias usada para classificar toda entrada e saída de dinheiro da clínica (ex.: "Consulta por Convênio", "Aluguel", "Material de Consumo"). Ele é um cadastro pré-requisito: praticamente todas as outras telas financeiras do sistema (Contas a Pagar, Contas a Receber, Contas Recorrentes, Checkin com pagamento, fechamento de Contrato) exigem que o lançamento tenha um Plano de Conta selecionado. Por isso, recomendamos configurar o Plano de Contas antes de usar as demais rotinas financeiras.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/KJhezxjX10w](https://youtu.be/KJhezxjX10w)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/jZkdIyZXQTM](https://youtu.be/jZkdIyZXQTM)
 
 ---
 

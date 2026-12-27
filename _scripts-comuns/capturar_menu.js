@@ -9,14 +9,22 @@ const ESTADOS = {
   acessos: '/acessos', clinica: '/clinica/dados', pacientes: '/paciente/lista', prontuario: '/prontuario/profissional', atendimento: '/atendimento',
   pagar: '/financeiro/contapagar', receber: '/financeiro/contareceber', movimentos: '/financeiro/movimentos',
   liquidacoes: '/financeiro/liquidacoes', cheques: '/financeiro/cheques', fluxo: '/financeiro/fluxocaixa',
+  ofx: '/financeiro/conciliacao-ofx', dashfin: '/financeiro/dashboard', meucaixa: '/caixa', caixasolicitacoes: '/caixas/solicitacoes', caixas: '/caixas',
+  dashagenda: '/agenda/dashboard', pessoa: '/cadastro/pessoa',
 };
+// Menu azul do profissional: rode sem E2E_PERFIL e com MENU=profissional. Saída: prof-<estado>-<modulos>-<largura>.png
+const ESTADOS_PROF = {
+  nenhum: '/prontuario/textopadrao', inicio: '/home', agenda: '/agenda', pacientes: '/paciente/lista', prontuario: '/prontuario/profissional',
+  atendimento: '/atendimento', protocolo: '/protocolo', perfil: '/perfil',
+};
+const PROF = process.env.MENU === 'profissional';
 // Clínica sem os módulos Receituário, Contrato, Termos, Caixa e Protocolo (prints do Totem, Painel, Revisão Cadastral)
 const SEM_MODULOS = ['/medicamento', '/exame', '/atendimento', '/contrato', '/termos', '/caixa', '/protocolo'];
 const TEMPORARIOS = ['/paciente/entrada', '/paciente/saida', '/configuracoes?busca'];
 (async () => {
   const { browser, page, ir } = await abrir(__dirname, { viewport: { width: 1600, height: 2400 } });
   const so = process.argv[3];
-  for (const [nome, rota] of Object.entries(ESTADOS)) {
+  for (const [nome, rota] of Object.entries(PROF ? ESTADOS_PROF : ESTADOS)) {
     if (so && !so.split(',').includes(nome)) continue;
     await ir(rota);
     await page.waitForTimeout(900);
@@ -35,7 +43,7 @@ const TEMPORARIOS = ['/paciente/entrada', '/paciente/saida', '/configuracoes?bus
         st.textContent = larg === 230 ? '' : `.main-sidebar{width:${larg}px !important;} .main-sidebar .nav-link{width:calc(${larg}px - 1rem) !important;}`;
       }, { temp: TEMPORARIOS, sem: SEM_MODULOS, reduzido: modulos === 'reduzido', larg });
       await page.mouse.move(1000, 2300); await page.waitForTimeout(450);
-      await page.screenshot({ path: path.join(OUT, `${nome}-${modulos}-${larg}.png`), clip: { x: 0, y: 0, width: larg, height: 2400 } });
+      await page.screenshot({ path: path.join(OUT, `${PROF ? 'prof-' : ''}${nome}-${modulos}-${larg}.png`), clip: { x: 0, y: 0, width: larg, height: 2400 } });
     }
     console.log('ok', nome);
   }

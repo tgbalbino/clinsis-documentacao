@@ -8,9 +8,9 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/tjQdwfR81KU?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/SoG7KS7dlvM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/tjQdwfR81KU)
+[Abrir no YouTube](https://youtu.be/SoG7KS7dlvM)
 
 ## Conteúdo completo do manual
 
@@ -19,14 +19,14 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 _O que o profissional de saúde vê e pode fazer no ClinSis_
 
-Versão 2.0 — 26/12/2026
+Versão 2.1 — 27/12/2026
 
-Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
+Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a tela Início, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 
 
 ---
 
-# 1. Menu e Home do profissional
+# 1. Menu e tela Início do profissional
 
 O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo ou a configuração correspondente.
 
@@ -38,14 +38,14 @@ O menu do profissional é menor que o do administrador. Algumas opções só apa
 | Atendimento | Módulo Receituário ativo |
 | Pacientes do dia | Módulo Receituário ativo e clínica no modelo consultório |
 | Protocolo | Módulo Protocolo ativo |
-| Perfil, Home e Sair | Sempre |
+| Perfil, Início e Sair | Sempre |
 
 > ⚠️ Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. O profissional não vê os menus de Cadastros, Configurações, Financeiro, Relatórios, Caixa e Doc. Faturamento.
 
 
 ## Acesso rápido: evolução por áudio
 
-No alto da Home, o cartão Acesso rápido — Evolução por áudio permite ditar uma evolução em vez de digitar. Toque no microfone e confirme a gravação antes de falar. A janela tem três etapas: 1. Gravar, 2. Conferir dados e 3. Salvar rascunho. A evolução é salva como rascunho: você a revisa e finaliza depois, no prontuário. O link Áudios salvos mostra as gravações já feitas.
+No alto da tela Início, o cartão Acesso rápido — Evolução por áudio permite ditar uma evolução em vez de digitar. Toque no microfone e confirme a gravação antes de falar. A janela tem três etapas: 1. Gravar, 2. Conferir dados e 3. Salvar rascunho. A evolução é salva como rascunho: você a revisa e finaliza depois, no prontuário. O link Áudios salvos mostra as gravações já feitas.
 
 
 | Dica | Como funciona |
@@ -58,7 +58,7 @@ No alto da Home, o cartão Acesso rápido — Evolução por áudio permite dita
 
 > ⚠️ Revise sempre o texto transcrito antes de finalizar: o rascunho é uma sugestão a partir da fala e pode conter erros de nomes ou de termos técnicos.
 
-Ao abrir a Home no dia do aniversário de algum paciente da sua agenda, aparece o aviso Pacientes aniversariantes ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. Na agenda resumida, um pequeno bolo marca o paciente aniversariante.
+Ao abrir a tela Início no dia do aniversário de algum paciente da sua agenda, aparece o aviso Pacientes aniversariantes ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. Na agenda resumida, um pequeno bolo marca o paciente aniversariante.
 
 ## Cartões de atalho
 
@@ -100,13 +100,13 @@ Criar prontuário a partir da agenda: dê dois cliques no paciente (ou clique em
 
 ## Pacientes do dia (Agenda detalhada)
 
-Acesse pelo link Agenda detalhada da Home, ou Ver lista simples de pacientes do dia na Agenda. Escolha a data e clique em Pesquisar. A lista mostra dia, hora, paciente, celular, situação da guia, operadora, programa, observação e o status das sessões S1 a S5. Se a clínica permitir, aparece o botão Marcar Presença em cada linha. Quando a clínica usa o envio automático de WhatsApp, o link Respostas WhatsApp, ao lado de Pesquisar, abre as respostas dos seus pacientes de ontem, hoje e amanhã: confirmados, não vão e sem resposta.
+Acesse pelo link Agenda detalhada da tela Início, ou Ver lista simples de pacientes do dia na Agenda. Escolha a data e clique em Pesquisar. A lista mostra dia, hora, paciente, celular, situação da guia, operadora, programa, observação e o status das sessões S1 a S5. Se a clínica permitir, aparece o botão Marcar Presença em cada linha. Quando a clínica usa o envio automático de WhatsApp, o link Respostas WhatsApp, ao lado de Pesquisar, abre as respostas dos seus pacientes de ontem, hoje e amanhã: confirmados, não vão e sem resposta.
 
 
 
 # 3. Pacientes
 
-Menu Pacientes, só com a configuração "Profissional pode ver pacientes" ativa. Sem ela, o sistema volta para a Home. O profissional pode ver a lista e abrir o cadastro de um paciente existente.
+Menu Pacientes, só com a configuração "Profissional pode ver pacientes" ativa. Sem ela, o sistema volta para a tela Início. O profissional pode ver a lista e abrir o cadastro de um paciente existente.
 
 
 | O profissional NÃO pode | Detalhe |
@@ -167,7 +167,7 @@ Alínea de Marcação. Nas clínicas em que está liberada, as opções aparecem
 
 ## Textos padrões
 
-Na Home, no cartão Prontuário, o link Textos padrões guarda textos que você usa sempre. Clique em Novo, escolha o Tipo de prontuário, digite o Título (máximo de 20 caracteres) e o Texto, e clique em Salvar. Para mudar, use Visualizar/Alterar; para apagar, a lixeira. O tipo não pode ser trocado depois de salvo.
+Na tela Início, no cartão Prontuário, o link Textos padrões guarda textos que você usa sempre. Clique em Novo, escolha o Tipo de prontuário, digite o Título (máximo de 20 caracteres) e o Texto, e clique em Salvar. Para mudar, use Visualizar/Alterar; para apagar, a lixeira. O tipo não pode ser trocado depois de salvo.
 
 
 

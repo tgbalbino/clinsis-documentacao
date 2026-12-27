@@ -2,11 +2,11 @@
 
 _O que é, de onde vem e para que serve o extrato de cada Conta Financeira_
 
-Versão 1.2 — 30/09/2026
+Versão 1.3 — 27/12/2026
 
 Movimentos Financeiros é o extrato interno do sistema: cada linha é uma entrada ou saída de dinheiro em uma Conta Financeira específica (um banco ou o caixa), com data, valor e origem. A tela serve para conferir esse extrato contra o extrato real do banco (conciliação), fazer transferências entre contas do sistema e, se necessário, excluir um lançamento incorreto.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/md1GdiLY9Qw](https://youtu.be/md1GdiLY9Qw)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/1PPoTubG8Pg](https://youtu.be/1PPoTubG8Pg)
 
 ---
 
@@ -16,7 +16,7 @@ Os filtros ficam no alto da tela (período, conta financeira, tipo, origem e con
 
 ## O que é e de onde vem cada linha
 
-Acesso em Financeiro → Movimentos → Movimentos Financeiros (rota financeiro/movimentos). Cada linha da lista representa um lançamento numa Conta Financeira, gerado automaticamente pelo sistema — nesta tela não existe um botão de "lançamento manual avulso"; as únicas formas de gerar uma linha nova aqui são as baixas do financeiro e a Transferência entre Contas (explicada mais abaixo).
+Acesso em Financeiro → Movimentos → Mov. Financeiros (rota financeiro/movimentos). Cada linha da lista representa um lançamento numa Conta Financeira, gerado automaticamente pelo sistema — nesta tela não existe um botão de "lançamento manual avulso"; as únicas formas de gerar uma linha nova aqui são as baixas do financeiro e a Transferência entre Contas (explicada mais abaixo).
 
 ![Lista de Movimentos Financeiros com os filtros e o card de Conciliação no topo.](00-lista-e-indicador-conciliacao.png)
 

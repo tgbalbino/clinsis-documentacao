@@ -2,11 +2,11 @@
 
 _Cadastrar e pagar as contas da clínica, com indicadores de vencimento_
 
-Versão 1.2 — 29/09/2026
+Versão 1.3 — 27/12/2026
 
 Contas a Pagar é onde ficam todas as despesas da clínica: as lançadas manualmente aqui e também as que chegam automaticamente de outras rotinas, como Contas Recorrentes e Pagamento de Profissionais. A partir dela dá pra acompanhar o que está em aberto, vencido, vencendo hoje ou a vencer, e lançar os pagamentos (baixas) de cada conta. Assim como as demais telas financeiras, exige Plano de Conta e Centro de Custo já cadastrados.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/LIRC0NJ6Z3c](https://youtu.be/LIRC0NJ6Z3c)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/dG6J8fB9tLU](https://youtu.be/dG6J8fB9tLU)
 
 ---
 

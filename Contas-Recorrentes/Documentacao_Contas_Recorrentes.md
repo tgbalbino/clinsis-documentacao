@@ -2,11 +2,11 @@
 
 _Contas que se repetem todo mês (ou a cada período) geradas automaticamente_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 Contas Recorrentes serve para cadastrar UMA VEZ uma despesa ou receita que se repete sempre (ex.: aluguel, mensalidade de software, salário de um profissional fixo) e deixar o próprio sistema gerar automaticamente o lançamento em Contas a Pagar (ou Contas a Receber) a cada novo período — sem precisar cadastrar tudo de novo todo mês. Esta rotina exige Plano de Conta, Centro de Custo e um Favorecido (Pessoa) já cadastrados antes de usar.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/74XN1Jb4f_c](https://youtu.be/74XN1Jb4f_c)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/D3QO9jeR-RM](https://youtu.be/D3QO9jeR-RM)
 
 ---
 

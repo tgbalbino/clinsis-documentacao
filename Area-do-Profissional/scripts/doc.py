@@ -11,13 +11,13 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.0'
-DATA = '26/12/2026'
+VERSAO = '2.1'
+DATA = '27/12/2026'
 TITULO = "Área do Profissional"
 SUBTITULO = "O que o profissional de saúde vê e pode fazer no ClinSis"
-VIDEO_NOME = "https://youtu.be/tjQdwfR81KU"
+VIDEO_NOME = "https://youtu.be/SoG7KS7dlvM"
 INTRO = ('Este manual mostra, passo a passo, o dia a dia do <b>profissional de saúde</b> no ClinSis: '
-         'a Home, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos '
+         'a tela Início, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos '
          'padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do '
          'administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.')
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
@@ -25,7 +25,7 @@ RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em 
           'Nenhum dado de produção foi acessado.')
 
 blocos = [
-    ('h1', '1. Menu e Home do profissional'),
+    ('h1', '1. Menu e tela Início do profissional'),
     ('p', 'O menu do profissional é menor que o do administrador. Algumas opções só aparecem se a clínica ativou o módulo ou a configuração correspondente.'),
     ('tabelagen', ['Opção do menu', 'Aparece quando'], [
         ['Agenda', 'Módulo Agenda ativo'],
@@ -34,13 +34,13 @@ blocos = [
         ['Atendimento', 'Módulo Receituário ativo'],
         ['Pacientes do dia', 'Módulo Receituário ativo e clínica no modelo consultório'],
         ['Protocolo', 'Módulo Protocolo ativo'],
-        ['Perfil, Home e Sair', 'Sempre'],
+        ['Perfil, Início e Sair', 'Sempre'],
     ], [6.5, 11]),
     ('aviso', 'Se falta uma opção no menu, o módulo ou a configuração não está ativo na sua clínica. Fale com o administrador. '
               'O profissional <b>não vê</b> os menus de Cadastros, Configurações, Financeiro, Relatórios, Caixa e Doc. Faturamento.'),
-    ('img', 'p01-home.png', 'Home do profissional: cartões de atalho (Agenda, Prontuário, Protocolo, Atendimentos), resumo do dia e pendências gerais.'),
+    ('img', 'p01-home.png', 'Tela Início do profissional: cartões de atalho (Agenda, Prontuário, Protocolo, Atendimentos), resumo do dia e pendências gerais.'),
     ('h2', 'Acesso rápido: evolução por áudio'),
-    ('p', 'No alto da Home, o cartão <b>Acesso rápido — Evolução por áudio</b> permite ditar uma evolução em vez de digitar. Toque no <b>microfone</b> e confirme a gravação antes de falar. '
+    ('p', 'No alto da tela Início, o cartão <b>Acesso rápido — Evolução por áudio</b> permite ditar uma evolução em vez de digitar. Toque no <b>microfone</b> e confirme a gravação antes de falar. '
           'A janela tem três etapas: <b>1. Gravar</b>, <b>2. Conferir dados</b> e <b>3. Salvar rascunho</b>. A evolução é salva como <b>rascunho</b>: você a revisa e finaliza depois, no prontuário. '
           'O link <b>Áudios salvos</b> mostra as gravações já feitas.'),
     ('img', 'p01c-audios-salvos.png', 'Evolução por áudio: etapas Gravar, Conferir dados e Salvar rascunho, com o exemplo de como ditar.'),
@@ -52,7 +52,7 @@ blocos = [
         ['Chave de IA', 'A transcrição usa a sua chave pessoal do provedor, cadastrada em Perfil (veja o capítulo 7), e só funciona quando a clínica libera o recurso.'],
     ], [4, 13.5]),
     ('aviso', 'Revise sempre o texto transcrito antes de finalizar: o rascunho é uma sugestão a partir da fala e pode conter erros de nomes ou de termos técnicos.'),
-    ('p', 'Ao abrir a Home no dia do aniversário de algum paciente da sua agenda, aparece o aviso <b>Pacientes aniversariantes</b> ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. '
+    ('p', 'Ao abrir a tela Início no dia do aniversário de algum paciente da sua agenda, aparece o aviso <b>Pacientes aniversariantes</b> ("Hoje é dia de celebrar!"), com o nome e a data de nascimento. '
           'Na agenda resumida, um pequeno bolo marca o paciente aniversariante.'),
 
     ('h2', 'Cartões de atalho'),
@@ -87,7 +87,7 @@ blocos = [
           'escolha o <b>Tipo</b> de prontuário, a <b>Especialidade</b> e confirme a inclusão.'),
     ('aviso', 'Se a clínica bloqueou a criação de prontuários, nada acontece ao clicar. Para prontuário de evolução diária, não é permitido usar data futura.'),
     ('h2', 'Pacientes do dia (Agenda detalhada)'),
-    ('p', 'Acesse pelo link <b>Agenda detalhada</b> da Home, ou <b>Ver lista simples de pacientes do dia</b> na Agenda. '
+    ('p', 'Acesse pelo link <b>Agenda detalhada</b> da tela Início, ou <b>Ver lista simples de pacientes do dia</b> na Agenda. '
           'Escolha a data e clique em <b>Pesquisar</b>. A lista mostra dia, hora, paciente, celular, situação da guia, operadora, '
           'programa, observação e o status das sessões S1 a S5. Se a clínica permitir, aparece o botão <b>Marcar Presença</b> em cada linha. '
           'Quando a clínica usa o envio automático de WhatsApp, o link <b>Respostas WhatsApp</b>, ao lado de Pesquisar, abre as respostas dos seus pacientes de ontem, hoje e amanhã: confirmados, não vão e sem resposta.'),
@@ -95,7 +95,7 @@ blocos = [
     ('img', 'p03c-respostas-whatsapp.png', 'Respostas WhatsApp: abas Ontem, Hoje e Amanhã com os contadores de confirmados, não vão e sem resposta.'),
 
     ('h1', '3. Pacientes'),
-    ('p', 'Menu <b>Pacientes</b>, só com a configuração "Profissional pode ver pacientes" ativa. Sem ela, o sistema volta para a Home. '
+    ('p', 'Menu <b>Pacientes</b>, só com a configuração "Profissional pode ver pacientes" ativa. Sem ela, o sistema volta para a tela Início. '
           'O profissional pode <b>ver a lista</b> e abrir o cadastro de um paciente existente.'),
     ('img', 'p04-pacientes.png', 'Lista de pacientes (dados ocultados neste manual).'),
     ('tabelagen', ['O profissional NÃO pode', 'Detalhe'], [
@@ -146,7 +146,7 @@ blocos = [
           '<b>Cancelar prontuário.</b> Com o parâmetro habilitado pela clínica, o profissional cancela, com motivo, prontuários que ele criou; o registro fica no histórico. Veja os manuais <b>Prontuário — Uso</b> e <b>Prontuário — Configuração</b>.'),
 
     ('h2', 'Textos padrões'),
-    ('p', 'Na Home, no cartão Prontuário, o link <b>Textos padrões</b> guarda textos que você usa sempre. Clique em <b>Novo</b>, escolha o '
+    ('p', 'Na tela Início, no cartão Prontuário, o link <b>Textos padrões</b> guarda textos que você usa sempre. Clique em <b>Novo</b>, escolha o '
           '<b>Tipo de prontuário</b>, digite o <b>Título</b> (máximo de 20 caracteres) e o <b>Texto</b>, e clique em Salvar. Para mudar, '
           'use Visualizar/Alterar; para apagar, a lixeira. O tipo não pode ser trocado depois de salvo.'),
     ('img', 'p07-textos-padrao.png', 'Lista de textos padrões por tipo de prontuário.'),

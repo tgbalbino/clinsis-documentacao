@@ -1,0 +1,55 @@
+1
+00:00:00,400 --> 00:00:05,273
+Esta tela define o modelo que vira o PDF de qualquer contrato da clínica,
+
+2
+00:00:05,273 --> 00:00:08,811
+tanto pra impressão quanto pra assinatura eletrônica.
+
+3
+00:00:08,811 --> 00:00:14,151
+Só existe um layout ativo por vez, mas dá pra manter várias versões cadastradas.
+
+4
+00:00:15,251 --> 00:00:18,392
+Editando um layout, o texto é escrito em Markdown,
+
+5
+00:00:18,392 --> 00:00:25,428
+com variáveis entre chaves duplas que o sistema troca pelos dados reais de cada contrato na hora de gerar o PDF.
+
+6
+00:00:26,528 --> 00:00:32,519
+A lista completa de variáveis aparece logo abaixo do campo de texto: dados da clínica,
+
+7
+00:00:32,519 --> 00:00:37,048
+do contrato, do paciente, do responsável, e duas tabelas prontas,
+
+8
+00:00:37,048 --> 00:00:38,999
+de serviços e de pagamentos.
+
+9
+00:00:40,099 --> 00:00:48,965
+Quem está criando um layout do zero pode clicar em Usar modelo padrão: preenche o campo com um contrato de prestação de serviços completo e pronto,
+
+10
+00:00:48,965 --> 00:00:50,895
+já usando as variáveis corretas.
+
+11
+00:00:51,995 --> 00:00:53,139
+Antes de ativar,
+
+12
+00:00:53,139 --> 00:00:58,428
+use Visualizar PDF de exemplo: gera um PDF de verdade com dados fictícios,
+
+13
+00:00:58,428 --> 00:01:01,788
+sem precisar salvar, pra conferir a formatação.
+
+14
+00:01:01,788 --> 00:01:07,077
+Um erro de acentuação no texto só aparece visualmente aqui, não no editor.

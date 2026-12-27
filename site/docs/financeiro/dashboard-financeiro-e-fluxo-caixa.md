@@ -8,9 +8,9 @@ O Dashboard é um painel que reúne, numa única tela, os principais números de
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/wU6dqQLD3hA?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/fw13IynN0J4?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/wU6dqQLD3hA)
+[Abrir no YouTube](https://youtu.be/fw13IynN0J4)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ O Dashboard é um painel que reúne, numa única tela, os principais números de
 
 _O que é cada informação exibida na tela e de onde ela vem no sistema_
 
-Versão 1.2 — 16/10/2026
+Versão 1.3 — 27/12/2026
 
 O Dashboard Financeiro resume, num período escolhido, o que entrou, o que saiu, o saldo de cada conta e os maiores pagamentos e recebimentos. O Fluxo de Caixa mostra a movimentação dia a dia (ou por semana/mês) e ainda projeta o saldo futuro a partir das contas a pagar e a receber em aberto. Este documento explica cada campo das duas telas.
 

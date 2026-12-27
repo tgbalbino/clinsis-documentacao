@@ -8,9 +8,9 @@ O Centro de Custo divide a clínica em setores ou áreas (por exemplo, recepçã
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/TGcyxaZc2QY?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/68zVUYeLPrw?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/TGcyxaZc2QY)
+[Abrir no YouTube](https://youtu.be/68zVUYeLPrw)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ O Centro de Custo divide a clínica em setores ou áreas (por exemplo, recepçã
 
 _Como organizar a clínica em setores para saber onde o dinheiro entra e sai_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 O Centro de Custo identifica QUAL SETOR da clínica está envolvido em uma entrada ou saída de dinheiro (ex.: "Consultório 1", "Recepção", "Administrativo/Financeiro"). Junto com o Plano de Contas, é um cadastro pré-requisito das demais telas financeiras (Contas a Pagar, Contas a Receber, Contas Recorrentes, Checkin com pagamento, fechamento de Contrato). Recomendamos configurar essa tela antes de usar as demais rotinas financeiras.
 

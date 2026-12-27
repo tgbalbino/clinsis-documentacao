@@ -6,15 +6,15 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
 from doc_common import render_pdf, render_md
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-SHOTS = BASE
+SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "1.0"
-DATA = "23/09/2026"
+VERSAO = "1.1"
+DATA = "27/12/2026"
 TITULO = "Prontuário — Auditoria e Relatórios"
 SUBTITULO = "Como conferir se cada atendimento gerou prontuário: Auditoria, Produção e Atendimentos Sequenciais"
-VIDEO_NOME = "https://youtu.be/xdxI2t3df8w"
+VIDEO_NOME = "https://youtu.be/gwvqZfQ7m00"
 INTRO = ('Este manual é para o <b>administrador</b>. Ele explica como conferir, mês a mês, se os atendimentos realizados '
          '(presenças) geraram <b>prontuários finalizados</b>, quais ficaram em digitação e quais estão <b>sem tag</b>. '
          'São três relatórios em <b>Relatórios</b>: <b>Auditoria de Prontuários</b>, <b>Produção de Prontuários</b> e '

@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "4.0"
-DATA = "26/12/2026"
+VERSAO = "4.1"
+DATA = "27/12/2026"
 TITULO = "Dashboard de Agenda"
 SUBTITULO = "O que significa cada informação e como conferir cada uma no sistema"
-VIDEO_NOME = "https://youtu.be/YqlpWYxrUGE"
+VIDEO_NOME = "https://youtu.be/4J8upJmgk7A"
 INTRO = ('O <b>Dashboard de Agenda</b> reúne, num só lugar, números sobre os atendimentos de um '
          'período: sessões, pacientes, presença/falta, ocupação da agenda e faturamento por convênio. '
          'Este manual explica <b>o que cada card, gráfico e tabela representa</b>, <b>como o número é '
