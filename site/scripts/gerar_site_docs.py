@@ -96,7 +96,7 @@ YOUTUBE_LINKS = {
     "Previsao-de-Faturamento": "https://youtu.be/GPBRFeeXyFE",
     "Totem-de-Checkin": "https://youtu.be/V9basjnven4",
     "Painel-de-Chegada": "https://youtu.be/Z1p-_nAiEXQ",
-    "Responsaveis-do-Paciente": "https://youtu.be/6df6y0tUt8o",
+    "Responsaveis-do-Paciente": "https://youtu.be/nuGjP7RZ7vY",
     "Revisao-Cadastral": "https://youtu.be/IHqfoMbsmvI",
     "Estorno-de-Baixas": "https://youtu.be/pqLYQPC8Sh4",
     "Liquidacao-Financeira-Cheque-e-Cartao": "https://youtu.be/ZN1wqMx4aXM",

@@ -8,9 +8,9 @@ Cada paciente pode ter quantos responsáveis forem necessários, com parentesco 
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/6df6y0tUt8o?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/nuGjP7RZ7vY?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/6df6y0tUt8o)
+[Abrir no YouTube](https://youtu.be/nuGjP7RZ7vY)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Cada paciente pode ter quantos responsáveis forem necessários, com parentesco 
 
 _Quantos responsáveis forem necessários por paciente, com parentesco, contato e situação_
 
-Versão 1.1 — 27/12/2026
+Versão 1.2 — 27/12/2026
 
 Crianças, adolescentes e pacientes que dependem de alguém para vir à clínica costumam ter mais de um responsável: pai, mãe, avó, babá. No ClinSis, cada paciente pode ter quantos responsáveis forem necessários. Cada responsável é uma Pessoa (do tipo Responsável) ligada ao paciente pelo grau de parentesco e pela situação ativo ou inativo. A clínica pode exigir pelo menos um responsável ativo para pacientes menores de 18 anos, e os responsáveis são os que usam o Totem de check-in com os próprios dados.
 
