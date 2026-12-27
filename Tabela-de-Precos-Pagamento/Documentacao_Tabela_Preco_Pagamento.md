@@ -2,11 +2,11 @@
 
 _Cadastro, valores por Especialidade/Profissional e reajuste de preço em massa_
 
-Versão 1.1 — 26/12/2026
+Versão 1.2 — 27/12/2026
 
 A Tabela de Valores para Pagamento (Configurações → Tab. Pagamento) define quanto a clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de Pagamento de Profissionais usa para calcular o valor a pagar todo mês. Este manual cobre o cadastro completo e a ferramenta de reajuste de preço em massa, que aplica um percentual a vários valores de uma vez, sem precisar editar linha por linha.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/tupHNaRxSrY](https://youtu.be/tupHNaRxSrY)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/EY520AJWIpQ](https://youtu.be/EY520AJWIpQ)
 
 ---
 
@@ -61,9 +61,9 @@ _Prévia de um reajuste de 10%: mostra valor atual e valor novo (em verde) de ca
 
 _Confirmação final antes de gravar as alterações._
 
-!["9 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade.](06-reajuste-confirmado.png)
+!["5 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade.](06-reajuste-confirmado.png)
 
-_"9 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade._
+_"5 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade._
 
 ![O mesmo recurso, dentro do modal de um profissional específico: reajusta só os valores daquele profissional, sem afetar a tabela padrão.](09-reajuste-profissional-formulario.png)
 

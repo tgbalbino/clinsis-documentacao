@@ -11,7 +11,7 @@ ClinSis | Tabela de Valores para Pagamento (com legendas)
 DESCRIÇÃO:
 Cadastro, valores por Especialidade/Profissional e reajuste de preço em massa.
 
-A Tabela de Valores para Pagamento (Configurações → Tab. Pagamento) define quanto a clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de Pagamento de Profissionais usa para calcular o valor a pagar todo mês. Este manual cobre o cadastro completo e a ferramenta de reajuste de preço em massa, que aplica um percentual a vários valores de uma vez, sem precisar editar linha por linha. Assista ao vídeo narrado desta rotina: [https://youtu.be/tupHNaRxSrY](https://youtu.be/tupHNaRxSrY)
+A Tabela de Valores para Pagamento (Configurações → Tab. Pagamento) define quanto a clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de Pagamento de Profissionais usa para calcular o valor a pagar todo mês. Este manual cobre o cadastro completo e a ferramenta de reajuste de preço em massa, que aplica um percentual a vários valores de uma vez, sem precisar editar linha por linha. Assista ao vídeo narrado desta rotina: [https://youtu.be/EY520AJWIpQ](https://youtu.be/EY520AJWIpQ)
 
 Neste vídeo:
 • O conceito de "Tabela de Valores"
@@ -34,7 +34,7 @@ ClinSis | Tabela de Valores para Pagamento (sem legendas)
 DESCRIÇÃO:
 Cadastro, valores por Especialidade/Profissional e reajuste de preço em massa.
 
-A Tabela de Valores para Pagamento (Configurações → Tab. Pagamento) define quanto a clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de Pagamento de Profissionais usa para calcular o valor a pagar todo mês. Este manual cobre o cadastro completo e a ferramenta de reajuste de preço em massa, que aplica um percentual a vários valores de uma vez, sem precisar editar linha por linha. Assista ao vídeo narrado desta rotina: [https://youtu.be/tupHNaRxSrY](https://youtu.be/tupHNaRxSrY)
+A Tabela de Valores para Pagamento (Configurações → Tab. Pagamento) define quanto a clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de Pagamento de Profissionais usa para calcular o valor a pagar todo mês. Este manual cobre o cadastro completo e a ferramenta de reajuste de preço em massa, que aplica um percentual a vários valores de uma vez, sem precisar editar linha por linha. Assista ao vídeo narrado desta rotina: [https://youtu.be/EY520AJWIpQ](https://youtu.be/EY520AJWIpQ)
 
 Neste vídeo:
 • O conceito de "Tabela de Valores"
