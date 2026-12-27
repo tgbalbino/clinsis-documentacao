@@ -8,9 +8,9 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/zyNE34OhftI?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/ROWzOJCBtS8?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/zyNE34OhftI)
+[Abrir no YouTube](https://youtu.be/ROWzOJCBtS8)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 2.1 — 27/12/2026
+Versão 2.2 — 27/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 

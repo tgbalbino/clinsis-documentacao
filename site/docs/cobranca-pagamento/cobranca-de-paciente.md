@@ -8,9 +8,9 @@ Calcula e gera, de uma só vez, a cobrança dos pacientes particulares do mês, 
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/xd2UaJ63Kh8?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/-uPZTlWCyIE?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/xd2UaJ63Kh8)
+[Abrir no YouTube](https://youtu.be/-uPZTlWCyIE)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Calcula e gera, de uma só vez, a cobrança dos pacientes particulares do mês, 
 
 _Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano_
 
-Versão 2.0 — 26/12/2026
+Versão 2.1 — 27/12/2026
 
 Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve pagar e gera a Conta a Receber correspondente, sem lançar uma conta manual por paciente. A especialidade pode cobrar por sessão (valor da Tabela de Valores para Cobrança) ou por paciente (valor do plano escolhido para ele).
 

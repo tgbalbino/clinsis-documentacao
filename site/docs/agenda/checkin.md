@@ -8,9 +8,9 @@ O Check-in registra a chegada do paciente à clínica. Quando o atendimento é c
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/89SINQtozdg?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/JKpDjyG66AQ?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/89SINQtozdg)
+[Abrir no YouTube](https://youtu.be/JKpDjyG66AQ)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ O Check-in registra a chegada do paciente à clínica. Quando o atendimento é c
 
 _Registrar a chegada do paciente e, se houver cobrança, já receber na hora_
 
-Versão 2.1 — 26/12/2026
+Versão 2.2 — 27/12/2026
 
 O Checkin registra a chegada do paciente na clínica no dia da consulta ou sessão. Quando o paciente tem um horário agendado para hoje que é cobrado na hora (por exemplo, atendimento particular), o Checkin também mostra a cobrança e permite lançar o pagamento: nesse caso, o sistema gera automaticamente uma Conta a Receber já paga. Para o pagamento funcionar, a clínica precisa ter configurado, em Parâmetros, o Plano de Conta, o Centro de Custo e a Conta Financeira do Checkin, e o usuário precisa ter o caixa aberto.
 

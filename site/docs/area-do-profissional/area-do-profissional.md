@@ -8,9 +8,9 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/SoG7KS7dlvM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/LLv1_GoHpWk?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/SoG7KS7dlvM)
+[Abrir no YouTube](https://youtu.be/LLv1_GoHpWk)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Visão do profissional de saúde no ClinSis: home com resumo do dia e pendência
 
 _O que o profissional de saúde vê e pode fazer no ClinSis_
 
-Versão 2.1 — 27/12/2026
+Versão 2.2 — 27/12/2026
 
 Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a tela Início, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 

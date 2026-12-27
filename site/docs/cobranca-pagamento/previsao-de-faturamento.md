@@ -8,9 +8,9 @@ Estima quanto a clínica deve faturar no mês com base na agenda, nos valores ca
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/GPBRFeeXyFE?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/b7987xZIiW4?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/GPBRFeeXyFE)
+[Abrir no YouTube](https://youtu.be/b7987xZIiW4)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Estima quanto a clínica deve faturar no mês com base na agenda, nos valores ca
 
 _Quanto a clínica deve faturar no mês: para que serve, como configurar, de onde vêm os valores e como conferir_
 
-Versão 1.0 — 26/12/2026
+Versão 1.1 — 27/12/2026
 
 A Previsão de Faturamento da Agenda estima, semana a semana, quanto a clínica vai faturar com a agenda de um mês: soma o que já foi realizado e projeta o que ainda está agendado. Cada estimativa é guardada como uma "foto" da semana, então dá para acompanhar a evolução, ver o que mudou, conferir com o financeiro e, no fim do mês, medir o quanto a previsão acertou.
 
