@@ -84,7 +84,7 @@ YOUTUBE_LINKS = {
     "Checkin": "https://youtu.be/JKpDjyG66AQ",
     "Prontuario-Uso": "https://youtu.be/ROWzOJCBtS8",
     "Contrato": "https://youtu.be/W0tM-M-Ga7I",
-    "Contrato-D4Sign": "https://youtu.be/sHyju8s_TtU",
+    "Contrato-D4Sign": "https://youtu.be/Yhm5e62-AAE",
     "Cobranca-de-Paciente": "https://youtu.be/-uPZTlWCyIE",
     "Pagamento-de-Profissionais": "https://youtu.be/H0T2N9hpmhQ",
     "Dashboard-de-Agenda": "https://youtu.be/HBkuZgUVC98",
@@ -97,7 +97,7 @@ YOUTUBE_LINKS = {
     "Totem-de-Checkin": "https://youtu.be/V9basjnven4",
     "Painel-de-Chegada": "https://youtu.be/Z1p-_nAiEXQ",
     "Responsaveis-do-Paciente": "https://youtu.be/nuGjP7RZ7vY",
-    "Revisao-Cadastral": "https://youtu.be/IHqfoMbsmvI",
+    "Revisao-Cadastral": "https://youtu.be/tvz80x3cVoc",
     "Estorno-de-Baixas": "https://youtu.be/uBzYuxTsBOM",
     "Liquidacao-Financeira-Cheque-e-Cartao": "https://youtu.be/dy2barqlSVg",
 }
