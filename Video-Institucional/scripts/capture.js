@@ -52,7 +52,7 @@ const mascarar = (page, nomesReais = [], primeiraColuna = false) => page.evaluat
   await ir('/agenda'); await page.waitForTimeout(1500);
   await page.locator('button:has-text("Acessar"), a:has-text("Acessar")').first().click();
   await page.waitForLoadState('networkidle'); await page.waitForTimeout(3500);
-  await mascarar(page, ['Ana Luísa da Silva', 'Daniel Silva da Conceicao Pessanha', 'Bob Singer', 'Uelitu', 'Jack Bauer']);
+  await mascarar(page, ['Ana Luísa da Silva', 'Paciente Demonstração 18', 'Bob Singer', 'Uelitu', 'Jack Bauer']);
   await shot('11-agenda-do-dia', false);
   console.log('ok 11 ->', page.url());
 
@@ -69,13 +69,13 @@ const mascarar = (page, nomesReais = [], primeiraColuna = false) => page.evaluat
   await page.locator('button:has-text("Buscar")').first().click();
   await page.waitForTimeout(3500);
   await page.waitForTimeout(500);
-  await mascarar(page, ['Daniel Silva da Conceicao Pessanha', 'Ana Luísa da Silva']);
+  await mascarar(page, ['Paciente Demonstração 18', 'Ana Luísa da Silva']);
   await shot('13-financeiro-dashboard', false);
   console.log('ok 13');
 
   // 14: dashboard da agenda
   await ir('/agenda/dashboard'); await page.waitForTimeout(3500);
-  await mascarar(page, ['Daniel Silva da Conceicao Pessanha', 'Ana Luísa da Silva']);
+  await mascarar(page, ['Paciente Demonstração 18', 'Ana Luísa da Silva']);
   await shot('14-dashboard', false);
   console.log('ok 14');
   await browser.close();

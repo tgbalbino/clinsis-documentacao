@@ -5,7 +5,7 @@ const { abrir } = require('../../_scripts-comuns/cap_common.js');
   await page.click('button:has-text("Realizar Check-In")'); await page.waitForTimeout(1000);
   await page.click('button:has-text("Pesquisa Manual")'); await page.waitForTimeout(1200);
   const m = page.locator('.modal.show').last();
-  await m.locator('input[placeholder="pesquisar paciente"]').fill('Daniel'); await m.locator('input[placeholder="pesquisar paciente"]').press('Enter'); await page.waitForTimeout(1500);
+  await m.locator('input[placeholder="pesquisar paciente"]').fill('Demonstração 18'); await m.locator('input[placeholder="pesquisar paciente"]').press('Enter'); await page.waitForTimeout(1500);
   await m.locator('tbody tr').first().locator('button').last().click(); await page.waitForTimeout(3000);
   await shot('_ck1', false);
   console.log((await page.locator('.modal.show').last().innerText().catch(()=>'')).replace(/\s+/g,' ').slice(0,700));

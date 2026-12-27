@@ -1,4 +1,4 @@
-// Checkin de Paciente (v2.0, 30/09/2026): usa o agendamento de teste de hoje (Daniel, TO, 20:30, particular/PROPRIO).
+// Checkin de Paciente (v2.0, 30/09/2026): usa o agendamento de teste de hoje (Paciente Demonstração 18, TO, 20:30, particular/PROPRIO).
 // ATENÇÃO: confirma um check-in de verdade (gera Conta a Receber baixada). Rode uma vez.
 const { abrir } = require('../../_scripts-comuns/cap_common.js');
 (async () => {
@@ -12,7 +12,7 @@ const { abrir } = require('../../_scripts-comuns/cap_common.js');
   await shot('01-modal-codigo-barras', false);
   await page.click('button:has-text("Pesquisa Manual")'); await page.waitForTimeout(1200);
   const inp = modal().locator('input[placeholder="pesquisar paciente"]');
-  await inp.fill('Daniel'); await inp.press('Enter'); await page.waitForTimeout(1800);
+  await inp.fill('Demonstração 18'); await inp.press('Enter'); await page.waitForTimeout(1800);
   await shot('02-pesquisa-resultado', false);
   await modal().locator('tbody tr').first().locator('button').last().click(); await page.waitForTimeout(3000);
   console.log('toast1:', await toasts());
