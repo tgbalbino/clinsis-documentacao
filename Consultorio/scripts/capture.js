@@ -51,17 +51,7 @@ const PACIENTE = 'Elisa';
     }
   });
 
-  // ---------- VÍDEO 1: preparar a agenda do mês ----------
-  await passo('01-lista-agendas', async () => { await ir('/agenda'); await shot('01-lista-agendas'); });
-  await passo('02-horarios-profissional', async () => {
-    await abrirAgendaDoMes();
-    const idAgenda = new URL(page.url()).searchParams.get('idAgenda');
-    await ir(`/agenda/profissional?idAgenda=${idAgenda}`);
-    const sel = page.locator('select#apnProfissional');
-    await page.waitForFunction(() => document.querySelector('select#apnProfissional')?.options.length > 1);
-    await sel.selectOption({ label: 'Dra. Ana Modelo' }); await pausa(2500); await fecharAvisos();
-    await shot('02-horarios-profissional');
-  });
+  // As telas do vídeo 1 (preparar a agenda) vêm de capture_nova_agenda.js
 
   // ---------- VÍDEO 2: agendar a consulta e marcar a presença ----------
   await passo('03-agenda-grade', async () => { await abrirAgendaDoMes(); await shot('03-agenda-grade'); });

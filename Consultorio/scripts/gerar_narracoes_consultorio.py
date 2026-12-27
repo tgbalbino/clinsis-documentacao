@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Gera, para as 3 rotinas do manual de consultório (CLI-000101), a pasta com scripts/screenshots e o narracoes.json.
-Rode: python gerar_narracoes_consultorio.py   (as telas vêm de Consultorio/scripts/screenshots, geradas por capture.js e capture_medico.js)."""
+Rode: python gerar_narracoes_consultorio.py   (as telas vêm de Consultorio/scripts/screenshots, geradas por capture_nova_agenda.js, capture.js e capture_medico.js)."""
 import json
 import os
 import shutil
@@ -13,14 +13,31 @@ ROTINAS = {
     "1-Preparar-a-Agenda": [
         ("01-lista-agendas.png",
          "Este treinamento mostra como preparar a agenda do mês no ClinSis, para consultórios. Em Agenda, no menu, ficam "
-         "os meses já criados, e o mês atual aparece com o selo Atual. Quando falta o mês atual ou o próximo, o sistema "
-         "avisa no alto da tela: clique em Criar agenda e ele copia os dias e horários do mês anterior. Se preferir, crie em Novo, "
-         "escolhendo o mês e o ano. Para trabalhar em um mês, clique em Acessar."),
-        ("02-horarios-profissional.png",
-         "Depois, defina os horários de cada profissional. Em Mais ações, ao lado do mês, abra Horários. Escolha o "
-         "profissional: o painel mostra quantos horários ele já tem. Marque a data e os horários da manhã, da tarde ou da "
-         "noite, e clique em Incluir. Os horários já cadastrados aparecem do lado direito. Se o consultório tem mais de "
-         "um profissional, repita para cada um. Pronto: a agenda do mês está preparada para receber consultas."),
+         "os meses já criados, e o mês atual aparece com o selo Atual. Há dois jeitos de abrir um mês. O mais rápido é o "
+         "aviso no alto da tela, que aparece quando falta o mês atual ou o próximo: clique em Criar agenda, e o sistema já "
+         "grava os horários de todos os profissionais, repetindo os dias da semana do mês anterior. Se você quer conferir "
+         "antes de gravar, clique em Novo."),
+        ("02-nova-agenda.png",
+         "Em Novo, escolha o mês e o ano. A opção Sugerir os horários de uma agenda anterior já vem marcada, com a agenda "
+         "que servirá de base. Os pacientes não são copiados. Clique em Salvar. Se o mês não for o atual, o sistema pede "
+         "a sua confirmação."),
+        ("03-sugestao.png",
+         "O sistema cria a agenda e abre a tela de horários já preenchida. Cada dia da semana recebe os horários que tinha "
+         "na agenda anterior. Os feriados e as ausências do profissional ficam de fora. À esquerda, o calendário mostra os "
+         "dias marcados. À direita, os horários aparecem com a borda tracejada. Atenção: isto é só uma sugestão. Nada foi "
+         "salvo ainda."),
+        ("04-ajustar.png",
+         "Ajuste o que precisar. Clique em um horário tracejado para tirá-lo: ele fica riscado e não será gravado. Se você "
+         "se enganou, clique de novo e ele volta. No calendário, clique em um dia para marcar ou desmarcar. Mais abaixo, "
+         "você escolhe os horários de cada dia. Quando terminar, clique em Revisar antes de gravar."),
+        ("05-previa.png",
+         "Confira o resumo, com a quantidade de dias e de horários novos. Para mudar alguma coisa, clique em Voltar e "
+         "editar. Se estiver tudo certo, clique em Confirmar e gravar."),
+        ("06-gravado.png",
+         "Pronto: os horários foram gravados, e o número embaixo de cada dia mostra quantos horários ele tem. Se o "
+         "consultório tem mais de um profissional, escolha o próximo no alto da tela e repita. Para voltar a esta tela "
+         "depois, vá em Agenda e, em Mais ações, ao lado do mês, abra Horários. Para marcar as consultas, clique em "
+         "Agendamento."),
     ],
     "2-Agendar-e-Marcar-Presenca": [
         ("03-agenda-grade.png",
@@ -62,7 +79,10 @@ ROTINAS = {
     ],
 }
 
+import sys
 for pasta, itens in ROTINAS.items():
+    if len(sys.argv) > 1 and pasta not in sys.argv[1:]:
+        continue  # sem argumento, regrava as três (os prints da 3 na pasta dela são mais novos que os daqui)
     destino = os.path.join(RAIZ, pasta, "scripts")
     shots = os.path.join(destino, "screenshots")
     os.makedirs(shots, exist_ok=True)
