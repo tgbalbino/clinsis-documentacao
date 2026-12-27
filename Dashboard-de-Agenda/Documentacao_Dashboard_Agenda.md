@@ -2,7 +2,7 @@
 
 _O que significa cada informação e como conferir cada uma no sistema_
 
-Versão 4.1 — 27/12/2026
+Versão 4.2 — 27/12/2026
 
 O Dashboard de Agenda reúne, num só lugar, números sobre os atendimentos de um período: sessões, pacientes, presença/falta, ocupação da agenda e faturamento por convênio. Este manual explica o que cada card, gráfico e tabela representa, como o número é calculado e, principalmente, como conferir cada valor dentro do sistema — com um exemplo real passo a passo (Setembro/2026).
 

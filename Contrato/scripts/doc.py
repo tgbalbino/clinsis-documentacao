@@ -11,7 +11,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.3'
+VERSAO = '1.4'
 DATA = '27/12/2026'
 TITULO = 'Contrato (sem assinatura digital)'
 SUBTITULO = 'Ciclo de vida completo: criação, fechamento, geração de Conta a Receber, renovação e aviso de vencimento'

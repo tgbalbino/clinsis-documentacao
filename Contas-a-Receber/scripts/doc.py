@@ -11,7 +11,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.3'
+VERSAO = '1.4'
 DATA = '27/12/2026'
 TITULO = 'Contas a Receber'
 SUBTITULO = 'Cadastrar e receber os valores que os pacientes/convênios devem à clínica'

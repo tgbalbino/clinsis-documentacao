@@ -10,8 +10,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "2.0"
-DATA = "26/12/2026"
+VERSAO = "2.1"
+DATA = "27/12/2026"
 TITULO = "Cobrança de Paciente"
 SUBTITULO = "Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano"
 VIDEO_NOME = "https://youtu.be/xd2UaJ63Kh8"

@@ -2,7 +2,7 @@
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 2.1 — 27/12/2026
+Versão 2.2 — 27/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 

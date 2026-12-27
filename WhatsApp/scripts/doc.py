@@ -10,8 +10,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.0'
-DATA = '26/12/2026'
+VERSAO = '2.1'
+DATA = '27/12/2026'
 TITULO = 'WhatsApp - lembretes e confirmações'
 SUBTITULO = 'Envio manual, lembrete automático, mensagem para ausentes e marketing pela API oficial da Meta: configuração, templates, consentimento e acompanhamento'
 VIDEO_NOME = "https://youtu.be/bOUC9NmIjUU"

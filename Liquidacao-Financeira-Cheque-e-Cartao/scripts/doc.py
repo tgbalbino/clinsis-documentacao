@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.0'
-DATA = '26/12/2026'
+VERSAO = '1.1'
+DATA = '27/12/2026'
 NOME = 'Controle_de_Cheques_e_Liquidacao'
 TITULO = "Controle de Cheques e Liquidação Financeira"
 SUBTITULO = "Cheque e cartão: o dinheiro só entra na conta quando é compensado ou repassado"

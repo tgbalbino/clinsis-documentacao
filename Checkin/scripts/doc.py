@@ -10,8 +10,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.1'
-DATA = '26/12/2026'
+VERSAO = '2.2'
+DATA = '27/12/2026'
 TITULO = 'Checkin de Paciente'
 SUBTITULO = 'Registrar a chegada do paciente e, se houver cobrança, já receber na hora'
 VIDEO_NOME = "https://youtu.be/89SINQtozdg"
