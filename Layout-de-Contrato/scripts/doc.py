@@ -10,7 +10,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "1.1"
+VERSAO = "1.2"
 DATA = "27/12/2026"
 TITULO = "Layout de Contrato"
 SUBTITULO = "O modelo (template) usado para gerar o PDF de todos os contratos da clínica"
