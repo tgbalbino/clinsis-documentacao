@@ -11,12 +11,12 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.0'
-DATA = '26/12/2026'
+VERSAO = '1.1'
+DATA = '27/12/2026'
 NOME = 'Controle_de_Cheques_e_Liquidacao'
 TITULO = "Controle de Cheques e Liquidação Financeira"
 SUBTITULO = "Cheque e cartão: o dinheiro só entra na conta quando é compensado ou repassado"
-VIDEO_NOME = "https://youtu.be/ZN1wqMx4aXM"
+VIDEO_NOME = "https://youtu.be/dy2barqlSVg"
 INTRO = ('Quando o paciente paga com <b>cheque</b> ou com <b>cartão de crédito</b>, o título é quitado na hora, '
          'mas o dinheiro só chega à conta da clínica dias depois. Este manual mostra como o ClinSis controla esse '
          'intervalo: cada <b>cheque</b> é cadastrado com seus dados (banco, agência, conta, série, número e emitente), '

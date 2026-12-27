@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.1'
+VERSAO = '2.2'
 DATA = '27/12/2026'
 TITULO = "Área do Profissional"
 SUBTITULO = "O que o profissional de saúde vê e pode fazer no ClinSis"
-VIDEO_NOME = "https://youtu.be/SoG7KS7dlvM"
+VIDEO_NOME = "https://youtu.be/LLv1_GoHpWk"
 INTRO = ('Este manual mostra, passo a passo, o dia a dia do <b>profissional de saúde</b> no ClinSis: '
          'a tela Início, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos '
          'padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do '

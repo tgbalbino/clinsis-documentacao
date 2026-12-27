@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.0'
-DATA = '26/12/2026'
+VERSAO = '2.1'
+DATA = '27/12/2026'
 TITULO = "Manual Base do ClinSis"
 SUBTITULO = "O que é o sistema, o fluxo geral, os cadastros, a criação da agenda e as impressões"
-VIDEO_NOME = "https://youtu.be/YWRl6bxJVW4"
+VIDEO_NOME = "https://youtu.be/cDTCb8adTNM"
 INTRO = ('Este é o <b>manual de entrada</b> do ClinSis. Ele explica, em linguagem simples, o que o sistema '
          'faz, como as partes se encaixam (Cadastros → Agenda → Atendimento/Prontuário → Financeiro), quais '
          'cadastros precisam existir antes de agendar, como criar a agenda do mês, como configurar os '

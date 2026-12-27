@@ -2,11 +2,11 @@
 
 _O que o profissional de saúde vê e pode fazer no ClinSis_
 
-Versão 2.1 — 27/12/2026
+Versão 2.2 — 27/12/2026
 
 Este manual mostra, passo a passo, o dia a dia do profissional de saúde no ClinSis: a tela Início, a agenda e os pacientes do dia, os pacientes, os prontuários e relatórios, os textos padrões, o atendimento, o protocolo e o perfil. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/SoG7KS7dlvM](https://youtu.be/SoG7KS7dlvM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/LLv1_GoHpWk](https://youtu.be/LLv1_GoHpWk)
 
 ---
 
