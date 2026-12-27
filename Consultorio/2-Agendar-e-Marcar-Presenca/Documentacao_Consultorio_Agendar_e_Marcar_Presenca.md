@@ -2,9 +2,9 @@
 
 _Consultório: como agendar o paciente e marcar a presença_
 
-Versão 1.0 — 23/12/2026
+Versão 1.1 — 26/12/2026
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/8rVgMXTJW8U](https://youtu.be/8rVgMXTJW8U)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/bwHALupZftE](https://youtu.be/bwHALupZftE)
 
 ---
 
@@ -20,7 +20,7 @@ Passo 2. Clique no sinal de mais do horário que você quer. A janela mostra o p
 
 _Passo 2_
 
-Passo 3. Informe se o atendimento é particular, a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar.
+Passo 3. O campo Particular já vem preenchido com Sim quando a clínica não tem operadora cadastrada, e não precisa ser alterado. Se a clínica atende convênio, informe se o atendimento é particular. Depois, escolha a forma de atendimento, a especialidade e o tipo de marcação, e clique em Salvar.
 
 ![Passo 3](05-dados-agendamento.png)
 

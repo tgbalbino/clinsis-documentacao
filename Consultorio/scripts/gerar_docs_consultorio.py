@@ -6,8 +6,8 @@ COMUNS = os.path.join(os.path.dirname(os.path.dirname(AQUI)), '_scripts-comuns')
 sys.path.insert(0, COMUNS)
 from doc_common import render_pdf, render_md
 
-LINKS = {'1-Preparar-a-Agenda': 'https://youtu.be/7m-1uadm_VM', '2-Agendar-e-Marcar-Presenca': 'https://youtu.be/8rVgMXTJW8U', '3-Receber-o-Pagamento': 'https://youtu.be/Mm7l_k6n0GE'}
-VERSOES = {'1-Preparar-a-Agenda': ('1.1', '26/12/2026')}  # as outras continuam na 1.0
+LINKS = {'1-Preparar-a-Agenda': 'https://youtu.be/7m-1uadm_VM', '2-Agendar-e-Marcar-Presenca': 'https://youtu.be/bwHALupZftE', '3-Receber-o-Pagamento': 'https://youtu.be/Mm7l_k6n0GE'}
+VERSOES = {'1-Preparar-a-Agenda': ('1.1', '26/12/2026'), '2-Agendar-e-Marcar-Presenca': ('1.1', '26/12/2026')}  # a 3 continua na 1.0
 ROTINAS = [
     ('1-Preparar-a-Agenda', 'Preparar_a_Agenda', 'Preparar a Agenda',
      'Consultório: como abrir a agenda do mês e definir os horários dos profissionais'),

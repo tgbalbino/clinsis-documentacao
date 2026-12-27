@@ -48,8 +48,9 @@ ROTINAS = {
          "Clique no sinal de mais do horário que você quer. A janela mostra o profissional, o dia e a hora. Digite o nome "
          "do paciente e clique na lupa. Depois, clique no nome do paciente, na lista, para selecioná-lo."),
         ("05-dados-agendamento.png",
-         "Informe se o atendimento é particular, a forma de atendimento, a especialidade e o tipo de marcação, e clique em "
-         "Salvar."),
+         "O campo Particular já vem preenchido com Sim quando a clínica não tem operadora cadastrada, e não precisa ser "
+         "alterado. Se a clínica atende convênio, informe se o atendimento é particular. Depois, escolha a forma de "
+         "atendimento, a especialidade e o tipo de marcação, e clique em Salvar."),
         ("06-agendado.png",
          "O paciente aparece na linha do horário, com o profissional, a especialidade e o celular. Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente, nas Opções da linha. O sistema avisa que o horário já está ocupado e pede a sua confirmação."),
         ("07-presenca.png",

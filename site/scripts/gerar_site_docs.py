@@ -63,7 +63,7 @@ ROTINAS = [
 # Chave = pasta de origem; valor = url do vídeo com legenda (str) ou (url_com_legenda, url_sem_legenda)
 YOUTUBE_LINKS = {
     "Consultorio/1-Preparar-a-Agenda": "https://youtu.be/7m-1uadm_VM",
-    "Consultorio/2-Agendar-e-Marcar-Presenca": "https://youtu.be/8rVgMXTJW8U",
+    "Consultorio/2-Agendar-e-Marcar-Presenca": "https://youtu.be/bwHALupZftE",
     "Consultorio/3-Receber-o-Pagamento": "https://youtu.be/Mm7l_k6n0GE",
     "Manual-Base-ClinSis": "https://youtu.be/YWRl6bxJVW4",
     "Recebimento-na-Agenda": "https://youtu.be/qHvfqYF1ZMA",

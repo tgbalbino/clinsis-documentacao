@@ -31,45 +31,57 @@ Digite o nome do paciente e clique na lupa.
 Depois, clique no nome do paciente, na lista, para selecioná-lo.
 
 9
-00:00:32,186 --> 00:00:36,267
-Informe se o atendimento é particular, a forma de atendimento,
+00:00:32,186 --> 00:00:38,300
+O campo Particular já vem preenchido com Sim quando a clínica não tem operadora cadastrada,
 
 10
-00:00:36,267 --> 00:00:40,019
-a especialidade e o tipo de marcação, e clique em Salvar.
+00:00:38,300 --> 00:00:40,114
+e não precisa ser alterado.
 
 11
-00:00:41,119 --> 00:00:45,135
-O paciente aparece na linha do horário, com o profissional,
+00:00:40,114 --> 00:00:44,683
+Se a clínica atende convênio, informe se o atendimento é particular.
 
 12
-00:00:45,135 --> 00:00:47,041
-a especialidade e o celular.
+00:00:44,683 --> 00:00:49,856
+Depois, escolha a forma de atendimento, a especialidade e o tipo de marcação,
 
 13
-00:00:47,041 --> 00:00:52,487
-Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente,
+00:00:49,856 --> 00:00:51,133
+e clique em Salvar.
 
 14
-00:00:52,487 --> 00:00:53,849
-nas Opções da linha.
+00:00:52,233 --> 00:00:56,249
+O paciente aparece na linha do horário, com o profissional,
 
 15
-00:00:53,849 --> 00:00:58,682
-O sistema avisa que o horário já está ocupado e pede a sua confirmação.
+00:00:56,249 --> 00:00:58,155
+a especialidade e o celular.
 
 16
-00:00:59,782 --> 00:01:04,675
-No dia da consulta, clique nas Opções da linha e escolha Presença.
+00:00:58,155 --> 00:01:03,601
+Se precisar marcar outro paciente no mesmo horário, use Encaixar outro paciente,
 
 17
-00:01:04,675 --> 00:01:07,493
-Em Situação, escolha Presente e salve.
+00:01:03,601 --> 00:01:04,962
+nas Opções da linha.
 
 18
-00:01:08,593 --> 00:01:12,318
-A presença fica registrada na coluna Presença da agenda.
+00:01:04,962 --> 00:01:09,795
+O sistema avisa que o horário já está ocupado e pede a sua confirmação.
 
 19
-00:01:12,318 --> 00:01:16,110
+00:01:10,895 --> 00:01:15,789
+No dia da consulta, clique nas Opções da linha e escolha Presença.
+
+20
+00:01:15,789 --> 00:01:18,606
+Em Situação, escolha Presente e salve.
+
+21
+00:01:19,706 --> 00:01:23,432
+A presença fica registrada na coluna Presença da agenda.
+
+22
+00:01:23,432 --> 00:01:27,224
 Agora o atendimento está pronto para receber o pagamento.
