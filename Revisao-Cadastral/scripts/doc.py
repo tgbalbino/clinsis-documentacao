@@ -11,12 +11,12 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.0'
-DATA = '26/12/2026'
+VERSAO = '1.1'
+DATA = '27/12/2026'
 NOME = 'Revisao_Cadastral'
 TITULO = "Revisão Cadastral de Pacientes"
 SUBTITULO = "Como manter endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda e no check-in"
-VIDEO_NOME = "https://youtu.be/IHqfoMbsmvI"
+VIDEO_NOME = "https://youtu.be/tvz80x3cVoc"
 INTRO = ('Cadastro desatualizado atrapalha a clínica: telefone que não atende, lembrete que não chega, cobrança enviada '
          'para o endereço errado. O módulo <b>Revisão cadastral</b> ajuda a manter o cadastro do paciente em dia, '
          'com foco em <b>endereço</b> e <b>contato</b>. Ele mostra, numa lista, quem precisa de revisão, e avisa na '
