@@ -8,9 +8,9 @@ Cadastro de contas que se repetem todo mês, ou em outro período (aluguel, inte
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/74XN1Jb4f_c?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/D3QO9jeR-RM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/74XN1Jb4f_c)
+[Abrir no YouTube](https://youtu.be/D3QO9jeR-RM)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Cadastro de contas que se repetem todo mês, ou em outro período (aluguel, inte
 
 _Contas que se repetem todo mês (ou a cada período) geradas automaticamente_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 Contas Recorrentes serve para cadastrar UMA VEZ uma despesa ou receita que se repete sempre (ex.: aluguel, mensalidade de software, salário de um profissional fixo) e deixar o próprio sistema gerar automaticamente o lançamento em Contas a Pagar (ou Contas a Receber) a cada novo período — sem precisar cadastrar tudo de novo todo mês. Esta rotina exige Plano de Conta, Centro de Custo e um Favorecido (Pessoa) já cadastrados antes de usar.
 

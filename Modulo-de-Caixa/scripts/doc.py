@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.1'
-DATA = '29/09/2026'
+VERSAO = '1.2'
+DATA = '27/12/2026'
 TITULO = "Módulo de Caixa"
 SUBTITULO = "Abertura, lançamentos, fechamento, solicitações de cancelamento e histórico"
-VIDEO_NOME = "https://youtu.be/yv9WdeiVlhI"
+VIDEO_NOME = "https://youtu.be/HMPTVsco6S4"
 INTRO = ('O módulo Caixa controla o dinheiro/valores que passam pela mão de cada atendente durante o '
          'dia: abertura com um fundo de troco, recebimentos e pagamentos feitos enquanto ele está '
          'aberto, sangrias/suprimentos manuais, e o fechamento no fim do expediente. <b>Cada usuário '

@@ -2,11 +2,11 @@
 
 _Abertura, lançamentos, fechamento, solicitações de cancelamento e histórico_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 O módulo Caixa controla o dinheiro/valores que passam pela mão de cada atendente durante o dia: abertura com um fundo de troco, recebimentos e pagamentos feitos enquanto ele está aberto, sangrias/suprimentos manuais, e o fechamento no fim do expediente. Cada usuário tem o seu próprio caixa — não é um caixa único da clínica nem por consultório —, e mais de um atendente pode estar com o caixa aberto ao mesmo tempo.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/yv9WdeiVlhI](https://youtu.be/yv9WdeiVlhI)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/HMPTVsco6S4](https://youtu.be/HMPTVsco6S4)
 
 ---
 

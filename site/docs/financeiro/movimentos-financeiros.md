@@ -8,9 +8,9 @@ Extrato de cada Conta Financeira: lista todas as entradas e saídas já realizad
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/md1GdiLY9Qw?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/1PPoTubG8Pg?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/md1GdiLY9Qw)
+[Abrir no YouTube](https://youtu.be/1PPoTubG8Pg)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Extrato de cada Conta Financeira: lista todas as entradas e saídas já realizad
 
 _O que é, de onde vem e para que serve o extrato de cada Conta Financeira_
 
-Versão 1.2 — 30/09/2026
+Versão 1.3 — 27/12/2026
 
 Movimentos Financeiros é o extrato interno do sistema: cada linha é uma entrada ou saída de dinheiro em uma Conta Financeira específica (um banco ou o caixa), com data, valor e origem. A tela serve para conferir esse extrato contra o extrato real do banco (conciliação), fazer transferências entre contas do sistema e, se necessário, excluir um lançamento incorreto.
 
@@ -32,7 +32,7 @@ Os filtros ficam no alto da tela (período, conta financeira, tipo, origem e con
 
 ## O que é e de onde vem cada linha
 
-Acesso em Financeiro → Movimentos → Movimentos Financeiros (rota financeiro/movimentos). Cada linha da lista representa um lançamento numa Conta Financeira, gerado automaticamente pelo sistema — nesta tela não existe um botão de "lançamento manual avulso"; as únicas formas de gerar uma linha nova aqui são as baixas do financeiro e a Transferência entre Contas (explicada mais abaixo).
+Acesso em Financeiro → Movimentos → Mov. Financeiros (rota financeiro/movimentos). Cada linha da lista representa um lançamento numa Conta Financeira, gerado automaticamente pelo sistema — nesta tela não existe um botão de "lançamento manual avulso"; as únicas formas de gerar uma linha nova aqui são as baixas do financeiro e a Transferência entre Contas (explicada mais abaixo).
 
 
 | Campo / Label na tela | O que é / de onde vem |

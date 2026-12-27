@@ -2,11 +2,11 @@
 
 _Como conferir o extrato do banco com os Movimentos Financeiros do ClinSis usando o arquivo OFX_
 
-Versão 1.0 — 26/12/2026
+Versão 1.1 — 27/12/2026
 
 A Conciliação Bancária (OFX) confere o extrato do banco com os Movimentos Financeiros do ClinSis. Você baixa o extrato no internet banking em formato OFX, envia o arquivo ao sistema e ele mostra, linha por linha, o que já está lançado no ClinSis, o que só aparece no banco e o que só aparece no sistema. As linhas que batem podem ser conciliadas de uma só vez, sem digitar nada.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/17EE36VWZHM](https://youtu.be/17EE36VWZHM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/LbYMfINIHig](https://youtu.be/LbYMfINIHig)
 
 ---
 
@@ -18,7 +18,7 @@ Conciliar é confirmar que cada movimento registrado no sistema realmente aparec
 
 ## Onde fica no sistema
 
-Menu Financeiro → Movimentos → Conciliação OFX. O resultado da conciliação aparece em Financeiro → Movimentos → Movimentos Financeiros, na coluna Conciliado.
+Menu Financeiro → Movimentos → Conciliação OFX. O resultado da conciliação aparece em Financeiro → Movimentos → Mov. Financeiros, na coluna Conciliado.
 
 ![Conciliação Bancária (OFX): escolha a conta financeira, o arquivo do extrato e clique em Ler extrato.](00-tela-inicial.png)
 

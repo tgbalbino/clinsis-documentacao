@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.2'
-DATA = '26/12/2026'
+VERSAO = '1.3'
+DATA = '27/12/2026'
 TITULO = 'Contrato (sem assinatura digital)'
 SUBTITULO = 'Ciclo de vida completo: criação, fechamento, geração de Conta a Receber, renovação e aviso de vencimento'
-VIDEO_NOME = "https://youtu.be/szRnAwHrqI4"
+VIDEO_NOME = "https://youtu.be/GeFfpnODMhA"
 INTRO = 'Contrato formaliza um pacote de sessões vendido ao paciente (ex.: "10 sessões de Fisioterapia"), com um valor total e uma ou mais condições de pagamento (à vista, parcelado no cartão, etc.). Diferente de um agendamento avulso, o Contrato tem um ciclo de vida com fases — criado, assinado, fechado — e, uma vez fechado, gera automaticamente as parcelas em Contas a Receber. Este manual cobre a versão sem assinatura digital (assinatura "no papel", marcada manualmente no sistema); a versão com assinatura eletrônica pela D4Sign é documentada à parte.'
 RODAPE = ('Documento gerado por teste manual guiado (navegador automatizado) em ambiente local de '
           'homologação, clínica de testes "Homologação" (Clínica 1), usuário administrador de teste. '

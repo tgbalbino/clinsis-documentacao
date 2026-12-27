@@ -2,11 +2,11 @@
 
 _Como organizar a clínica em setores para saber onde o dinheiro entra e sai_
 
-Versão 1.1 — 29/09/2026
+Versão 1.2 — 27/12/2026
 
 O Centro de Custo identifica QUAL SETOR da clínica está envolvido em uma entrada ou saída de dinheiro (ex.: "Consultório 1", "Recepção", "Administrativo/Financeiro"). Junto com o Plano de Contas, é um cadastro pré-requisito das demais telas financeiras (Contas a Pagar, Contas a Receber, Contas Recorrentes, Checkin com pagamento, fechamento de Contrato). Recomendamos configurar essa tela antes de usar as demais rotinas financeiras.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/TGcyxaZc2QY](https://youtu.be/TGcyxaZc2QY)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/68zVUYeLPrw](https://youtu.be/68zVUYeLPrw)
 
 ---
 

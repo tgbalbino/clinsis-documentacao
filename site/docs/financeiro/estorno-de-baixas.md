@@ -8,9 +8,9 @@ Como desfazer uma baixa de Contas a Receber ou a Pagar, com motivo e histórico,
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/Bb6zZYqqztg?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/pqLYQPC8Sh4?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/Bb6zZYqqztg)
+[Abrir no YouTube](https://youtu.be/pqLYQPC8Sh4)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Como desfazer uma baixa de Contas a Receber ou a Pagar, com motivo e histórico,
 
 _Contas a Receber e Contas a Pagar: como estornar e como conferir no Dashboard e nos relatórios_
 
-Versão 1.0 — 26/12/2026
+Versão 1.1 — 27/12/2026
 
 Estornar uma baixa é cancelar um recebimento ou um pagamento que foi lançado errado (conta errada, valor ou data incorretos, duplicidade, ou pagamento que não aconteceu). O ClinSis não apaga o lançamento: ele fica no histórico, marcado como estornado, com quem estornou, quando e por quê, e o título volta a ficar em aberto com o saldo integral. Este manual mostra o passo a passo nas Contas a Receber e nas Contas a Pagar e como conferir o efeito no Dashboard Financeiro, nos relatórios e nos Movimentos Financeiros.
 

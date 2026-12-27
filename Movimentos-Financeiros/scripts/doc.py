@@ -11,11 +11,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.2'
-DATA = '30/09/2026'
+VERSAO = '1.3'
+DATA = '27/12/2026'
 TITULO = "Movimentos Financeiros"
 SUBTITULO = "O que é, de onde vem e para que serve o extrato de cada Conta Financeira"
-VIDEO_NOME = "https://youtu.be/md1GdiLY9Qw"
+VIDEO_NOME = "https://youtu.be/1PPoTubG8Pg"
 INTRO = ('<b>Movimentos Financeiros</b> é o extrato interno do sistema: cada linha é uma entrada ou '
          'saída de dinheiro em uma Conta Financeira específica (um banco ou o caixa), com data, valor '
          'e origem. A tela serve para <b>conferir esse extrato contra o extrato real do banco</b> '
@@ -29,7 +29,7 @@ blocks = [
     ('h2', 'Barra de ações'),
  ('p', 'Os filtros ficam no alto da tela (período, conta financeira, tipo, origem e conciliado). Logo abaixo, o botão azul <b>Buscar</b>, o botão só com o ícone de borracha para <b>Limpar</b> os filtros e, à direita, <b>Nova Transferência</b>. Só a lista rola; os filtros, o card de Conciliação e os títulos das colunas ficam sempre visíveis.'),
  ('h2', 'O que é e de onde vem cada linha'),
-    ('p', 'Acesso em <b>Financeiro → Movimentos → Movimentos Financeiros</b> (rota '
+    ('p', 'Acesso em <b>Financeiro → Movimentos → Mov. Financeiros</b> (rota '
           '<i>financeiro/movimentos</i>). Cada linha da lista representa um lançamento numa Conta '
           'Financeira, gerado automaticamente pelo sistema — nesta tela não existe um botão de '
           '"lançamento manual avulso"; as únicas formas de gerar uma linha nova aqui são as baixas do '

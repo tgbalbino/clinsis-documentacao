@@ -8,9 +8,9 @@ Controle dos valores que pacientes e convênios devem à clínica: cadastro das 
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/4zDcmijBoJY?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/WYTJfVaLFhw?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/4zDcmijBoJY)
+[Abrir no YouTube](https://youtu.be/WYTJfVaLFhw)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Controle dos valores que pacientes e convênios devem à clínica: cadastro das 
 
 _Cadastrar e receber os valores que os pacientes/convênios devem à clínica_
 
-Versão 1.2 — 26/12/2026
+Versão 1.3 — 27/12/2026
 
 Contas a Receber reúne tudo que a clínica tem a receber: lançamentos manuais feitos aqui (em uma ou várias parcelas) e também os que chegam automaticamente de outras rotinas, como Checkin (quando há pagamento na hora), fechamento de Contrato e Cobrança de Paciente. A partir dela dá pra acompanhar o que está em aberto, vencido, vencendo hoje ou a vencer, e lançar os recebimentos (baixas). Também exige Plano de Conta e Centro de Custo já cadastrados.
 

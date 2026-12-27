@@ -8,9 +8,9 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/PkMCehXDeJM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/zyNE34OhftI?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/PkMCehXDeJM)
+[Abrir no YouTube](https://youtu.be/zyNE34OhftI)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Passo a passo do profissional no prontuário: encontrar, criar, preencher, final
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 2.0 — 26/12/2026
+Versão 2.1 — 27/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 
@@ -80,7 +80,7 @@ Marque o(s) paciente(s), escolha a Especialidade (obrigatória: ela é gravada n
 
 Estagiário assistente. Quando a clínica tem estagiários cadastrados, aparece abaixo das tags o campo Estagiário assistente, que registra quem auxiliou no atendimento. Clique na lupa para pesquisar e escolher um estagiário ativo da clínica, e no X para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).
 
-Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na Home, no cartão Evolução por áudio (veja o manual da Área do Profissional).
+Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na tela Início, no cartão Evolução por áudio (veja o manual da Área do Profissional).
 
 
 > ⚠️ Atenção: inserir um texto padrão substitui o que já foi digitado na alínea. Insira o texto padrão primeiro e complemente depois.

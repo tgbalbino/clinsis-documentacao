@@ -10,11 +10,11 @@ SHOTS = BASE
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '2.0'
-DATA = '26/12/2026'
+VERSAO = '2.1'
+DATA = '27/12/2026'
 TITULO = "Prontuário — Uso pelo Profissional"
 SUBTITULO = "Criar, preencher, finalizar, consultar e imprimir prontuários"
-VIDEO_NOME = "https://youtu.be/PkMCehXDeJM"
+VIDEO_NOME = "https://youtu.be/zyNE34OhftI"
 INTRO = ('Este manual mostra o dia a dia do prontuário para o <b>profissional</b>: como criar um prontuário para um paciente da '
          'agenda, preencher as alíneas, usar textos padrão e tags, <b>finalizar</b>, consultar, imprimir em PDF e excluir um '
          'rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". '
@@ -78,7 +78,7 @@ blocks = [
           'Clique na <b>lupa</b> para pesquisar e escolher um estagiário ativo da clínica, e no <b>X</b> para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).'),
     ('p', '<b>Ditado na própria alínea.</b> Em alíneas de texto, como a da evolução diária, aparece um <b>botão de microfone</b> abaixo da caixa de texto e um seletor do <b>provedor</b> de transcrição (Groq Whisper ou OpenAI Whisper), '
           'que usa a chave pessoal cadastrada em Perfil. A tela avisa que <b>a revisão usa o provedor configurado e não altera o texto automaticamente</b>: você confere o que foi transcrito e salva. '
-          'O mesmo ditado existe na Home, no cartão <b>Evolução por áudio</b> (veja o manual da Área do Profissional).'),
+          'O mesmo ditado existe na tela Início, no cartão <b>Evolução por áudio</b> (veja o manual da Área do Profissional).'),
     ('img', '09-texto-padrao-confirmar.png', 'Ao escolher um texto padrão, a confirmação avisa que o texto já digitado no campo será apagado.'),
     ('aviso', '<b>Atenção:</b> inserir um texto padrão <b>substitui</b> o que já foi digitado na alínea. Insira o texto padrão primeiro e complemente depois.'),
     ('img', '10-alinea-salva.png', 'Alínea salva. O botão <b>Finalizar</b> só aparece depois que há texto salvo.'),

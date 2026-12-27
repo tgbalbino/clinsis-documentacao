@@ -2,11 +2,11 @@
 
 _Criar, preencher, finalizar, consultar e imprimir prontuários_
 
-Versão 2.0 — 26/12/2026
+Versão 2.1 — 27/12/2026
 
 Este manual mostra o dia a dia do prontuário para o profissional: como criar um prontuário para um paciente da agenda, preencher as alíneas, usar textos padrão e tags, finalizar, consultar, imprimir em PDF e excluir um rascunho. Os tipos e as alíneas (o formulário) são configurados antes, no manual "Prontuário — Configuração". A conferência gerencial (auditoria) tem manual próprio.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/PkMCehXDeJM](https://youtu.be/PkMCehXDeJM)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/zyNE34OhftI](https://youtu.be/zyNE34OhftI)
 
 ---
 
@@ -82,7 +82,7 @@ _Prontuário recém-criado: dados do paciente, data de emissão, tags e a primei
 
 Estagiário assistente. Quando a clínica tem estagiários cadastrados, aparece abaixo das tags o campo Estagiário assistente, que registra quem auxiliou no atendimento. Clique na lupa para pesquisar e escolher um estagiário ativo da clínica, e no X para remover. Só dá para alterar enquanto o prontuário é rascunho (não finalizado nem cancelado).
 
-Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na Home, no cartão Evolução por áudio (veja o manual da Área do Profissional).
+Ditado na própria alínea. Em alíneas de texto, como a da evolução diária, aparece um botão de microfone abaixo da caixa de texto e um seletor do provedor de transcrição (Groq Whisper ou OpenAI Whisper), que usa a chave pessoal cadastrada em Perfil. A tela avisa que a revisão usa o provedor configurado e não altera o texto automaticamente: você confere o que foi transcrito e salva. O mesmo ditado existe na tela Início, no cartão Evolução por áudio (veja o manual da Área do Profissional).
 
 ![Ao escolher um texto padrão, a confirmação avisa que o texto já digitado no campo será apagado.](09-texto-padrao-confirmar.png)
 

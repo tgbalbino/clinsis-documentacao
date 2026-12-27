@@ -2,12 +2,12 @@
  {
   "audio": "01.wav",
   "imagem": "p01-home.png",
-  "texto": "Esta é a Área do Profissional no ClinSis. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Na Home ficam os atalhos para agenda, prontuário, protocolo e atendimentos."
+  "texto": "Esta é a Área do Profissional no ClinSis. O menu do profissional é menor que o do administrador, e algumas opções só aparecem se a clínica ativou o módulo correspondente. Na tela Início ficam os atalhos para agenda, prontuário, protocolo e atendimentos."
  },
  {
   "audio": "02.wav",
   "imagem": "p01c-audios-salvos.png",
-  "texto": "No alto da Home, o acesso rápido Evolução por áudio permite ditar a evolução em vez de digitar. Toque no microfone e confirme a gravação antes de falar. Diga o paciente, a data e a evolução, com nome e sobrenome, em até dois minutos. Se não disser a data, o sistema sugere hoje. A evolução é salva como rascunho: você confere os dados, revisa o texto e finaliza depois, no prontuário. A transcrição usa a sua chave pessoal, cadastrada em Perfil, e só funciona quando a clínica libera o recurso."
+  "texto": "No alto da tela Início, o acesso rápido Evolução por áudio permite ditar a evolução em vez de digitar. Toque no microfone e confirme a gravação antes de falar. Diga o paciente, a data e a evolução, com nome e sobrenome, em até dois minutos. Se não disser a data, o sistema sugere hoje. A evolução é salva como rascunho: você confere os dados, revisa o texto e finaliza depois, no prontuário. A transcrição usa a sua chave pessoal, cadastrada em Perfil, e só funciona quando a clínica libera o recurso."
  },
  {
   "audio": "03.wav",

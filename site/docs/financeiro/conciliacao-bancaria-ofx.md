@@ -8,9 +8,9 @@ Confere o extrato do banco com os Movimentos Financeiros do ClinSis a partir de 
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/17EE36VWZHM?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/LbYMfINIHig?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/17EE36VWZHM)
+[Abrir no YouTube](https://youtu.be/LbYMfINIHig)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Confere o extrato do banco com os Movimentos Financeiros do ClinSis a partir de 
 
 _Como conferir o extrato do banco com os Movimentos Financeiros do ClinSis usando o arquivo OFX_
 
-Versão 1.0 — 26/12/2026
+Versão 1.1 — 27/12/2026
 
 A Conciliação Bancária (OFX) confere o extrato do banco com os Movimentos Financeiros do ClinSis. Você baixa o extrato no internet banking em formato OFX, envia o arquivo ao sistema e ele mostra, linha por linha, o que já está lançado no ClinSis, o que só aparece no banco e o que só aparece no sistema. As linhas que batem podem ser conciliadas de uma só vez, sem digitar nada.
 
@@ -34,7 +34,7 @@ Conciliar é confirmar que cada movimento registrado no sistema realmente aparec
 
 ## Onde fica no sistema
 
-Menu Financeiro → Movimentos → Conciliação OFX. O resultado da conciliação aparece em Financeiro → Movimentos → Movimentos Financeiros, na coluna Conciliado.
+Menu Financeiro → Movimentos → Conciliação OFX. O resultado da conciliação aparece em Financeiro → Movimentos → Mov. Financeiros, na coluna Conciliado.
 
 
 ## Antes de começar
