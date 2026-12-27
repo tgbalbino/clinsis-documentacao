@@ -6,7 +6,7 @@ Versão 1.1 — 27/12/2026
 
 Crianças, adolescentes e pacientes que dependem de alguém para vir à clínica costumam ter mais de um responsável: pai, mãe, avó, babá. No ClinSis, cada paciente pode ter quantos responsáveis forem necessários. Cada responsável é uma Pessoa (do tipo Responsável) ligada ao paciente pelo grau de parentesco e pela situação ativo ou inativo. A clínica pode exigir pelo menos um responsável ativo para pacientes menores de 18 anos, e os responsáveis são os que usam o Totem de check-in com os próprios dados.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/uob9DmX7o3M](https://youtu.be/uob9DmX7o3M)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/6df6y0tUt8o](https://youtu.be/6df6y0tUt8o)
 
 ---
 
