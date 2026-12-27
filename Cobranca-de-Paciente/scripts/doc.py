@@ -14,7 +14,7 @@ VERSAO = "2.1"
 DATA = "27/12/2026"
 TITULO = "Cobrança de Paciente"
 SUBTITULO = "Calcular e gerar a cobrança do mês dos pacientes particulares, por sessão ou por plano"
-VIDEO_NOME = "https://youtu.be/xd2UaJ63Kh8"
+VIDEO_NOME = "https://youtu.be/-uPZTlWCyIE"
 INTRO = ('Cobrança de Paciente calcula, a partir dos atendimentos particulares do mês, quanto cada paciente deve '
          'pagar e gera a Conta a Receber correspondente, sem lançar uma conta manual por paciente. A especialidade '
          'pode cobrar <b>por sessão</b> (valor da Tabela de Valores para Cobrança) ou <b>por paciente</b> (valor do '

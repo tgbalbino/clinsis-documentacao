@@ -6,7 +6,7 @@ Versão 2.1 — 27/12/2026
 
 Este é o manual de entrada do ClinSis. Ele explica, em linguagem simples, o que o sistema faz, como as partes se encaixam (Cadastros → Agenda → Atendimento/Prontuário → Financeiro), quais cadastros precisam existir antes de agendar, como criar a agenda do mês, como configurar os horários e agendar pacientes, e para que serve cada impressão da agenda.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/YWRl6bxJVW4](https://youtu.be/YWRl6bxJVW4)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/cDTCb8adTNM](https://youtu.be/cDTCb8adTNM)
 
 ---
 
