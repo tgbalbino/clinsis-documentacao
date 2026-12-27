@@ -11,7 +11,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.4'
+VERSAO = '1.5'
 DATA = '27/12/2026'
 TITULO = 'Contas a Receber'
 SUBTITULO = 'Cadastrar e receber os valores que os pacientes/convênios devem à clínica'
@@ -28,7 +28,7 @@ blocks = [('h2', 'Barra de ações'),
  ('p', 'As mesmas cinco caixas de resumo de Contas a Pagar aparecem aqui: Em Aberto, Vencido, Vence Hoje, A Vencer e Recebido no Mês. Diferente de Contas a Pagar, a lista começa vazia — é preciso clicar em Filtros e depois em Buscar para carregar os lançamentos (dá pra buscar por paciente, situação, plano de conta, centro de custo, competência, entre outros).'),
  ('img', '00-lista-inicial.png', 'Tela inicial: indicadores e lista vazia, aguardando um filtro.'),
  ('img', '01-filtros.png', 'Janela de Filtros: é preciso informar um paciente ou escolher uma das opções de "+ Filtros" (como o N° do documento) antes de clicar em Buscar; sem isso a tela avisa "Selecione ao menos 1 filtro".'),
- ('img', '02-resultado-busca.png', 'Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato) e o total no rodapé.'),
+ ('img', '02-resultado-busca.png', 'Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato). O total fica no fim da lista.'),
  ('h2', 'Filtro rápido'),
  ('p', 'Ao lado do botão Filtros, o botão <b>Filtro rápido</b> (atalho: tecla F2) abre uma janelinha para filtrar a lista pelo nome da pessoa (parte do nome) e/ou pelo valor — o sistema considera o valor original ou o saldo restante. Ele vale junto com os filtros da tela, mostra um contador quando está ativo e tem um ✕ para limpá-lo. Na janela, Enter aplica e o botão Limpar remove o filtro.'),
  ('img', '03-filtro-rapido.png', 'Janela do Filtro rápido: nome da pessoa e valor.'),

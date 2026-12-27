@@ -2,7 +2,7 @@
 
 _Cadastrar e receber os valores que os pacientes/convênios devem à clínica_
 
-Versão 1.4 — 27/12/2026
+Versão 1.5 — 27/12/2026
 
 Contas a Receber reúne tudo que a clínica tem a receber: lançamentos manuais feitos aqui (em uma ou várias parcelas) e também os que chegam automaticamente de outras rotinas, como Checkin (quando há pagamento na hora), fechamento de Contrato e Cobrança de Paciente. A partir dela dá pra acompanhar o que está em aberto, vencido, vencendo hoje ou a vencer, e lançar os recebimentos (baixas). Também exige Plano de Conta e Centro de Custo já cadastrados.
 
@@ -28,9 +28,9 @@ _Tela inicial: indicadores e lista vazia, aguardando um filtro._
 
 _Janela de Filtros: é preciso informar um paciente ou escolher uma das opções de "+ Filtros" (como o N° do documento) antes de clicar em Buscar; sem isso a tela avisa "Selecione ao menos 1 filtro"._
 
-![Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato) e o total no rodapé.](02-resultado-busca.png)
+![Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato). O total fica no fim da lista.](02-resultado-busca.png)
 
-_Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato) e o total no rodapé._
+_Resultado da busca por paciente: as parcelas aparecem com a coluna "Origem" (preenchida quando o título veio de um Contrato). O total fica no fim da lista._
 
 ## Filtro rápido
 

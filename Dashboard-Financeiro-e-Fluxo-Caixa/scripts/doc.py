@@ -10,7 +10,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.3'
+VERSAO = '1.4'
 DATA = '27/12/2026'
 TITULO = 'Dashboard Financeiro e Fluxo de Caixa'
 SUBTITULO = 'O que é cada informação exibida na tela e de onde ela vem no sistema'
@@ -35,7 +35,8 @@ blocks = [
           'toque nela para abrir.'),
     ('img', '00-dashboard-inicial.png', 'Tela ao abrir, antes de aplicar qualquer filtro.'),
     ('h2', 'Indicadores do topo (caixas coloridas)'),
-    ('img', '02-dashboard-resultado.png', 'Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta, rankings e comparativo mensal.'),
+    ('img', '02-dashboard-resultado.png', 'Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta e rankings.'),
+    ('img', '02b-dashboard-parte-de-baixo.png', 'Parte de baixo da mesma tela: rankings por pessoa e comparativo mensal.'),
     ('tabela', [
         ('Entradas (caixa verde)', 'Soma de todos os lançamentos de entrada do período, dentro do filtro de conta, centro de custo e plano de conta escolhidos.', 'MovimentoFinanceiro (TipoMovimento = 1)'),
         ('Saídas (caixa vermelha)', 'Igual ao anterior, somando os lançamentos de saída.', 'MovimentoFinanceiro (TipoMovimento = 2)'),

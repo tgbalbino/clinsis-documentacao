@@ -2,7 +2,7 @@
 
 _O que é cada informação exibida na tela e de onde ela vem no sistema_
 
-Versão 1.3 — 27/12/2026
+Versão 1.4 — 27/12/2026
 
 O Dashboard Financeiro resume, num período escolhido, o que entrou, o que saiu, o saldo de cada conta e os maiores pagamentos e recebimentos. O Fluxo de Caixa mostra a movimentação dia a dia (ou por semana/mês) e ainda projeta o saldo futuro a partir das contas a pagar e a receber em aberto. Este documento explica cada campo das duas telas.
 
@@ -24,9 +24,13 @@ _Tela ao abrir, antes de aplicar qualquer filtro._
 
 ## Indicadores do topo (caixas coloridas)
 
-![Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta, rankings e comparativo mensal.](02-dashboard-resultado.png)
+![Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta e rankings.](02-dashboard-resultado.png)
 
-_Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta, rankings e comparativo mensal._
+_Resultado após clicar em "Buscar": indicadores, juros/descontos, saldo por conta, entradas/saídas por plano de conta e rankings._
+
+![Parte de baixo da mesma tela: rankings por pessoa e comparativo mensal.](02b-dashboard-parte-de-baixo.png)
+
+_Parte de baixo da mesma tela: rankings por pessoa e comparativo mensal._
 
 | Campo / Label na tela | Origem no banco de dados (fórmula) | Onde é calculado |
 |---|---|---|
