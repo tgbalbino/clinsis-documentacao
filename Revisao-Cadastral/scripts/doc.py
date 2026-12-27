@@ -11,8 +11,8 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.0'
-DATA = '26/12/2026'
+VERSAO = '1.1'
+DATA = '27/12/2026'
 NOME = 'Revisao_Cadastral'
 TITULO = "Revisão Cadastral de Pacientes"
 SUBTITULO = "Como manter endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda e no check-in"
