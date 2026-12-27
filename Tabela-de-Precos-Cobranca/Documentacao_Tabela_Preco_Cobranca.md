@@ -2,11 +2,11 @@
 
 _Cadastro por Especialidade/Profissional/Operadora e reajuste de preço em massa_
 
-Versão 1.1 — 26/12/2026
+Versão 1.2 — 27/12/2026
 
 A Tabela de Valores para Cobrança (Configurações → Tab. Cobrança) define quanto cobrar do paciente por sessão particular. É essa tabela que o relatório de Cobrança de Paciente usa para calcular o valor a receber todo mês. Este manual cobre as três formas de configurar o valor (Especialidade, Profissional e Operadora) e a ferramenta de reajuste de preço em massa.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/DyyO49lac8I](https://youtu.be/DyyO49lac8I)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/k0ZfuCo2EUE](https://youtu.be/k0ZfuCo2EUE)
 
 ---
 
@@ -24,9 +24,9 @@ Ao contrário da Tabela de Valores para Pagamento, aqui não existe o conceito d
 
 _Aba "Especialidade": valor padrão (Valor e Valor Social) por especialidade, com filtro e exportação em CSV._
 
-![Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele.](05-modal-valores-profissional.png)
+![Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele. Clique em Editar, informe os valores e salve.](05-modal-valores-profissional.png)
 
-_Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele._
+_Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele. Clique em Editar, informe os valores e salve._
 
 ![Aba "Operadora": escolha a operadora no topo e configure o valor por especialidade específico para ela.](06-aba-operadora.png)
 
@@ -51,9 +51,9 @@ _Botão "Reajustar preços" expande o formulário: percentual e quais campos rea
 
 _Prévia de um reajuste de 8%: Valor atual/novo e Social atual/novo de cada especialidade, em verde os valores que mudam._
 
-!["11 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores.](03-reajuste-confirmado.png)
+!["7 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores.](03-reajuste-confirmado.png)
 
-_"11 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores._
+_"7 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores._
 
 > ⚠️ A prévia não altera nada — só a confirmação grava de verdade. Se algum valor mudar entre a prévia e a confirmação (outra pessoa editando ao mesmo tempo), o sistema recusa e pede uma nova prévia. Linhas com Valor Social vazio não são alteradas, mesmo com o campo marcado, e cada confirmação fica registrada no log do sistema.
 

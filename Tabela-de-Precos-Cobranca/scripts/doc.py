@@ -10,11 +10,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "1.1"
-DATA = "26/12/2026"
+VERSAO = "1.2"
+DATA = "27/12/2026"
 TITULO = "Tabela de Valores para Cobrança"
 SUBTITULO = "Cadastro por Especialidade/Profissional/Operadora e reajuste de preço em massa"
-VIDEO_NOME = "https://youtu.be/DyyO49lac8I"
+VIDEO_NOME = "https://youtu.be/k0ZfuCo2EUE"
 INTRO = ('A <b>Tabela de Valores para Cobrança</b> (Configurações → Tab. Cobrança) define quanto cobrar '
          'do paciente por sessão particular. É essa tabela que o relatório de <b>Cobrança de '
          'Paciente</b> usa para calcular o valor a receber todo mês. Este manual cobre as três formas '
@@ -36,7 +36,7 @@ blocks = [
         ('Operadora', 'Valor específico por Operadora (convênio) × Especialidade, que sobrepõe o valor padrão para atendimentos daquela operadora.', 'ConfigCobrancaOperadoraEspecPagto'),
     ]),
     ('img', '00-aba-especialidade.png', 'Aba "Especialidade": valor padrão (Valor e Valor Social) por especialidade, com filtro e exportação em CSV.'),
-    ('img', '05-modal-valores-profissional.png', 'Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele.'),
+    ('img', '05-modal-valores-profissional.png', 'Aba "Profissional": ao abrir um profissional, aparece a grade de valores específicos dele. Clique em Editar, informe os valores e salve.'),
     ('img', '06-aba-operadora.png', 'Aba "Operadora": escolha a operadora no topo e configure o valor por especialidade específico para ela.'),
 
     ('h2', 'Reajuste de preço em massa'),
@@ -53,11 +53,12 @@ blocks = [
     ]),
     ('img', '02-reajuste-previa.png',
      'Prévia de um reajuste de 8%: Valor atual/novo e Social atual/novo de cada especialidade, em verde os valores que mudam.'),
-    ('img', '03-reajuste-confirmado.png', '"11 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores.'),
+    ('img', '03-reajuste-confirmado.png', '"7 valor(es) reajustado(s) com sucesso" — grade já atualizada com os novos valores.'),
     ('aviso', 'A prévia <b>não altera nada</b> — só a confirmação grava de verdade. Se algum valor '
               'mudar entre a prévia e a confirmação (outra pessoa editando ao mesmo tempo), o sistema '
               'recusa e pede uma nova prévia. Linhas com Valor Social vazio não são alteradas, mesmo '
               'com o campo marcado, e cada confirmação fica registrada no log do sistema.'),
+    ('pagebreak',),
     ('h2', 'Valores e limites'),
     ('tabelagen', ['Assunto', 'O que saber'], [
         ['Digitação dos valores', 'Os campos de valor funcionam como moeda: os números entram pela direita (1 vira 0,01; 123 vira 1,23) e aparecem com separador de milhar.'],

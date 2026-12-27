@@ -10,11 +10,11 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = "1.1"
-DATA = "26/12/2026"
+VERSAO = "1.2"
+DATA = "27/12/2026"
 TITULO = "Tabela de Valores para Pagamento"
 SUBTITULO = "Cadastro, valores por Especialidade/Profissional e reajuste de preço em massa"
-VIDEO_NOME = "https://youtu.be/tupHNaRxSrY"
+VIDEO_NOME = "https://youtu.be/EY520AJWIpQ"
 INTRO = ('A <b>Tabela de Valores para Pagamento</b> (Configurações → Tab. Pagamento) define quanto a '
          'clínica paga a cada profissional por sessão atendida. É essa tabela que o relatório de '
          '<b>Pagamento de Profissionais</b> usa para calcular o valor a pagar todo mês. Este manual '
@@ -59,7 +59,7 @@ blocks = [
     ('img', '04-reajuste-previa.png',
      'Prévia de um reajuste de 10%: mostra valor atual e valor novo (em verde) de cada linha, sem alterar nada até a confirmação.'),
     ('img', '05-reajuste-modal-confirmar.png', 'Confirmação final antes de gravar as alterações.'),
-    ('img', '06-reajuste-confirmado.png', '"9 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade.'),
+    ('img', '06-reajuste-confirmado.png', '"5 valor(es) reajustado(s) com sucesso" — os valores já aparecem atualizados na grade.'),
     ('img', '09-reajuste-profissional-formulario.png',
      'O mesmo recurso, dentro do modal de um profissional específico: reajusta só os valores daquele profissional, sem afetar a tabela padrão.'),
     ('aviso', 'A simulação (prévia) <b>não grava nada</b> — só depois de clicar em "Confirmar reajuste" '
