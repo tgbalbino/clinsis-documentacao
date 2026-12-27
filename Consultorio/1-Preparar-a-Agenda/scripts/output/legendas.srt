@@ -1,55 +1,151 @@
 1
-00:00:00,400 --> 00:00:06,307
+00:00:00,400 --> 00:00:05,953
 Este treinamento mostra como preparar a agenda do mês no ClinSis, para consultórios.
 
 2
-00:00:06,307 --> 00:00:09,541
+00:00:05,953 --> 00:00:08,994
 Em Agenda, no menu, ficam os meses já criados,
 
 3
-00:00:09,541 --> 00:00:12,284
+00:00:08,994 --> 00:00:11,572
 e o mês atual aparece com o selo Atual.
 
 4
-00:00:12,284 --> 00:00:14,956
-Quando falta o mês atual ou o próximo,
+00:00:11,572 --> 00:00:13,621
+Há dois jeitos de abrir um mês.
 
 5
-00:00:14,956 --> 00:00:22,199
-o sistema avisa no alto da tela: clique em Criar agenda e ele copia os dias e horários do mês anterior.
+00:00:13,621 --> 00:00:16,265
+O mais rápido é o aviso no alto da tela,
 
 6
-00:00:22,199 --> 00:00:25,855
-Se preferir, crie em Novo, escolhendo o mês e o ano.
+00:00:16,265 --> 00:00:21,157
+que aparece quando falta o mês atual ou o próximo: clique em Criar agenda,
 
 7
-00:00:25,855 --> 00:00:28,949
-Para trabalhar em um mês, clique em Acessar.
+00:00:21,157 --> 00:00:25,057
+e o sistema já grava os horários de todos os profissionais,
 
 8
-00:00:30,049 --> 00:00:33,389
-Depois, defina os horários de cada profissional.
+00:00:25,057 --> 00:00:27,966
+repetindo os dias da semana do mês anterior.
 
 9
-00:00:33,389 --> 00:00:36,520
-Em Mais ações, ao lado do mês, abra Horários.
+00:00:27,966 --> 00:00:31,536
+Se você quer conferir antes de gravar, clique em Novo.
 
 10
-00:00:36,520 --> 00:00:41,251
-Escolha o profissional: o painel mostra quantos horários ele já tem.
+00:00:32,636 --> 00:00:34,890
+Em Novo, escolha o mês e o ano.
 
 11
-00:00:41,251 --> 00:00:46,817
-Marque a data e os horários da manhã, da tarde ou da noite, e clique em Incluir.
+00:00:34,890 --> 00:00:39,688
+A opção Sugerir os horários de uma agenda anterior já vem marcada,
 
 12
-00:00:46,817 --> 00:00:50,435
-Os horários já cadastrados aparecem do lado direito.
+00:00:39,688 --> 00:00:42,088
+com a agenda que servirá de base.
 
 13
-00:00:50,435 --> 00:00:55,027
-Se o consultório tem mais de um profissional, repita para cada um.
+00:00:42,088 --> 00:00:44,269
+Os pacientes não são copiados.
 
 14
-00:00:55,027 --> 00:00:59,340
-Pronto: a agenda do mês está preparada para receber consultas.
+00:00:44,269 --> 00:00:45,505
+Clique em Salvar.
+
+15
+00:00:45,505 --> 00:00:49,795
+Se o mês não for o atual, o sistema pede a sua confirmação.
+
+16
+00:00:50,895 --> 00:00:55,393
+O sistema cria a agenda e abre a tela de horários já preenchida.
+
+17
+00:00:55,393 --> 00:01:00,102
+Cada dia da semana recebe os horários que tinha na agenda anterior.
+
+18
+00:01:00,102 --> 00:01:04,108
+Os feriados e as ausências do profissional ficam de fora.
+
+19
+00:01:04,108 --> 00:01:07,551
+À esquerda, o calendário mostra os dias marcados.
+
+20
+00:01:07,551 --> 00:01:11,346
+À direita, os horários aparecem com a borda tracejada.
+
+21
+00:01:11,346 --> 00:01:13,595
+Atenção: isto é só uma sugestão.
+
+22
+00:01:13,595 --> 00:01:15,071
+Nada foi salvo ainda.
+
+23
+00:01:16,171 --> 00:01:17,700
+Ajuste o que precisar.
+
+24
+00:01:17,700 --> 00:01:23,329
+Clique em um horário tracejado para tirá-lo: ele fica riscado e não será gravado.
+
+25
+00:01:23,329 --> 00:01:26,596
+Se você se enganou, clique de novo e ele volta.
+
+26
+00:01:26,596 --> 00:01:30,557
+No calendário, clique em um dia para marcar ou desmarcar.
+
+27
+00:01:30,557 --> 00:01:34,032
+Mais abaixo, você escolhe os horários de cada dia.
+
+28
+00:01:34,032 --> 00:01:37,577
+Quando terminar, clique em Revisar antes de gravar.
+
+29
+00:01:38,677 --> 00:01:43,146
+Confira o resumo, com a quantidade de dias e de horários novos.
+
+30
+00:01:43,146 --> 00:01:46,763
+Para mudar alguma coisa, clique em Voltar e editar.
+
+31
+00:01:46,763 --> 00:01:50,452
+Se estiver tudo certo, clique em Confirmar e gravar.
+
+32
+00:01:51,552 --> 00:01:54,011
+Pronto: os horários foram gravados,
+
+33
+00:01:54,011 --> 00:01:58,436
+e o número embaixo de cada dia mostra quantos horários ele tem.
+
+34
+00:01:58,436 --> 00:02:01,597
+Se o consultório tem mais de um profissional,
+
+35
+00:02:01,597 --> 00:02:04,617
+escolha o próximo no alto da tela e repita.
+
+36
+00:02:04,617 --> 00:02:10,096
+Para voltar a esta tela depois, vá em Agenda e, em Mais ações, ao lado do mês,
+
+37
+00:02:10,096 --> 00:02:11,080
+abra Horários.
+
+38
+00:02:11,080 --> 00:02:14,451
+Para marcar as consultas, clique em Agendamento.

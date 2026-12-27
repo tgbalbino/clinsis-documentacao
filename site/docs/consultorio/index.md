@@ -12,7 +12,17 @@ Para consultórios e clínicas que só fazem consulta, com um ou mais profission
 
 ## Passo 1 — Preparar a agenda do mês
 
-Crie a agenda do mês e defina os horários de cada profissional. Com mais de um profissional, repita para cada um.
+Há dois jeitos de abrir o mês:
+
+- **Mais rápido:** quando falta o mês atual ou o próximo, a tela Agenda mostra um aviso com o botão **Criar agenda**. Ele já grava os horários de todos os profissionais, repetindo os dias da semana do mês anterior.
+- **Conferindo antes:** clique em **Novo**, escolha o mês e salve. A tela de horários abre com uma sugestão, feita a partir da agenda anterior. Nada é salvo até você clicar em **Revisar antes de gravar** e depois em **Confirmar e gravar**. Com mais de um profissional, repita para cada um.
+
+Na sugestão:
+
+- Cada dia da semana recebe os horários que tinha na agenda anterior. Os pacientes não são copiados.
+- Os feriados e as ausências do profissional ficam de fora.
+- Clique em um horário tracejado para tirá-lo. Ele fica riscado; clique de novo para voltar.
+- No calendário, os feriados aparecem com outra cor. Passe o mouse no dia para ver o nome.
 
 [Ver o passo a passo e o vídeo](1-preparar-a-agenda.md){ .md-button }
 
