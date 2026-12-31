@@ -11,7 +11,7 @@ SHOTS = os.path.join(BASE, "screenshots")
 ENTREGA = os.path.join(BASE, "entrega")
 os.makedirs(ENTREGA, exist_ok=True)
 
-VERSAO = '1.1'
+VERSAO = '1.2'
 DATA = '27/12/2026'
 NOME = 'Controle_de_Cheques_e_Liquidacao'
 TITULO = "Controle de Cheques e Liquidação Financeira"
