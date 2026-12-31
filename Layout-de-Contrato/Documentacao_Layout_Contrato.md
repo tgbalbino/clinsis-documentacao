@@ -2,7 +2,7 @@
 
 _O modelo (template) usado para gerar o PDF de todos os contratos da clínica_
 
-Versão 1.1 — 27/12/2026
+Versão 1.2 — 27/12/2026
 
 Esta tela define o texto/modelo que vira o PDF de qualquer contrato da clínica — tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela D4Sign. É um pré-requisito compartilhado pelas rotinas Contrato (sem assinatura digital) e Contrato (com assinatura digital D4Sign): sem um layout ativo configurado, nenhuma delas consegue gerar ou enviar um contrato.
 
