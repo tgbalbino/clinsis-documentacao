@@ -6,7 +6,7 @@ Versão 1.2 — 27/12/2026
 
 Esta tela define o texto/modelo que vira o PDF de qualquer contrato da clínica — tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela D4Sign. É um pré-requisito compartilhado pelas rotinas Contrato (sem assinatura digital) e Contrato (com assinatura digital D4Sign): sem um layout ativo configurado, nenhuma delas consegue gerar ou enviar um contrato.
 
-Assista ao vídeo narrado desta rotina: [https://youtu.be/Z9IRphNGDxQ](https://youtu.be/Z9IRphNGDxQ)
+Assista ao vídeo narrado desta rotina: [https://youtu.be/3m6jFvcZ0hg](https://youtu.be/3m6jFvcZ0hg)
 
 ---
 

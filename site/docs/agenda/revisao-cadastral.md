@@ -8,9 +8,9 @@ Mantém endereço e contato dos pacientes atualizados: lista de pendentes, aviso
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/tvz80x3cVoc?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/VODt9rA7org?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/tvz80x3cVoc)
+[Abrir no YouTube](https://youtu.be/VODt9rA7org)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Mantém endereço e contato dos pacientes atualizados: lista de pendentes, aviso
 
 _Como manter endereço e contato dos pacientes atualizados: lista de pendentes, aviso na agenda e no check-in_
 
-Versão 1.1 — 27/12/2026
+Versão 1.2 — 27/12/2026
 
 Cadastro desatualizado atrapalha a clínica: telefone que não atende, lembrete que não chega, cobrança enviada para o endereço errado. O módulo Revisão cadastral ajuda a manter o cadastro do paciente em dia, com foco em endereço e contato. Ele mostra, numa lista, quem precisa de revisão, e avisa na agenda do dia, no check-in e no próprio cadastro do paciente. O prazo para sugerir uma nova revisão (em dias) é um parâmetro da clínica. O módulo vem desligado e é liberado por clínica pela Área do Administrador.
 

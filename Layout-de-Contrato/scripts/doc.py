@@ -14,7 +14,7 @@ VERSAO = "1.2"
 DATA = "27/12/2026"
 TITULO = "Layout de Contrato"
 SUBTITULO = "O modelo (template) usado para gerar o PDF de todos os contratos da clínica"
-VIDEO_NOME = "https://youtu.be/Z9IRphNGDxQ"
+VIDEO_NOME = "https://youtu.be/3m6jFvcZ0hg"
 INTRO = ('Esta tela define o <b>texto/modelo</b> que vira o PDF de qualquer contrato da clínica — '
          'tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela '
          'D4Sign. É um pré-requisito compartilhado pelas rotinas <b>Contrato (sem assinatura '

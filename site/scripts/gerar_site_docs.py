@@ -75,7 +75,7 @@ YOUTUBE_LINKS = {
     "Tabela-de-Precos-Cobranca": "https://youtu.be/k0ZfuCo2EUE",
     "Tabela-de-Precos-Pagamento": "https://youtu.be/EY520AJWIpQ",
     "Prontuario-Configuracao": "https://youtu.be/zdvuSXefifs",
-    "Layout-de-Contrato": "https://youtu.be/Z9IRphNGDxQ",
+    "Layout-de-Contrato": "https://youtu.be/3m6jFvcZ0hg",
     "Modulo-de-Caixa": "https://youtu.be/HMPTVsco6S4",
     "Contas-a-Receber": "https://youtu.be/nMUUcTRMFX4",
     "Contas-a-Pagar": "https://youtu.be/dG6J8fB9tLU",
@@ -97,9 +97,9 @@ YOUTUBE_LINKS = {
     "Totem-de-Checkin": "https://youtu.be/V9basjnven4",
     "Painel-de-Chegada": "https://youtu.be/Z1p-_nAiEXQ",
     "Responsaveis-do-Paciente": "https://youtu.be/nuGjP7RZ7vY",
-    "Revisao-Cadastral": "https://youtu.be/tvz80x3cVoc",
+    "Revisao-Cadastral": "https://youtu.be/VODt9rA7org",
     "Estorno-de-Baixas": "https://youtu.be/uBzYuxTsBOM",
-    "Liquidacao-Financeira-Cheque-e-Cartao": "https://youtu.be/dy2barqlSVg",
+    "Liquidacao-Financeira-Cheque-e-Cartao": "https://youtu.be/th2zEnK8Mz0",
 }
 
 

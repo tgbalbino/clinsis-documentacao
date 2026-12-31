@@ -8,9 +8,9 @@ O layout é o modelo (template) usado para gerar o PDF de todos os contratos da 
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/Z9IRphNGDxQ?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/3m6jFvcZ0hg?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/Z9IRphNGDxQ)
+[Abrir no YouTube](https://youtu.be/3m6jFvcZ0hg)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ O layout é o modelo (template) usado para gerar o PDF de todos os contratos da 
 
 _O modelo (template) usado para gerar o PDF de todos os contratos da clínica_
 
-Versão 1.1 — 27/12/2026
+Versão 1.2 — 27/12/2026
 
 Esta tela define o texto/modelo que vira o PDF de qualquer contrato da clínica — tanto o PDF baixado para impressão quanto o PDF enviado para assinatura eletrônica pela D4Sign. É um pré-requisito compartilhado pelas rotinas Contrato (sem assinatura digital) e Contrato (com assinatura digital D4Sign): sem um layout ativo configurado, nenhuma delas consegue gerar ou enviar um contrato.
 

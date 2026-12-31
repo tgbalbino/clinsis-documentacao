@@ -8,9 +8,9 @@ Controle de cheques (recebidos e emitidos) e de cartão: o título é quitado na
 
 ## Vídeo narrado
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/dy2barqlSVg?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.youtube.com/embed/th2zEnK8Mz0?rel=0" title="Vídeo narrado" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 
-[Abrir no YouTube](https://youtu.be/dy2barqlSVg)
+[Abrir no YouTube](https://youtu.be/th2zEnK8Mz0)
 
 ## Conteúdo completo do manual
 
@@ -19,7 +19,7 @@ Controle de cheques (recebidos e emitidos) e de cartão: o título é quitado na
 
 _Cheque e cartão: o dinheiro só entra na conta quando é compensado ou repassado_
 
-Versão 1.1 — 27/12/2026
+Versão 1.2 — 27/12/2026
 
 Quando o paciente paga com cheque ou com cartão de crédito, o título é quitado na hora, mas o dinheiro só chega à conta da clínica dias depois. Este manual mostra como o ClinSis controla esse intervalo: cada cheque é cadastrado com seus dados (banco, agência, conta, série, número e emitente), pode pagar mais de um título, e a conta só é movimentada quando o cheque é compensado. No cartão, cada parcela repassada pelo banco é confirmada separadamente. Também explica a devolução do cheque com nova cobrança e o cheque emitido pela clínica nos pagamentos.
 
